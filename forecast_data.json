@@ -1,1310 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-23",
-      "lastUpdated": "2026-11-23T17:00:39.687628+05:30",
-      "predictions": [
-        {
-          "symbol": "ADANIPOWER",
-          "name": "ADANI POWER LTD",
-          "price": 207.9,
-          "todayChangePct": -1.91,
-          "momentum5dPct": 1.27,
-          "volRatio": 1.94,
-          "news": [],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": 0.77,
-          "predictedPrice": 208.06,
-          "predictedPct": 0.08,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 47.8,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 207.9,
-          "actualPct": -1.91,
-          "priceErrorPct": 0.08,
-          "gainCaptured": -1.99,
-          "directionCorrect": false
-        },
-        {
-          "symbol": "NMDC",
-          "name": "NMDC LTD.",
-          "price": 67.4,
-          "todayChangePct": -2.18,
-          "momentum5dPct": -2.21,
-          "volRatio": 1.75,
-          "news": [
-            {
-              "title": "Coal India vs NMDC: Mining PSU Stocks Compared 2027 - Univest",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ca19rSGgyS1VyTUVwck1qMnlnaDFRUWxSdkhzd19Kc0JuRmFjaXBkQTIzMUp4cGFYZXp5S2QySm5nR3ZsTlptMVB3T3h2T1Z6LTdPX3NQVndGTDJWVWdVeU9HT3EwcGlwU1FIMkVIbXJMREk?oc=5",
-              "published": "Mon, 23 Nov 2026 07:43:00 GMT"
-            },
-            {
-              "title": "Wasco to divest engineering and fabrication unit for RM782 mil; plans 30 sen special dividend - The Edge Malaysia",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LZ0RTMkpsZHVVR3VCV21tX2trdGJCRlRGbHFoZU9naFlFYkRXUVVwU0JrVl95RTlpTFYwb1NRamh3WHBteWs2YVljU0JzVGZo?oc=5",
-              "published": "Mon, 23 Nov 2026 01:40:19 GMT"
-            },
-            {
-              "title": "NMDC Energy To Acquire Wasco's Engineering Business At $210M Enterprise Value - Forbes Middle East",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOWhjeHdFcjluYmFNSDJtYktXUXRfNFVNaGw3Z1RpcjlhZzRvWFhCWDg4RlhlUmpRWTR4UmpZRkVicXBmWkN5OUFMcThfbVNRSUVFOWFjOUpMeS1ILWwzY3JpNmlaZndPa2haeUhPR29lTkN6YW5Qd0xRckNnOFdUYmI5M0YtdFVZNWMxeGpvOEowQ2JNdWVobW5JbzNZYk9LYmlJd1ZXQnBvY21wekNoRGZLTHpLVjZRRkpXOU5VaTNJSm8?oc=5",
-              "published": "Mon, 23 Nov 2026 05:42:31 GMT"
-            }
-          ],
-          "sentimentScore": 1.0,
-          "sentimentTerms": [
-            "+acquire",
-            "+dividend"
-          ],
-          "score": 0.48,
-          "predictedPrice": 67.43,
-          "predictedPct": 0.05,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 53.9,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 67.4,
-          "actualPct": -2.18,
-          "priceErrorPct": 0.04,
-          "gainCaptured": -2.23,
-          "directionCorrect": false
-        },
-        {
-          "symbol": "ZEEL",
-          "name": "ZEE ENTERTAINMENT ENT LTD",
-          "price": 71.64,
-          "todayChangePct": 0.35,
-          "momentum5dPct": -0.03,
-          "volRatio": 1.19,
-          "news": [
-            {
-              "title": "Zee Entertainment Enterprises Share Price - Live NSE: ZEEL Stock Price & Chart - Upstox",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pWXR1VUhPSktKb3VUX0l6cWUxTFMzbnlKMjA4aVJTUlpRRjBSRFlnOTdTN1VjaHVROHJ1c2EyTEhrQURJSzBieGlfM2lSTnZDN3E3V290eGVsYXc5M21jQkhsY3ktOWt3VXdNUjdUMXpqQQ?oc=5",
-              "published": "Mon, 23 Nov 2026 05:58:01 GMT"
-            },
-            {
-              "title": "Kerala Court Orders Police To Register Case After Man Alleges His Mobile Number Was Displayed In Film... - Live Law",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3RTM1pYaERIcnZUWXFWTktqVXNISFpSTGxOdnlwNXZYTXNDUW1STjBYZ2FBYUxhTXdnaWNlU0hOcHowZmtGM0VDWHd5ZWNBTjYzQTdDbGVSeTFiZy1ZNXh6UDlLN0I5V19QUnpWUXh5NHJZYWNQRFVVWVJPdDdNWnJxaXdOdFF3V1FMM3V3R1c4MUg4Y2tjLXN30gGaAUFVX3lxTE43dFMzWlhoREhydlRZcVZOS2pVc0hIWlJMbE52eXA1dlhNc0NRbVJOMFhnYUFhTGFNd2dpY2VTSE5wejBma0YzRUNYd3llY0FONjNBN0NsZVJ5MWJnLVk1eHpQOUs3QjlXX1BSelZReHk0cllhY1BEVVVZUk90N01acnFpd050UXdXUUwzdXdHVzgxSDhja2Mtc3c?oc=5",
-              "published": "Mon, 23 Nov 2026 06:00:55 GMT"
-            },
-            {
-              "title": "BULLET Microdrama teams up with Luv.com for six-part dating series \u2018First Meets\u2019 - MediaNews4U",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQk5mSHZJVlRvdkhZOHZMeE1zcUZQY3NYMWt6cHJHTUk5Nm5OVzducjlDNkVkRWxtZDlXZ0pkdEt2TF9XMnFDY1Zuc2JzRUJVSlQxM29ocE9adEhXVmRlOGxyQjR2bTQtWEg1elJnbS1aRkItS0tuazRYckRUZm50YTlXYkRzQXdyYnNXdGJMV0xrYlJwLXBUMVE3ODdjUG9ybVhFWEhZaFljTkE?oc=5",
-              "published": "Mon, 23 Nov 2026 10:16:41 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": 0.45,
-          "predictedPrice": 71.67,
-          "predictedPct": 0.04,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 49.6,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 71.64,
-          "actualPct": 0.35,
-          "priceErrorPct": 0.04,
-          "gainCaptured": 0.31,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "ITC",
-          "name": "ITC LTD",
-          "price": 301.0,
-          "todayChangePct": 0.64,
-          "momentum5dPct": 2.0,
-          "volRatio": 1.01,
-          "news": [
-            {
-              "title": "ITC Top MF Buy In Oct, ICICI Bank Most Sold In Oct - Rediff",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY3otdUNMSzR2TEIxVWIwOW5wbl9RTEdiakRJUlRfN2ZETm9vQndoYkxmTHljcUtlbVpuLTJhMUEzeTFVZzJqdVYxRlR5UXlGMktYLWdhWlppcmFpTFN1WHBQMWhnOVQ4LXRTT3d3azFDZE5Cdk9QTGZuY21OWExkX3JZc1gtV25oNUNBbU52bWptZmsxcmhnUlFxTHpwQTJ4RWFELWdMcXY1S01oYjNKYXdUVlhsbUZZaTBWWEVmdUJKUEdMdVZ0SWxyTzFYd9IB0AFBVV95cUxQc2prRy1DUkIzdTdBa1FMRVlsZ1ZiTWhGVFNTYzZnNGZpa1VKUXRXNWdHZnN2ajRDdXJ3WTVvcXN0dnlpWWxLUXRzZURmQVZndEZSaEJCS2FuR0Y2czhJY1E2NDhXY2VIZWtvY1RWMkpxZWlGVG5URm9yQkV5Vm5iTDNDYWZobGJlWl9Rb1lROW9UR2xmbzRXZzBrbnZIVDhsc0JlVkowT0N4dy1sTEVKb1hrQ0dKYmRENkktd0VFWVppcXFzcjQ4a3JKcHZFMGs0?oc=5",
-              "published": "Mon, 23 Nov 2026 07:07:32 GMT"
-            },
-            {
-              "title": "ITC EXPANDS BRAILLE PACKAGING TO FIAMA PERSONAL CARE PRODUCTS | The Business Guardian - newspaper - Magzter",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlRsZ1FJNG1xX0JzNHhvUXpJaFF5T1JMc3YyZ2NSWWwyNG52RGttbGJTeUotQ3Zvam5zZXgzMmFXN0VubUFaNUNxVGRWWFBxVVktT1otLUpfb3gyS212bzZHU1lGUjlSUTlUYmZHUXd3VnZPR2xRbUJHREZUUnVPSTN6SFhqVTd6blc4VURPbUtrTjhhR3c5dllYRnpNUFpLb0NWWnpRRGlfX2N4VTkxOUxyaXRzdlJTM2FxOXlBZjFnb1E?oc=5",
-              "published": "Mon, 23 Nov 2026 06:40:37 GMT"
-            },
-            {
-              "title": "ITC vs Godfrey Phillips: Cigarette Stocks Compared 2027 - Univest",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cU5Kd3J0MVhLeE5FaUNLMHNiSHpEVGxaVzdIN0l3ZFBlVjU0UXJDOUFiM0ZIbEgteGxqNG5ET3dkLVgtaGtXRVYtY1dTTzZDUUJSVHYxVEtNNDNLT0JjbnU4WmVFUzVMZmUxVjE3REp6Z2M?oc=5",
-              "published": "Mon, 23 Nov 2026 07:42:00 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -0.16,
-          "predictedPrice": 300.95,
-          "predictedPct": -0.02,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 43.5,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 301.0,
-          "actualPct": 0.64,
-          "priceErrorPct": 0.02,
-          "gainCaptured": 0.66,
-          "directionCorrect": false
-        },
-        {
-          "symbol": "ONGC",
-          "name": "OIL AND NATURAL GAS CORP.",
-          "price": 222.85,
-          "todayChangePct": -0.27,
-          "momentum5dPct": -1.82,
-          "volRatio": 1.22,
-          "news": [
-            {
-              "title": "2027 High Conviction Idea: Oil & Natural Gas Corporation Limited - Smartkarma",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWkpNMUJKM1Z1TjMybWdmb2pTTzljUmhYOGR0VWxJU21WS0VEZTRaVmpOZ09XNjQ2dF9iM2FMTkY1VFFlUGYxV1M0UnRHdHdZV1hqRTdhd1U4MXZ3TWtZLXQ4U2RxMGwxNHZTdEtRMG1QZ0o1SE9DNVZnMWd0bS15eHRiRjBLcXBaN0NpbnZvdld2c2FmVVJBWnRiTHpYWVdGTEVVMW82WWUzaXQyeUwxcHpEcHptWkVUSjRfMXJPLWQ4Um02dDZN?oc=5",
-              "published": "Mon, 23 Nov 2026 05:58:41 GMT"
-            },
-            {
-              "title": "Agarwal Says ONGC Takeover of Gujarat Block Sends Wrong Signal - Construction World",
-              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1d1RERvUmJtZ3hZclB4dVVzeUJGNFN2UUE1VTdmSi1UeFN6ckRVZV9sdVFHLWxkTDVWXzVNdFZ3WHdSV0VQV3B5TXQtOVU5R0twbVBZeHYxdzRQVWF0TDdxdzF1ZlVWMVlZWXA2RlJWZ2djamoyd2V2NEtOMFozQTllcnNwSnB1QUVWaHVnc2x0bXBwRU9LbHlQcmplODRXaG1lT0RTTVFXLWl0d0FGcWxGNW9JOTJwaFRsQ2ZXQ3YtT2pXU1lvb3BaWkJ1eU9BYkE?oc=5",
-              "published": "Mon, 23 Nov 2026 06:54:27 GMT"
-            },
-            {
-              "title": "Weekly Recap: ONGC takes Cambay control and liabilities split by type - TradingView",
-              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHA2VlF5NHJpWXZSM3haLXZkZTBpSWNkTElyN0dVSUNmRnJfemdwclFEdG9yRzcyS0oxUS1rWVBKWmFZUzc2a3AxTWRRbzFMMi1zQ1lqb2R5d2Q3MnFqNER1ZkdaakNNNEwtdXF1Q0hwOHVwcHY0NXBUQ3NlWTBFMl9NUHdzNDMzOWZzamVNbVc4S1ROOWFiR19XdGJYczhENy1lRm10ZFFKUFpTYjRJOV95VEt5QU1DTlBjaVI1QWk1Ykd4aW1ENW5R?oc=5",
-              "published": "Mon, 23 Nov 2026 01:00:00 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -0.26,
-          "predictedPrice": 222.79,
-          "predictedPct": -0.03,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 45.2,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 222.85,
-          "actualPct": -0.27,
-          "priceErrorPct": 0.03,
-          "gainCaptured": -0.24,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "MOTHERSON",
-          "name": "SAMVRDHNA MTHRSN INTL LTD",
-          "price": 165.76,
-          "todayChangePct": -0.46,
-          "momentum5dPct": 1.71,
-          "volRatio": 0.65,
-          "news": [],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -0.33,
-          "predictedPrice": 165.71,
-          "predictedPct": -0.03,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 44.3,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 165.76,
-          "actualPct": -0.46,
-          "priceErrorPct": 0.03,
-          "gainCaptured": -0.43,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "WIPRO",
-          "name": "WIPRO LTD",
-          "price": 187.29,
-          "todayChangePct": 0.86,
-          "momentum5dPct": -3.23,
-          "volRatio": 0.97,
-          "news": [
-            {
-              "title": "Street signs: NSE tightens algo access, SAT's new jurisdiction, and more - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMENqYkxubFhJMWRpTDM0dXlDcnVLaVdMV3J1U2trV1pVaXpvUDdVaEltVDlaRk5KVFl6ZGRkczlmbTRJT0trVDZpeEdZcUlibzNwVnJfUnRad2gtSlU5TzFFT3A5NUF6dU1SYmdaTlBEa2U2OHQ4NXEwYktORW9uOHBlX2ZsZ0xyTmV3V21ZY1NRWUJvc25yN1haSlVJdmNHc3pmdkt6aXpfeUIwV2J2VktBQWpDU1NjUzBtVjVTX2RwUkNYRDViUFVfR1lLdHpVVkHSAdcBQVVfeXFMT2dNTjh1OWlobUZMUU1UWUxjcnV6cG82akJwbmRRcmtRWm9pTVIxOTA4Sk5aVFZBYV80M0hKblpIeWwxaDRjaUlJRDljOHZRSWh1cTFfMm1kMUowbUhXbDMwdng0a3JjQktIdXhTblpDSFA2cUVJOFVoOWVYbVFuSFR5am9pUjJQWnBkaFFscjhEQlZrREtTUGRqbWZ2X0V4Vnljdjc1S1dpNklaak1UeDRaUnozbWp6R1g0SFBraWhmNjZTSTJPQnRubk1DME9Nc2tBSDE2OE0?oc=5",
-              "published": "Sun, 22 Nov 2026 15:57:20 GMT"
-            },
-            {
-              "title": "Vivek Sharma Appointed Chief Information and Transformation Officer at Wipro Enterprises Pvt Ltd - https://hrtoday.in/",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGVRRXItMHE0a2FzY19mRlgyenZkWGRfZ2lqd1VtcFFiTlk5ejY1QnhFR3I1WUxVbktjM1JYdUhvRDFXRjQwczJHVjlfN2syZi14RnIwTzFva1BVYURVU3hBcl9nY0RpN0JKNW0zY1AwWVZnZ015SVRnTXZ5YVJzVE1OVjBTUmY4WjFuZFdtR1pqWkp4ajl2RlVpaVRjcWRTUGdGUEhpV3Z0OHFlaVM1ZGxRZnJRSW8?oc=5",
-              "published": "Sun, 22 Nov 2026 18:01:27 GMT"
-            },
-            {
-              "title": "TCS vs Infosys vs Wipro shares: Despite global AI bloodbath, why are Indian IT stocks rising? Experts decode - Livemint",
-              "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVTl5b21xU01iMFhQdWJkR01vdmo0YVgwclp1ak9JZGJDVjhGR1ZKaWc0OGllNXpxZVpHTjNFLTFzYllwMF84SDAxQk1pUkd5VVo1N0pPcUU0T19Vc0U1N3FtSVhCVEQ1ZUg2T2JlUmtlOWhsTU10Skg3ZEEyWXd0ZU9oZHRLVE1HRlByc1AzcGlQUElkZTdfSVJoUThlTlhlOHRacldReUZOM1JCV05jRUhKOUI4cFZWdlFFcW5UR2FUdnBiNTY1aHlJTDgyOUR3OEJCVGdqd3NaZC1mU1lzTWlLYzNBeUQ5d3F6QzQ4dW9sUVhpY2NMaVN5T0kwNTlOTmFfOVJIVGlkNUXSAYsCQVVfeXFMUFU5eW9tcVNNYjBYUHViZEdNb3ZqNGFYMHJadWpPSWRiQ1Y4RkdWSmlnNDhpZTV6cWVaR04zRS0xc2JZcDBfOEgwMUJNaVJHeVVaNTdKT3FFNE9fVXNFNTdxbUlYQlRENWVINk9iZVJrZTlobE1NdEpIN2RBMll3dGVPaGR0S1RNR0ZQcnNQM3BpUFBJZGU3X0lSaFE4ZU5YZTh0WnJXUXlGTjNSQldOY0VISjlCOHBWVnZRRXFuVEdhVHZwYjU2NWh5SUw4MjlEdzhCQlRnandzWmQtZlNZc01pS2MzQXlEOXdxekM0OHVvbFFYaWNjTGlTeU9JMDU5Tk5hXzlSSFRpZDVF?oc=5",
-              "published": "Mon, 23 Nov 2026 08:29:48 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -0.42,
-          "predictedPrice": 187.21,
-          "predictedPct": -0.04,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 45.2,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 187.29,
-          "actualPct": 0.86,
-          "priceErrorPct": 0.04,
-          "gainCaptured": 0.9,
-          "directionCorrect": false
-        },
-        {
-          "symbol": "IRCTC",
-          "name": "INDIAN RAIL TOUR CORP LTD",
-          "price": 447.2,
-          "todayChangePct": -0.19,
-          "momentum5dPct": -0.99,
-          "volRatio": 0.9,
-          "news": [
-            {
-              "title": "Rail Neer Profiteering: Supreme Court Issues Notice On IRCTC's Challenge To \u20b950.41 Crore GSTAT Order - LiveLawBiz",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMWRZQS1xaVlVaXVFWkRoN1ZteXNkZUc4Q2o5ckdFc0VIQmRuNy1XSHBtVkluVzg3dmtEUV9fMFdKWk92cDc2UWx2S3NYeTZQYlBZMm9HbWU5M0pQdU1WREtIbXZ3Wlp5ZE5kME9RT2JpMHQ4X0ZqVUdobDRwcnRfQnpkR2hDWVlJSnczRkREMEwxZGxMQmN2RUxBa2pOVjU0M2o4dUhYQkg3QXZlMHVMd0tUNWphSUdWaUotZG96blBSZGtpaG90MXB1Z2dVUnBaTjlvSVBOdmY5X1hNZDNFQnBB0gHnAUFVX3lxTE0ySEVyRGp6UFhqdF9VT2lmMVRCS0VpSDQ1RHdVTm15Vy0xV2pZemE1NVBwbDNud2Z4SWhpUkpiUUcxSFY1T0dVcTRvcFJ5Sy00YWF3OUNDTjZ0S0dBNlBGM2I2U3p0VHdmWGgyYndOYXBWSHU0Qy04Zy15aGJ0Nk83UDhBSXhSLXNFb2xhaHg0TnhUV1NwTC1vZ0lRYW5wMExpTUx5emhSbURqN0pPczZFMXplX1ljTVhjOGNSdzlHSDFaUjFmY3dYZ1JRamlxXzdWZ0NFcDAyMDVjV0htYTB5SHlnN3pXaw?oc=5",
-              "published": "Mon, 23 Nov 2026 11:09:40 GMT"
-            },
-            {
-              "title": "IRCTC Share Price Target 2026 Forecast - Univest",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NdXFHWTliWG1RREtUZ2x2WlQ4RXZwbnR5amwzVjFkVU5RUkFITy1adURfVlB1RGRDQ1EtMmF1Ql9Rc3lENTBBNWZWd3R4dkd4QzAxOXpHc3dYQlFZbTlkYmN0bGc?oc=5",
-              "published": "Sun, 22 Nov 2026 19:38:04 GMT"
-            },
-            {
-              "title": "Titagarh Rail stock trades lower despite three fresh cues - Business Today",
-              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRFQyc3l3TlpFRHVBQXFxQkk0aXRrNVBvODFOdjdMQU8tbTJrM1lWalIzd2h3QXVUQVQ5cEM2ZFFVYzR4clROUk5VbzhxdVRiSTdLZ3BxaHpKRHNTN0MyWnJhRkFoMkF5MVgzTU56enBTckRweE4tM2w1Wmd5VTJrc09YckphRmhCMmV0R3VRZXF6R1E3TE5UdkRxWUxELS0xR2hSajE1TmRKT01WTElra2JmZnZfVlZaWi1mQ2xBVTJLRWJ4NktuTtIByAFBVV95cUxPRFQyc3l3TlpFRHVBQXFxQkk0aXRrNVBvODFOdjdMQU8tbTJrM1lWalIzd2h3QXVUQVQ5cEM2ZFFVYzR4clROUk5VbzhxdVRiSTdLZ3BxaHpKRHNTN0MyWnJhRkFoMkF5MVgzTU56enBTckRweE4tM2w1Wmd5VTJrc09YckphRmhCMmV0R3VRZXF6R1E3TE5UdkRxWUxELS0xR2hSajE1TmRKT01WTElra2JmZnZfVlZaWi1mQ2xBVTJLRWJ4NktuTg?oc=5",
-              "published": "Mon, 23 Nov 2026 09:30:08 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -0.49,
-          "predictedPrice": 446.98,
-          "predictedPct": -0.05,
-          "trackRecord": {
-            "checks": 85,
-            "hitRatePct": 52.9,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 447.2,
-          "actualPct": -0.19,
-          "priceErrorPct": 0.05,
-          "gainCaptured": -0.14,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "RVNL",
-          "name": "RAIL VIKAS NIGAM LIMITED",
-          "price": 185.1,
-          "todayChangePct": -3.09,
-          "momentum5dPct": -4.76,
-          "volRatio": 1.69,
-          "news": [
-            {
-              "title": "RVNL Share Price - Upstox",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oTno4WHlIMjNCMXlhcElJc0U0dkVSNk1mVm5zWEk4Ym42eGtLd21IR05WdGNuWjFiMFNYTm9VLXBsZjRnbGRBYm1xNzJUeDRSaDB1MFM4dEdqSnhXTTRSWHpmRjl3NkNpaWp1MVlBamg?oc=5",
-              "published": "Mon, 23 Nov 2026 08:47:25 GMT"
-            },
-            {
-              "title": "Ashoka Buildcon, Texmaco Rail, RVNL, Premier Explosives shares gain up to 7% on major order wins - CNBC TV18 - LinkedIn",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWm1odzRWZ183RTN5SWdqekFGNW1Ob21tVkJtcFNGbXNwRE9FSVVDb3pKX2haX1I1dmF2a2d5cV84QVpOdjBUM1p4bEphR1JnZFU3dE1mbUo0V0RaNlRfaFJoOVh6eXNFZFphRUZyRGo2VjY4TjJTYTEybnhjaG5NR2xodng5RTBNLWFZTWFxZGJjMXIyY2JySVIyT1ZDVVAwNDJzSWQ0aVNtTU5Xb1ZEczZYMi1odlU?oc=5",
-              "published": "Mon, 23 Nov 2026 06:55:32 GMT"
-            },
-            {
-              "title": "Railway Shares Explode over Major Order Wins - Equitypandit",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZHJVdlVSOG5xSXJLMTFBWk1mWkl5QzRjV2xwZXN4d19YQVNsN2FxcHFNNHR1eTZhb01jTG1TSEZnZ3ZTUGhEd0VDQVBGX0NuYmkwc3hWbFR0V3h2QmdUc1pvdzIxR2hQajlOTk94ZXFZenJvdTFnWmFqWTRPd2s?oc=5",
-              "published": "Mon, 23 Nov 2026 07:36:00 GMT"
-            }
-          ],
-          "sentimentScore": 1.0,
-          "sentimentTerms": [
-            "+order win"
-          ],
-          "score": -0.7,
-          "predictedPrice": 184.97,
-          "predictedPct": -0.07,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 52.2,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 185.1,
-          "actualPct": -3.09,
-          "priceErrorPct": 0.07,
-          "gainCaptured": -3.02,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "TRIDENT",
-          "name": "TRIDENT LIMITED",
-          "price": 23.17,
-          "todayChangePct": -0.94,
-          "momentum5dPct": -0.77,
-          "volRatio": 0.81,
-          "news": [],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -0.95,
-          "predictedPrice": 23.15,
-          "predictedPct": -0.1,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 46.1,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 23.17,
-          "actualPct": -0.94,
-          "priceErrorPct": 0.09,
-          "gainCaptured": -0.84,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "POWERGRID",
-          "name": "POWER GRID CORP. LTD.",
-          "price": 264.85,
-          "todayChangePct": -1.54,
-          "momentum5dPct": 1.01,
-          "volRatio": 1.37,
-          "news": [
-            {
-              "title": "Stock to buy today: Power Grid Corporation of India (\u20b9268.50) - BusinessLine",
-              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbGtDbXowcHFZZDh6M2I2QTJ5dzNGdjZ3eEZlV21GNk1mMl9ieHZoZ1JMaTVSVXRnZGdsajk1bDU0dVhyeHJLdjdwZm9SbGVkVVBScEVkd25RWHhoOXhhNnpDQWp2d1ZHN28xd1VvUnZjYkV1WGlCbTlIUTNNU1JFMjVoY2RaNTNOeVJycno3OHYtd0s5WmNkaFQ5X29HODBTVE5RdTBsRVdzUDBhbHBjWVB0QkVScVJJMUhTdkhPLW1ROHF3Mnk2V2V2NkU5TzN2U0x2X0hoME_SAd8BQVVfeXFMTVB0cW9jOWtsMlJHQmxieVRBUWNuWW8wNXExblNMa21aTUM5eXZXWXFwek12SlRRNlR6SFdoNTdDeS1PTS1PQWd2RUkxcndnenRHeHpNekJlZVNmTTA5RE9EUXY2Zzg5cmJIdnRUeUg2OWdhbXpDMi1rMGp3YWdYUWk5Q0YwWTFqUk50TUVBb0FkVXFsTDVnTkZ0M3dNX2JZdFozdG95LTNmZDZacW5KNThSRGc0WDVVdFoyQkUxbVlLR1JuRXpFM3BkaUt0UGR0bXF5X3hITjU1cGM0b3pSUQ?oc=5",
-              "published": "Mon, 23 Nov 2026 01:00:00 GMT"
-            },
-            {
-              "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - TradingView",
-              "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbmdrRDl0dlVZdWc2V2tLcEg2aUFSZDhQZTFKb0RUTTZiYS1sRVlOMi02ZXVwVVVOcm4zOXlYbi1Tc3E1dkhua0tLRVFBOTByNklzSEluMFZVUVV2V3hyQWllUnBiZEpiakV0TmZkbDdaQ3E5QXlHSnFxcjlFd01rTVdPSmV6ZC1OdFVNbXljYTN2VWY2a2RZSnYtdlc4UzVjWjJQWjBfY0tXeTdsR0gtM04wVC1uQW91QS0xNWZqRnlWU0RFOEUyb3BTNGR5QkRWR1RsVXlWZTNTb05wTEw2TVJGYmhBZ01sR1M1eW1oRmN1STFtUHkxc1E1QkhXbW1HSGs4RHh3ZHkxblB2Njhfbjc1NUllU2gzel90SDIwOA?oc=5",
-              "published": "Mon, 23 Nov 2026 02:53:00 GMT"
-            },
-            {
-              "title": "STOCK OF THE DAY Buy Adani Energy Solutions: SL 1455 Tgt 1495, 1510, 1525 Co. entered into an agreement with West Bengal for 1750 MW renewable energy for 25 years #StockOfTheDay #AdaniGroup #AdaniStocks #RenewableEnergy #StockMarket - Facebook",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR19kN1ZrRW02NVhteUVqOUhQOFFVeEFiRlNCN01EaXR4WmhwNG5ob25IZFplOXlBSUhwdm9sTWNINWhYaFJ4a3pjNWdUVEpoUDJhT2czeF9RSVBsVFhGN2xmcW85bW5hSTVfQlAzSGUwQXhBXzlmbjRSWWNoTVVENXgxS1FUMnk5WGI2UGFzT181bWFvUmtlMEZYek53Uk9OM0VnQTRpWDhvaXlUbW80MHczdkdqQ1ZPdjZnQlc1ZlB3aWtxVmpzNFZwVmZRTFpmR1ZUYWkzYmNSeGVPSnpKanh3?oc=5",
-              "published": "Mon, 23 Nov 2026 03:55:22 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -0.96,
-          "predictedPrice": 264.6,
-          "predictedPct": -0.1,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 37.4,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 264.85,
-          "actualPct": -1.54,
-          "priceErrorPct": 0.09,
-          "gainCaptured": -1.44,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "NHPC",
-          "name": "NHPC LTD",
-          "price": 75.36,
-          "todayChangePct": -1.63,
-          "momentum5dPct": 0.41,
-          "volRatio": 0.76,
-          "news": [
-            {
-              "title": "STOCK OF THE DAY Buy Adani Energy Solutions: SL 1455 Tgt 1495, 1510, 1525 Co. entered into an agreement with West Bengal for 1750 MW renewable energy for 25 years #StockOfTheDay #AdaniGroup #AdaniStocks #RenewableEnergy #StockMarket - Facebook",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR19kN1ZrRW02NVhteUVqOUhQOFFVeEFiRlNCN01EaXR4WmhwNG5ob25IZFplOXlBSUhwdm9sTWNINWhYaFJ4a3pjNWdUVEpoUDJhT2czeF9RSVBsVFhGN2xmcW85bW5hSTVfQlAzSGUwQXhBXzlmbjRSWWNoTVVENXgxS1FUMnk5WGI2UGFzT181bWFvUmtlMEZYek53Uk9OM0VnQTRpWDhvaXlUbW80MHczdkdqQ1ZPdjZnQlc1ZlB3aWtxVmpzNFZwVmZRTFpmR1ZUYWkzYmNSeGVPSnpKanh3?oc=5",
-              "published": "Mon, 23 Nov 2026 03:55:22 GMT"
-            },
-            {
-              "title": "NLC India Share Price: 12.4% CAGR vs NTPC, NHPC - Univest",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlFNVm1VWm1TMXl2QTBLOXFCcWRiZzh6TUVTdGdvNElyX1ZlMjRDQ1F1VWM3Z0F6empKamhVY0RSTU9EM29TZUV6cEhweUFsSzJLU2RNNTJqVElhSE1xZ085cUFfY2drLUlxVmx5aFZRRDJmUy1zOHFYSjNMNno0bml2d1J1SUxUWHJqNk5xSHF6ai1aQ3FtdTJUREY?oc=5",
-              "published": "Mon, 23 Nov 2026 05:55:00 GMT"
-            },
-            {
-              "title": "Stocks to watch today, November 23: Waaree Energies, Berger Paints, Texmaco Rail, NHPC, and others - ET Now",
-              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTk1WbVktSmNxeW8zLWFvRlVyLVJaZnRyZGlCU0d6ZUk2VnVKUmZIV0NPVFJRVEU2QTVMNDdoV01VNGQ5bGl4dzJmWGxzQm5rWnd1ZUhjT0w2NnlKakdlUmI4eFl4V0JDLWp5aU1XckRwZWVCM2ozZVVyZTN2cUpVUjBzQkdNdk1XU2JTNEk4TExnWWlDQXllMDhGNmJMZFpMemFTc3hldTV4ZXJNMWV0emR5WVFpaGRCTExqbjhaZG1EaDQ0Y0xtV19MNFhWaXJuVFNzTzFreG5UUk9x0gHiAUFVX3lxTE1XREloay1YWWh5WVdXYkJMQTJZTDlrUkN0bTE2eUk1dU9peDF0UTYyVTJiYmI1QldEOWJrSUZObkM1NXFVY3dtZW0wUm9zdnBYWUptMmlna3c2eGlJYXZVRlZhNXRmMmdpNWJGSXB2TzB0QXB4dU83dkxEOHA0SzlyUzIxZl9kd1B5OHZCUTlMQTJINWNFbkJTWlRLZ3ZwbDliVlZRczJmSnR3RDI0YTZfNGtmTFhEcDdwSEVBd0Z6d1NadDYyYWxXdHNEbzR2SUw5eFZMRXdzSUg2VmxXMWI0LVE?oc=5",
-              "published": "Mon, 23 Nov 2026 00:22:31 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -1.07,
-          "predictedPrice": 75.28,
-          "predictedPct": -0.11,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 50.4,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 75.36,
-          "actualPct": -1.63,
-          "priceErrorPct": 0.11,
-          "gainCaptured": -1.52,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "NATIONALUM",
-          "name": "NATIONAL ALUMINIUM CO LTD",
-          "price": 298.65,
-          "todayChangePct": -1.5,
-          "momentum5dPct": -6.36,
-          "volRatio": 1.7,
-          "news": [],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -1.29,
-          "predictedPrice": 298.26,
-          "predictedPct": -0.13,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 53.0,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 298.65,
-          "actualPct": -1.5,
-          "priceErrorPct": 0.13,
-          "gainCaptured": -1.37,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "JPPOWER",
-          "name": "JAIPRAKASH POWER VEN. LTD",
-          "price": 13.24,
-          "todayChangePct": -0.97,
-          "momentum5dPct": -4.13,
-          "volRatio": 0.9,
-          "news": [],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -1.67,
-          "predictedPrice": 13.22,
-          "predictedPct": -0.17,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 53.0,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 13.24,
-          "actualPct": -0.97,
-          "priceErrorPct": 0.15,
-          "gainCaptured": -0.8,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "YESBANK",
-          "name": "YES BANK LIMITED",
-          "price": 17.73,
-          "todayChangePct": -1.01,
-          "momentum5dPct": -1.61,
-          "volRatio": 1.06,
-          "news": [
-            {
-              "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5",
-              "published": "Mon, 23 Nov 2026 09:26:50 GMT"
-            },
-            {
-              "title": "Most Active Stocks Today, November 23, 2026 at 12:00 PM IST - HDFC Sky",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52Rng2bVFkcEZEX1U5dVRrazFCYm8zM1pFQWVXenB5Q19RZjFLcVJSdVlmZHotSW0weUV1WjBYaHpJdWxvalBLakpBNmRESmR3SEN0OGZDdkpYdnlLemxWWGpvQ2tIQ1NaS2wyWTBlOTNveVZueUpNbA?oc=5",
-              "published": "Mon, 23 Nov 2026 06:46:24 GMT"
-            },
-            {
-              "title": "Bank Nifty Falls Over 2%, Heads for Sharpest Single-Day Fall in Four Months: Five Key Reasons - Dalal Street Investment Journal",
-              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1IyeTFjLXJtOGFNZWRmM0txcWxhcUhvemZpNkNWLS0tSTU2TzljdXExdl9lZzFaRUVvLVVXRWpNV24yMTU3WE5LRUdZV3oyc2UzSUZ6RDNtM2JvX3R3OXp1TXpTRWIzTjdqS3gwb2FVckowXzJfdDVTMVdwSlRKU1d6c2dBQWZsM2oxYXBHNnN3STRRZGlLNGJFcTVxTjFiclBYSWpJV1JGbWx4UG52aVE3U1RZRUROdFZZTHkycmh3T3FRYW9jaHlGQkoxNWZTWUpKdTRB?oc=5",
-              "published": "Mon, 23 Nov 2026 05:41:08 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -1.82,
-          "predictedPrice": 17.7,
-          "predictedPct": -0.18,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 45.2,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 17.73,
-          "actualPct": -1.01,
-          "priceErrorPct": 0.17,
-          "gainCaptured": -0.83,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "IDEA",
-          "name": "VODAFONE IDEA LIMITED",
-          "price": 11.91,
-          "todayChangePct": -1.98,
-          "momentum5dPct": -4.95,
-          "volRatio": 1.11,
-          "news": [
-            {
-              "title": "Trending Stocks Today, November 23, 2026: Tata Steel, Vodafone Idea, PC Jeweller, HMA Agro in Focus - HDFC Sky",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzVNN1lBczhQZTVRQ29BYUxsTTJnUDJGZ3JPVFU1UU9rVHNrbFF2NV8tUm43LXZSSU1mUnRvSnpPbHhlYS1fMGdvT1VVU1l5Y3V0U0F3RktZRFNtUnJVNVdmc3owSmsxUThzTWJyeEZSdjJuTXpNRXpBTHpINTVsTW1EWlpkbkNLU0VnRlB2U3hUUmVTWEhLNmVXVGVLd040UUJUeG9fTFFYMWRxU3RvLU8yLWU2V1ZlOFE?oc=5",
-              "published": "Mon, 23 Nov 2026 07:26:11 GMT"
-            },
-            {
-              "title": "Vodafone Idea IDEA London Non-Deal Roadshow Nov 2026 - Kalkine India",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnJsNk1nZHlMLXBINVRqbzlvSVU1VDJPR0pkRnlueTlxWklhck1wSmNDWE9ybW9nYVROZ2Q1bUdtSEpMWjdhQTJJb2ZLXzE0VjZwdHlveFhIV3A4WkZpRXBJajVyNHVxbFdBV1ZqNHVSRmtVVHhWVXlqTlFhdlItdWdZX19WRG8zTWZJbmdaVkV0OUR2eUQ4SXgwOHp6dm9FU0RVUTdUUHZnT25vZk5xZXREWDVfTEpj?oc=5",
-              "published": "Mon, 23 Nov 2026 07:57:00 GMT"
-            },
-            {
-              "title": "Most Active Stocks Today, November 23, 2026 at 12:00 PM IST - HDFC Sky",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52Rng2bVFkcEZEX1U5dVRrazFCYm8zM1pFQWVXenB5Q19RZjFLcVJSdVlmZHotSW0weUV1WjBYaHpJdWxvalBLakpBNmRESmR3SEN0OGZDdkpYdnlLemxWWGpvQ2tIQ1NaS2wyWTBlOTNveVZueUpNbA?oc=5",
-              "published": "Mon, 23 Nov 2026 06:46:24 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.06,
-          "predictedPrice": 11.89,
-          "predictedPct": -0.21,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 47.8,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 11.91,
-          "actualPct": -1.98,
-          "priceErrorPct": 0.17,
-          "gainCaptured": -1.77,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "BHEL",
-          "name": "BHEL",
-          "price": 415.7,
-          "todayChangePct": -4.14,
-          "momentum5dPct": -3.35,
-          "volRatio": 1.53,
-          "news": [
-            {
-              "title": "Bharat Heavy Electricals Ltd. Hits Intraday Low Amid Price Pressure - MarketsMojo",
-              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcERNMUU2ZEk5RU85WUhBaW85TE9CT2k3bGVMTi1acktxLVdoZ0JrclFOU3BSdDkwTnlBZlRYR1lnWFAyMWMxc0YtLWFTSWo4Wkw1cWxTcW9XUE9FYVFUeHEwcFUzZlUzVXRNTXJCLVc3Y0c4XzhicVV3VTgtQ2RQdUxOMElNQzdua08zWGtrUHN1c0pjcDdUdXotWk0yNEpJVEViTnhmRlE2eDh6WnZoU0FreEhrVXhhemN5bzVHVWljUQ?oc=5",
-              "published": "Mon, 23 Nov 2026 09:22:30 GMT"
-            },
-            {
-              "title": "Here's why this latest move from West Bengal is a sentiment negative for BHEL - CNBC TV18",
-              "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVk9NdnNLbWNCM09rQjZtS1JwUHhTRmZXdVh1UEs0V2dnQU94MWRjRWJiWVF5eHVYbTJTN2JUeFgyaW1WVjBtODFzV2xCOXFudktOdzVjUUdVbjd3Xy01V1lRNmY4ckdyMHA5R2JqX1A2SWhFWkRxSlY5VmdDSGFKUjMxUlo5VTJabGhQei1WMzRXamJrZG80UGFGeFhvNm16VHo1VE5DdkZJa3ZoMllNU1dMaWpTS3UxczhCUC1KTC1KS0M1OTFOX3FOZkItNmsycG93N1hmNjdOeVFMYUHSAd4BQVVfeXFMT1ZPTXZzS21jQjNPa0I2bUtScFB4U0ZmV3VYdVBLNFdnZ0FPeDFkY0ViYllReXh1WG0yUzdiVHhYMmltVlYwbTgxc1dsQjlxbnZLTnc1Y1FHVW43d18tNVdZUTZmOHJHcjBwOUdial9QNkloRVpEcUpWOVZnQ0hhSlIzMVJaOVUyWmxoUHotVjM0V2pia2RvNFBhRnhYbzZtelR6NVROQ3ZGSWt2aDJZTVNXTGlqU0t1MXM4QlAtSkwtSktDNTkxTl9xTmZCLTZrMnBvdzdYZjY3TnlRTGFB?oc=5",
-              "published": "Mon, 23 Nov 2026 07:26:24 GMT"
-            },
-            {
-              "title": "BHEL share price target: Analysts see up to 40% upside as thermal power pipeline expands - Business Today",
-              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVFpNNGhLMzY3STdiWlMzTEV5UGN3QkZldks5OUZWUmItNXBlVFFZZGl6NVdTVTEtcmxjbVhuUVdVUVc1S1RZV1gxX1J6SWI5aGxyWDZTRTVOdXdUczB5UHUxUjdmMU9zdGw2TFEtNzFNN1ZJb2NPYlZUMXlKZWxucXJiRGRzM09lTmwwNnBkRFNxRVVOVjlFQndaMDI5bUd4aUxvcDBpLS00V2tSUUdQNm5ESVFKZUc5ZGZVLXBvOG5SaV96Q0UtR0NaRzFFY0ZBMTNhQTl3N3lfSjl5VWJKb3VJLXY1UzlVWXhwSjNUbWZkUld5bmR5VXhnUdIB-wFBVV95cUxOVFpNNGhLMzY3STdiWlMzTEV5UGN3QkZldks5OUZWUmItNXBlVFFZZGl6NVdTVTEtcmxjbVhuUVdVUVc1S1RZV1gxX1J6SWI5aGxyWDZTRTVOdXdUczB5UHUxUjdmMU9zdGw2TFEtNzFNN1ZJb2NPYlZUMXlKZWxucXJiRGRzM09lTmwwNnBkRFNxRVVOVjlFQndaMDI5bUd4aUxvcDBpLS00V2tSUUdQNm5ESVFKZUc5ZGZVLXBvOG5SaV96Q0UtR0NaRzFFY0ZBMTNhQTl3N3lfSjl5VWJKb3VJLXY1UzlVWXhwSjNUbWZkUld5bmR5VXhnUQ?oc=5",
-              "published": "Mon, 23 Nov 2026 10:18:00 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.11,
-          "predictedPrice": 414.82,
-          "predictedPct": -0.21,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 47.0,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 415.7,
-          "actualPct": -4.14,
-          "priceErrorPct": 0.21,
-          "gainCaptured": -3.93,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "IOC",
-          "name": "INDIAN OIL CORP LTD",
-          "price": 145.0,
-          "todayChangePct": -3.65,
-          "momentum5dPct": 0.67,
-          "volRatio": 1.22,
-          "news": [
-            {
-              "title": "Great Eastern Shipping notes KFin Technologies office shift for Dec 2026 - scanx.trade",
-              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNERxWFQ4dFZUWHlQU2piN1FMMGlGM2hLX2l6c3dmd0FOcDctMWZCNXp6ckZjcEhiS1RfRm5JcnJWRm4yNEhWVEVYNWZkaVNsaTJzcVIwbGhVTnVHZ19qZEZXajZOZVF5UnQ3cTFyVVVsVjg1MnlBblFFakg1YTlmbXVpdFFMWi1RT0ZDT0oxQmlaVmtuODZaY1BrWGcydG1ER3hnOXRQdHJfZE9TYVZMeDNoeHNxSWtfYmNlaDJSb2xOZw?oc=5",
-              "published": "Mon, 23 Nov 2026 07:40:24 GMT"
-            },
-            {
-              "title": "Indian Oil Corporation (IOC) Share Price Falls 2.2% Today - Univest",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelVQcm1nNVNCemd5b2RFd0NDV09QY3RBUk5TTk9ybTNKa2kyaFlGZzdGZHlMZDFidjV1c2hjNTRrTmRPNGRUTGxqb2Nqa3Z4WUg3YVl2LVBUbnI0SG9MZG5iaVB0Mk9UMnJhQ2daeG05ODhMTFR1MU9GYkU3QjN6QVNuVTFCZw?oc=5",
-              "published": "Mon, 23 Nov 2026 05:26:00 GMT"
-            },
-            {
-              "title": "Petrol pump dealers call off strike over row oil companies - The Times of India",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQkdCRHUtYzl3cE5NMHE1QVUtaFA5ZEVrNHd3LXpEYVZnSFRzYUw0cnl4N1NwbGFOVzVfRS1mdGZ1Y1lldUxSSUhUVC1kV1JMdWpXdWJqWlROYXVJWnBzRV8zSnNFMVh4SlhwMFVySnBkd3R5SEhtbWNKaktxR2lqek9CcEM2NklYTVhtWm1WcC1Tdkx4Um11MVdxdTBRUi1sNFdUU1h1dk9XZmQ0WnljR2NoZ3lUMG8yZmVXUFA4M2lEdllySjJRcjRraThUUE16TkdHT9IB1AFBVV95cUxQQkdCRHUtYzl3cE5NMHE1QVUtaFA5ZEVrNHd3LXpEYVZnSFRzYUw0cnl4N1NwbGFOVzVfRS1mdGZ1Y1lldUxSSUhUVC1kV1JMdWpXdWJqWlROYXVJWnBzRV8zSnNFMVh4SlhwMFVySnBkd3R5SEhtbWNKaktxR2lqek9CcEM2NklYTVhtWm1WcC1Tdkx4Um11MVdxdTBRUi1sNFdUU1h1dk9XZmQ0WnljR2NoZ3lUMG8yZmVXUFA4M2lEdllySjJRcjRraThUUE16TkdHTw?oc=5",
-              "published": "Sun, 22 Nov 2026 21:45:00 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-strike"
-          ],
-          "score": -2.33,
-          "predictedPrice": 144.66,
-          "predictedPct": -0.23,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 52.2,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 145.0,
-          "actualPct": -3.65,
-          "priceErrorPct": 0.23,
-          "gainCaptured": -3.42,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "IRFC",
-          "name": "INDIAN RAILWAY FIN CORP L",
-          "price": 80.8,
-          "todayChangePct": -3.51,
-          "momentum5dPct": -1.6,
-          "volRatio": 0.87,
-          "news": [],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.35,
-          "predictedPrice": 80.61,
-          "predictedPct": -0.24,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 50.4,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 80.8,
-          "actualPct": -3.51,
-          "priceErrorPct": 0.24,
-          "gainCaptured": -3.27,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "SUZLON",
-          "name": "SUZLON ENERGY LIMITED",
-          "price": 35.86,
-          "todayChangePct": -2.98,
-          "momentum5dPct": -4.19,
-          "volRatio": 1.07,
-          "news": [
-            {
-              "title": "Suzlon Energy discloses a cybersecurity incident; here's what it said about the impact - CNBC TV18",
-              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcEp5dzN2S3dLZ0Nva0c5bmN6dmVmcG5JS1NfYlpSbXBKMjY0a1J3MVdnd0FJYzR0ZEhwRVF5aWxBNG13Z2poSVg3Z0ZfY1UyVjNBSnQ0d3ZaWTBsMmd6bzAzTUdQMDVKQmZyVlA2SVdWNFR4TzNnQnREMEhqTmhBNFVJbTduMVVFZ1RtR3pqSU5Rc24wMTl5UEhNV3NMQ3g3LTcyNHBlR0ZveUVPcm9XZVV2ZDRFRnJFbWxWR2ZwaWVxd0VYSUo0Z1dfdGFWemZiYk9CZ0pLQkdqdWPSAeABQVVfeXFMTktxMWFwV0FvYXdYZkZjRFlMeUlBX1llcHlLVzRLVUhnZjZMdlA0ZVplSWo3T19QenhDbndPcDZrZVc3WXdMXzhHU1dYdlJCbWh2em5RZFNYX0VHQTcza2tQcWFLcC1OMzFfaWpBbTVhdzVxVkdfNTVhN2d0cWNicGZ4dFJnTVpTckNYTnJncFpLWHhDME5abE5lRHhNTTAzR0tvLWQ0YnByVXV2OWstNHNBdUFCN2pTR0E1emc2aDg0Rl9wZ05GTlZyaWE5TXRWR2lxRm5lMXFpQWJSZDJNNUQ?oc=5",
-              "published": "Mon, 23 Nov 2026 09:33:25 GMT"
-            },
-            {
-              "title": "Suzlon notifies CERT-In of cyber incident; shares fall nearly 3 pc - tennews.in",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzgwVmtrSHI1QVczaE1QRVp6ZFpkYW1RNEx2MVBxelNkOGJXakpQcFRLeGpBQnBpVUk2bTBnMHNNMjBYbUpTRVlCVFdtSUlnVnpMSlNzWWFNZU1ReWxPUk1FdVVOUURoWGpBZlExLWROaGdiMmVvRkVzRHpqR0lOMllsMUh1SEpaNlRodm5R?oc=5",
-              "published": "Mon, 23 Nov 2026 10:11:18 GMT"
-            },
-            {
-              "title": "Suzlon Energy hit by cyber incident; company says critical applications remain unaffected - The Economic Times",
-              "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdEYxeEZNMS1mWHkwX25KeWtSNzU1Q3hBVTgyRmtEU1JES3pjMk1YTFdzR1Y2VEFpOEZtMkt0WHJVRzRXVl9XOG92dHhWZmowc3RYNkJOUE8xTHFDdWd4Mm5tRDZZdjNFd0dEczN5STgxNHNlbGhCVGJaVE5LNkQtdzJZZHBqaGtNVTQtMkxVc0VUWUJWZE4tR0k4ZHdGNGYyY2Nva2d6YWR0cDlwWWJ6SGlydlNUSC02b0hia1hhVDU2bWNxS0xkZGVCeEx6bVdkcVpJNFJMMUlJM1doTWRlZmVZU3E5LWVNWmJ0ajZSQ0N2YXFRYzJxZlRpaF9KMHBC0gH6AUFVX3lxTE1ZbEhQT0VVRXFLSW4zeUhRTl81UUpmam1CdHI2U2ZtWVNWMHE3cnpQYmRtS3NPUk4zRUNOSmtuc2lXdnVsWnh0b2dJX0doQlVxYmJzbktELUxzOHVnbmhhdHFScEtqZjRoa0dhSTlqWU5JdEZaS2g5R0lqaFdIbEdzdVVYOWg3TXU2MmtJOEtlWmI3eVZLRUY5V05rRFFpbVBIVEVwQmY3NXdLUjFvVWJLQTJyMDFpTEQ5dFJkb1ZVVkVoWVNfQ1BuOEszejYzWnMyUnhncFM4aG02SjVTdS1SRWNNMExkbi1tLXc4WHJpSzBqVVVtUDdjc2c?oc=5",
-              "published": "Mon, 23 Nov 2026 08:55:24 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.43,
-          "predictedPrice": 35.77,
-          "predictedPct": -0.24,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 60.9,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 35.86,
-          "actualPct": -2.98,
-          "priceErrorPct": 0.25,
-          "gainCaptured": -2.74,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "HUDCO",
-          "name": "HSG & URBAN DEV CORPN LTD",
-          "price": 158.16,
-          "todayChangePct": -2.92,
-          "momentum5dPct": -2.9,
-          "volRatio": 0.8,
-          "news": [
-            {
-              "title": "Stocks at 52-week low: Tata Power, Cochin Shipyard, APL Apollo, Aadhar Hsg - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUmZ5ZG9FUXZvdWI3Mm9FYUdtN09BSGhRb0FLNkYtazJsc1FSRHFnTFZ0cFRja0pBT3Q1VTZMaUlvekNOOXd5czI1QVQ2TmVtOFBneDQ3MHB4dHdhcFFuUTY4RTBQNVJYUkZQbjZzaEZIcVJ3X1F2Z3NfcEZ4ZTM1cElPV29idkhucXYtcURtVVdiNzNnVlBsZG1tVTE2V3NaZXpsMEJhSTdoa0wwLTl3dVBaNEZLN0EtNk1RV3Jmc281VFlmVDZ0MWhHc1M1dmtpREZ0YkJCUUjSAd4BQVVfeXFMTTdnTlNFTE51TzJ1alliMWZvY09fRDlSUlBieGtrVmRaVFZCYXh4bllQbWxpaERzb18zMF9hNm5nVHQ5YUllOUd1b0V4RUhrbk9NLVp4b3FXTnpPXy1XTHBZLXB1Z3JaLUdSdDBHWmh2Zk9hcHZScjJyRVh0WmhFb3V5WGRIWllTeVJrQW1jUjVjbmhXc0dCVlRfWWhqbDVnN0ROZTlua3RvWFJhMEhlS1FKMjdvMEZtZC1WcUdQOUJvQU9zQU9qWjl3dzZuRTZJbVcwZ2tOYlBkWmdydU53?oc=5",
-              "published": "Mon, 23 Nov 2026 09:07:44 GMT"
-            },
-            {
-              "title": "HSG-led consortium in talks to buy controlling stake in LCY's China chip chemicals business - Traders Union",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMmQ3dE9YNlVkSnJLR0JQSkYteXhIdXA3SjlHVnNBSFU5N1B5dS1DUlJPUzlYbzYyanhhTU0xNnVmZy1vWExPS2NjTmlSdlA1NFlYRVpNZkVnMzRUQnVBY21tcnhhV3MzV2U0WVhReEVuWktLSWh2dHJ1Q19fMFBkbWQtbUhYTS10cms0YXYzN3QwUQ?oc=5",
-              "published": "Mon, 23 Nov 2026 11:25:31 GMT"
-            },
-            {
-              "title": "HSG Eyes Control Of LCY\u2019s China Chip-Chemicals Unit - Finimize",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelZQXzdaQ2hmYWdOR05pWnZWNVAxR2w2YXM3eWJCNy1WZmJIcVNvMzFuUGlFLU5SV3BtOG9kQllnUWs0NEtNTVBZelVsUUJSeHp3bnZVMVBDSTZMMmNsMFlRWW4xdWxKTjNEWkZRTTRYUGlWTDRaRDcxNmo5NzM1X1YwbDBJdw?oc=5",
-              "published": "Mon, 23 Nov 2026 11:03:38 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.48,
-          "predictedPrice": 157.77,
-          "predictedPct": -0.25,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 48.7,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 158.16,
-          "actualPct": -2.92,
-          "priceErrorPct": 0.25,
-          "gainCaptured": -2.67,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "PNB",
-          "name": "PUNJAB NATIONAL BANK",
-          "price": 149.75,
-          "todayChangePct": -3.59,
-          "momentum5dPct": 3.57,
-          "volRatio": 0.59,
-          "news": [
-            {
-              "title": "Punjab National Bank Share Price Fall Streak: PNB lower - Univest",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUQwdEtZRnp5T0hDZ3NHeXZiSFZ2QWRZa0duVFR5YWo1ZXktNVhpZTFSZUtMUnJoYnp3MnR6T09KaVdJaTBLZnpJR1BwbVlrcU5YZ1AxSWItdVVhUjBPOUtPSi1zN0lEU3lRZWljd0dnQmwyUHBIMVZhczRic1E3ZWs3enhxX0ItSkIw?oc=5",
-              "published": "Mon, 23 Nov 2026 04:31:00 GMT"
-            },
-            {
-              "title": "Six AI-picked Indian stocks are up 17\u201326% this month - here is the leader - Investing.com India",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM3pRVDZDNVdsNDU0NTFESXpjSW4wMkFFZlBfaXJYcjNpNjdWYnVldVllekpPX3g2MkZhb3FrdWFZV1dKNndOOWZtX1JyejNGWkN3c0t0WnFqVS15TWNsYkUta0t5ZS1FSGJ4ckRSdURtdFU2TFJvaFV3LWd6UmthU1NpTHhSeENVTlR2TEVycG1ud2VNbVpOSGZnUFdfS2JEa1M4X3dUNFhFUGFzcVp2dUNPNENxZ1diOUlxdGprWnlyWmM?oc=5",
-              "published": "Mon, 23 Nov 2026 07:03:32 GMT"
-            },
-            {
-              "title": "Banks ramp up short-term borrowing as loan growth outpaces deposit growth - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZUl1cmI3bTJ3NVR2OWhza2NhWmtMQzI5WjdrYTJRVHdrMzNwbHViOEF6Y25lY1AtTjk5TGstWWtNc2NxSnlFcVpYaUxydG5JU2hpMGpESVFZcnQzSERrYmh5a29xZlNOV2hDNmFIeWFKVmpQYkhaby1ZeHczR2tTS0h2Snh5UUR5WWI0bzdxZUVTaF9vSzZFWnU5N3NCbmxyN3BER3A1cGdyamItR0VNcVdEeDhKR2JxOTUtQXptUEFWQi02cDkyQkFCUGQtTUdNTjdhcDNyc3Z3NXc10gHiAUFVX3lxTFB3dnhFbUdXLVFUYlAxTXd6ajBUQk9lQzJkdDZJWkpLRlFJYkJXeGRiZEJibWZaM1V5Vm4yak0xbmdTVmk0X2ptUjlpaTdiS3ZjSXhsSWRjTVpLVHBtdEFlcmVqek1LY0xtY0d5ZmIycnNuYm5keWU1d21WTDdRcmZSTEpTcHFwMnV3cUpITE1ILXFjNWRyeGpGdXJyanlLWmNXUkR0VUdlU2dsTkVlMlNtRWJBUm8xVlNmNlM4dTRHTVZDNkpYOG9oSUxZNjJwY09GcE8yUlgwRmRxakd5Qk5wcFE?oc=5",
-              "published": "Mon, 23 Nov 2026 08:24:22 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -2.52,
-          "predictedPrice": 149.37,
-          "predictedPct": -0.25,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 47.8,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 149.75,
-          "actualPct": -3.59,
-          "priceErrorPct": 0.25,
-          "gainCaptured": -3.34,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "UNIONBANK",
-          "name": "UNION BANK OF INDIA",
-          "price": 208.2,
-          "todayChangePct": -4.87,
-          "momentum5dPct": 1.26,
-          "volRatio": 1.4,
-          "news": [
-            {
-              "title": "NIFTY50, SENSEX fall over 1%, NIFTY Bank drops as India VIX jumps nearly 8%; Why is the stock market falling today? - Upstox",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjhNVGQxS00wZ1ZvNzFSamhCRzNiU1VVUTVDbHdzQmUtbXZXOHAtM3lIVzNyTmF5STZCbnZ1bHhuZko1UDNKLVBxczk0MURkODVIWHVFOUZzQkZ0UUtJRlc5OHQ5RS1ONk9WNDhwTTltMGw1ZllQWVFEU1FEcXZPdTZya0puUWctQ3pZRDFsVThJbHNJMW1PRXpEc2FETU9JVlppdk5lV21Fa241bmJnRGQ4QUhfRG9NaFFwMGoxdTk0R1p0eDI4?oc=5",
-              "published": "Mon, 23 Nov 2026 05:57:28 GMT"
-            },
-            {
-              "title": "Bank Nifty crashes over 2,000 points, plunges 3.1%; HDFC Bank, ICICI Bank, Axis Bank, SBI among top losers - Moneycontrol.com",
-              "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcjVKZTFWcGI1MjdiQWdHMmFBR0tFaFJQNUJBVlBsaVRCMzJNUWJxZEtkM0xPRXJwdUxIZllLeVEtR3VhVUgwdmx0RlFjdHRhY1BTX28zaDY4Mmo0X3ZXNjBvSFhXanNfNzVPdFRHbnJLYmxzUkZmd0RhN1NHRmxvUzUzWDUtVU1Pdkl4V3hIYzZ5Zm5JUnExbC1oV0hHaFhtVVFVODRIZXpXZFdqSVFkdWZrS3lVaktWVXhZMFBWcWJucFB1U3VLM2JnUVdtR3ZJSFMyTWtPZ3VQdmFkYjhUbjhob0pSYXFaVHhKdFhYb0x0TWstTG43VXI5SzR5UdIBgwJBVV95cUxQVW9BczM3ZzNtYjdycVYxNG0tMEV5Ykw2VGZlZzFfSU5jQ2pqeDhxd2xBMlVHcHMxZFlCeVBvZ0xxbjJYdDN3Q0ZxX19nV2I5cHVSR1JDRnd5TzdhQ2xvWUpYTUcyM0NHWWotZEROaXJhLTFoLUIyREpEZV9EUHN3Mms5Szh3dkJLSng4QzAwbzFzblJUOXlSSXA0MXVodmdkOUtWSkhrdnI3TllCNzQ3TlhHMzRXWGdQZXk2Z0VVcHhDbXJka1BJaE9PeFliVUZOUmFoMks0VXJRZkhmZ0dvc3lkRjRoUzA5bUlWMl9RZ3JMTEo4YWlKalNBb3dwOWd6ZExj?oc=5",
-              "published": "Mon, 23 Nov 2026 10:32:58 GMT"
-            },
-            {
-              "title": "Six AI-picked Indian stocks are up 17\u201326% this month - here is the leader - Investing.com India",
-              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM3pRVDZDNVdsNDU0NTFESXpjSW4wMkFFZlBfaXJYcjNpNjdWYnVldVllekpPX3g2MkZhb3FrdWFZV1dKNndOOWZtX1JyejNGWkN3c0t0WnFqVS15TWNsYkUta0t5ZS1FSGJ4ckRSdURtdFU2TFJvaFV3LWd6UmthU1NpTHhSeENVTlR2TEVycG1ud2VNbVpOSGZnUFdfS2JEa1M4X3dUNFhFUGFzcVp2dUNPNENxZ1diOUlxdGprWnlyWmM?oc=5",
-              "published": "Mon, 23 Nov 2026 07:03:32 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban",
-            "-crash",
-            "-plunge"
-          ],
-          "score": -2.52,
-          "predictedPrice": 207.68,
-          "predictedPct": -0.25,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 44.3,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 208.2,
-          "actualPct": -4.87,
-          "priceErrorPct": 0.25,
-          "gainCaptured": -4.62,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "CANBK",
-          "name": "CANARA BANK",
-          "price": 133.75,
-          "todayChangePct": -3.72,
-          "momentum5dPct": 1.02,
-          "volRatio": 1.03,
-          "news": [
-            {
-              "title": "Bank Nifty crashes over 2,000 points, plunges 3.1%; HDFC Bank, ICICI Bank, Axis Bank, SBI among top losers - Moneycontrol.com",
-              "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcjVKZTFWcGI1MjdiQWdHMmFBR0tFaFJQNUJBVlBsaVRCMzJNUWJxZEtkM0xPRXJwdUxIZllLeVEtR3VhVUgwdmx0RlFjdHRhY1BTX28zaDY4Mmo0X3ZXNjBvSFhXanNfNzVPdFRHbnJLYmxzUkZmd0RhN1NHRmxvUzUzWDUtVU1Pdkl4V3hIYzZ5Zm5JUnExbC1oV0hHaFhtVVFVODRIZXpXZFdqSVFkdWZrS3lVaktWVXhZMFBWcWJucFB1U3VLM2JnUVdtR3ZJSFMyTWtPZ3VQdmFkYjhUbjhob0pSYXFaVHhKdFhYb0x0TWstTG43VXI5SzR5UdIBgwJBVV95cUxQVW9BczM3ZzNtYjdycVYxNG0tMEV5Ykw2VGZlZzFfSU5jQ2pqeDhxd2xBMlVHcHMxZFlCeVBvZ0xxbjJYdDN3Q0ZxX19nV2I5cHVSR1JDRnd5TzdhQ2xvWUpYTUcyM0NHWWotZEROaXJhLTFoLUIyREpEZV9EUHN3Mms5Szh3dkJLSng4QzAwbzFzblJUOXlSSXA0MXVodmdkOUtWSkhrdnI3TllCNzQ3TlhHMzRXWGdQZXk2Z0VVcHhDbXJka1BJaE9PeFliVUZOUmFoMks0VXJRZkhmZ0dvc3lkRjRoUzA5bUlWMl9RZ3JMTEo4YWlKalNBb3dwOWd6ZExj?oc=5",
-              "published": "Mon, 23 Nov 2026 10:32:58 GMT"
-            },
-            {
-              "title": "Bank holiday today: Are SBI, HDFC branches in Shillong closed for Seng Kut Snem on Monday, 23 November? See RBI calendar - Livemint",
-              "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMTUtYnRNZUZKRER4dmZ2cUwxT195bzlNZkxxWklVZ0J5NXpDZ2pzdEswMnMyTVFoMFdBZ0R4c2dYbFAxSTNqVGQ5dnl4Ti1xd2lEUGZCTy1jYVJ2cFRnNHdIQUJoNjZHaGl3OVJJRmhOOHdnNHVsTDlkSE5kb1dqV3ItYU96Z25VcFB1RTFjMmEwS0hXZUZGRWJuNGlOUTdkcDZ3SmdyXzNsLWhVaThLTU9GLS1WMFdtcUhhWkxKTmlEeHpIMi15T2dpeldtdlRYZjBrTEFkdjB4WmlxT19XWHR6QU1XUXdyNjFXT0wtTHhDOFN5RXc1cC1KLU93b0NC0gGGAkFVX3lxTE1aTmVhUkM0bS0tWjlRdERFMzljV3UzVHhDc0VnV0UwaERuX3U4Zm1BaHdvbmpKaDRfV0JMNS0yZWh1MDBCYi01SEFsLWV3ZUFQZFlFVjFrY2xuYUpwYTk5TTN5eHpzMHJXcDh0MlpDZ1Nna0JKS09vN1Y1UFJXUXFjSWE3OVo2RWE4b001VWQ2elNMR1FkdW9DblRSbzMtTlBLY0NVU0oya0JyU29qUjZzcUpvaElwU0NOdlZ4QjVOa3ZOOVRyaTc1dXFSM2NYMHhaZzJBajVJUHMtb0JCMFBTM1JDQ3lfc2FfLUFEUHJOSl9GWkhEVTZjMkE0MTVReVV2QlQ5dlE?oc=5",
-              "published": "Mon, 23 Nov 2026 02:12:59 GMT"
-            },
-            {
-              "title": "Punjab National Bank Share Price Fall Streak: PNB lower - Univest",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUQwdEtZRnp5T0hDZ3NHeXZiSFZ2QWRZa0duVFR5YWo1ZXktNVhpZTFSZUtMUnJoYnp3MnR6T09KaVdJaTBLZnpJR1BwbVlrcU5YZ1AxSWItdVVhUjBPOUtPSi1zN0lEU3lRZWljd0dnQmwyUHBIMVZhczRic1E3ZWs3enhxX0ItSkIw?oc=5",
-              "published": "Mon, 23 Nov 2026 04:31:00 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban",
-            "-crash",
-            "-plunge"
-          ],
-          "score": -2.56,
-          "predictedPrice": 133.41,
-          "predictedPct": -0.26,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 49.6,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 133.75,
-          "actualPct": -3.72,
-          "priceErrorPct": 0.25,
-          "gainCaptured": -3.46,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "COALINDIA",
-          "name": "COAL INDIA LTD",
-          "price": 382.0,
-          "todayChangePct": -2.05,
-          "momentum5dPct": -3.9,
-          "volRatio": 0.62,
-          "news": [
-            {
-              "title": "Coal India unit Mahanadi's IPO fully subscribed on final day, led by institutional investors - Reuters",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTV9acWZoWWwxZ3JhWlJxWUpJYnNGclVKbFk0YjZ2cjhpLXdmYVJ0aTQ2Q09MQ0xyRXZzdWJHTldoOVBhVVdyUUJQVjJ3TjVkVTZoZ19tTE42aFhMUi03dm1Za2RCQ25QZm5NeXFzT0piU1FBVzhZSk9Hd0dHMWVmNkY1SzVfSTl3Y0h0Y1pVdWxGUnJqQzZZSmM1LVpBTDluQ0JRcFNPdXJOV3VySHdpTlR3?oc=5",
-              "published": "Mon, 23 Nov 2026 10:41:18 GMT"
-            },
-            {
-              "title": "IPO watch: Two mainboard issues to open this week; Mahanadi Coalfields, Crystal Crop listing ahead - Upstox",
-              "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUi13RmZoeFRpVTFQd19PMklTdkNjcjhneUlIVjhSV0RDakl3ZEVsTXlVTjRBUlc0V0x3eWhPU0lDXzVkeGRQY3FRZk9nczJZWWVKVGNiT1cwc0l6X1RRN0Z3VGRQZXI3NzEyTU8zY0QtX0ZDY2hCeVVBVTVwTUtubW5lT0FqcFFHZHludzNITVFGNXFrZGlLdl8wR2ppUEJCVWlKNy1rdDA3Ty1HTGtKSEtSX0RqbVFkdHVvRGk4RkE5N3o3MURWRzUxN0UwdDQ0eXdpTS1iMmVnWkRFck5Nb1l2ZWU?oc=5",
-              "published": "Mon, 23 Nov 2026 06:15:36 GMT"
-            },
-            {
-              "title": "Mahanadi Coalfields IPO Day 3: Subscribed 0.60x; QIB demand leads at 1.45x - scanx.trade",
-              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT003ekhvbl9jd3RqQ0xkYW50QzFOQzFkUGpyQTl4OFhWNHFWRC1qLUNRVWRzaV91NWlFTlhjUlFhUUJRMC0yZ3Nia09sQ0thR3dwVUJNd0xMbjRZdVFIUlQ4YkFWeWh6OXQxSnh2dVZzdXZWeWFkaG41dXpTZTlkcENnZE5UUDY4ZXZSSVRMdE5uSnp2TmRlUFZhbUg5dENKRWwxYXNmQVhHbTcyemotY1ZZZXA0cDlMNTl1RWtvcDQ5cDI3OTVoVlVlU1dEM1psUFYzX2hfN3E4SW8?oc=5",
-              "published": "Mon, 23 Nov 2026 06:03:37 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.57,
-          "predictedPrice": 381.02,
-          "predictedPct": -0.26,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 51.3,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 382.0,
-          "actualPct": -2.05,
-          "priceErrorPct": 0.26,
-          "gainCaptured": -1.79,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "GAIL",
-          "name": "GAIL (INDIA) LTD",
-          "price": 185.6,
-          "todayChangePct": -3.05,
-          "momentum5dPct": -0.75,
-          "volRatio": 0.43,
-          "news": [
-            {
-              "title": "J M Baxi Group buys 51% stake in San Maritime; enters shipbuilding - ET Infra",
-              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjRWNXdKWDFFenFWdUdobFZUa0xTUWZJMWExVThQNVgtalVGZzRzZEZXWk1KTExaU2J0ODVHZkdMN1BEYzRhdkFicU85aVFKemloT25VOW9FaG9OTGFtVFV2WWgxM2NKQnc0SERYemc5cWVSd0tDWDBfYnpwTWdXLXhpWmJIUmNYUGRRQWZObklKaWVRUW5Wc1lHd09saXEwdWMzdjNwSmhJVmdWX2s2NzhsUkNLMG16Z1BhNHFXUTMtUmE5OFBTdEdXa3phTW92WDRF0gHXAUFVX3lxTE4yb08zU1h1SFFKZ1JxaGJyeDZyRTNzQ2VKVHVJT1ZxdXRCQU8wc2V0TU5RV3NWV1d1QnRwOXdaMHZrWjRpbXBhaXdDNGJrdnZzaE9BQ3JzQ28ybEVnNnZHb0MyeWRqSm9pdGZVV1gxOHlaeEZTanV1R1V4clh5MHU3aThQZ1BsdnhCb1dWNUVwS3B1QTV3d3lrWUJuRm13d0c3Z2lRZjVOdFluOTRIZDdaX0xrWnNtVGI3aWNvM0JURlc4b19LRHRvY3Q3VFp0QWlCaVFXQkVF?oc=5",
-              "published": "Mon, 23 Nov 2026 09:53:56 GMT"
-            },
-            {
-              "title": "GAIL (India) Ltd Sees Sharp Open Interest Surge Signalling Strong Market Positioning - MarketsMojo",
-              "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc0UtU19EaW1IdGRJSXhWYTk4Nk9BVEk3YVFEREFhQTFpdFpiSjJPTHpVWUxtY0dKNUhuUU8tUmVnY0RKWlU0SUJKWWNsVE5YM1IxYnJWMWlCYnZrZkVPUTBRUmtvbVJVZEM3SFZ5OEd1TWpXMGlJaWliUkZwUW5weFgzYUhRRTAwbG9Cd1FoRXVLNVNWMHhxZ2RVaWtJZjdSNGJFa3o1TUZ3ZGQ4UFBNZEZPUkdhVnBfenBydF9tRkVRLWZtYldoWWc5TnU5NUpoeERiRUoxVQ?oc=5",
-              "published": "Sun, 22 Nov 2026 20:56:15 GMT"
-            },
-            {
-              "title": "Petronet LNG vs GAIL: Natural Gas Stocks Compared 2027 - Univest",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HamdMQWh0Sy1Jc2NNTjR5M0p5SGZldVpNUVdmc3FXc05vUWdnT3dVdFo0ZUlQZzBvY3JRYXd4NzJzaThiaFI3VUpFc2Z0NEdLcmlXaDFYR29mU1IxSlpQZ05FUUhRY1dGSDdISW0zRnV6UTQ5?oc=5",
-              "published": "Mon, 23 Nov 2026 07:45:00 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.57,
-          "predictedPrice": 185.12,
-          "predictedPct": -0.26,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 51.3,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 185.6,
-          "actualPct": -3.05,
-          "priceErrorPct": 0.26,
-          "gainCaptured": -2.79,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "SAIL",
-          "name": "STEEL AUTHORITY OF INDIA",
-          "price": 162.0,
-          "todayChangePct": -1.29,
-          "momentum5dPct": -4.0,
-          "volRatio": 1.03,
-          "news": [
-            {
-              "title": "Steel Authority of India Limited Stock 12\u2011Month Price Target Cut to INR 189.91, Implies 16% Upside - TradingView",
-              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN01PQVdIWXByWjZUWUZXNmRBMVQ5cXFmb2IxdTlzYU95ck5NSDUxMXdNbHBObXJZRXZMVFlXZkdDenoydmZ6bHZVY3VFeVRlcGpyT0N5QnU1cjA5YU5fbzAxUWZfbWhsRkljNVB3MHBWYnVJUTE2UE5Nb0NSY1pGYVhEMVVhUWV3N3JDZ0pNaVRLNWYtRlQ4alRoYU5oRXB4UXRUaUZueDlIY2J3UXd1QjdOOXdTWEZ5VkRfMFNRZjNjQlJDVzVVbVdhRUttRHpGeEtURVFGVklfTUtickM4dUNmelRGbDhZdk9SZWloaw?oc=5",
-              "published": "Mon, 23 Nov 2026 07:20:00 GMT"
-            },
-            {
-              "title": "LiveLawBiz Arbitration Cases Weekly Digest: 16 - November 22, 2026 - LiveLawBiz",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWliRXdyVkFITFl2cTRkUHZ3NVZONV92UEVuMVFGUFVIV1B1VV9LOTBkX3RMLUxjMmtCQW1DVV9TZFRCd1JIZEdqdUJFMV96bjRrRmJJLWJ4VUFUcnRjWlZjR28tRDZnZXU0TDMzQWREWTg5Z25ycmtQelNEOGM2WUZVc29WbjBQazEtNjk4VW1zaFI3LUc1M2MxRUNnNnFULXdSQVZBczc4Sk5Zc0laOWlR0gGyAUFVX3lxTE5taWJFd3JWQUhMWXZxNGRQdnc1Vk41X3ZQRW4xUUZQVUhXUHVVX0s5MGRfdEwtTGMya0JBbUNVX1NkVEJ3UkhkR2p1QkUxX3puNGtGYkktYnhVQVRydGNaVmNHby1ENmdldTRMMzNBZERZODlnbnJya1B6U0Q4YzZZRlVzb1ZuMFBrMS02OThVbXNoUjctRzUzYzFFQ2c2cVQtd1JBVkFzNzhKTllzSVo5aVE?oc=5",
-              "published": "Mon, 23 Nov 2026 08:59:51 GMT"
-            },
-            {
-              "title": "Stocks to Watch Today, Nov 23: Tata Steel\u2019s \u20b915,511-Cr APL Apollo Deal Leads - NiftyTrader",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQazM3eVp5T29LOWV6WjR4bmtXNTc1NVdpdmdlRzdQdEItWmtaUkI5SVA1dC1aN2RCNTkyWmJWb0dxeURwYTRFRWwyN25IWGdtU1JHdXU2aU5GeWItcnh0QkhJdWZ5UFRtcHl1OEtMUExlV01XQVRLTG9EUEZ6dVRfdQ?oc=5",
-              "published": "Mon, 23 Nov 2026 03:18:48 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-target cut"
-          ],
-          "score": -2.6,
-          "predictedPrice": 161.58,
-          "predictedPct": -0.26,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 47.8,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 162.0,
-          "actualPct": -1.29,
-          "priceErrorPct": 0.26,
-          "gainCaptured": -1.03,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "BANKBARODA",
-          "name": "BANK OF BARODA",
-          "price": 275.58,
-          "todayChangePct": -3.98,
-          "momentum5dPct": 1.99,
-          "volRatio": 0.88,
-          "news": [
-            {
-              "title": "Bank of Baroda sets Dec 21 EGM for shareholder director election - scanx.trade",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjJkVEh4QTNHNFBhTEswNldOY0FITFlPd3lTQTBlN2h6ZWQ2SHowLURXd3hJTGhqZmx0SldkMHZKTXk1MXVKek5sczdCeFUwZFNuSXQxOGNjcEEtb29tT3JybVpkNGVVUDAzNFdyZmdsV0pBSDJSeFNtcEdPZ0NzZ3AtMGlzV0ltamlfSEp4X1RTZ1V0QVVCR0hMeEZlVnBVbzdxeVBYNnNvVXd0cDliNWkwV18?oc=5",
-              "published": "Mon, 23 Nov 2026 05:44:27 GMT"
-            },
-            {
-              "title": "Bank of Baroda (NSE:BANKBARODA): What Does Its December 2026 EGM Agenda Cover? - Kalkine India",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUVmUUtiV2haZDRTdlc0SkVLWGFtMXdvU01mY1pVVjhVRmJ4cTZVVjB2THVGU0pXa0NvQzRyZkx4LUMwS2JZRF82ZkpmaUtLSjlPbFFHSkdxUlRJYUZPWDRyLVc1cWY4eTR1anRFc3R5WnQzQUlpZTJTeVNWTlVHRFZrazdJOHk1Y1pId25UbjhSdFVibjYzMmpEQjlrUEVhLTNySER1cjNLRlBHM2lxLWxVMFNhejNzRHZ2Ul9R?oc=5",
-              "published": "Mon, 23 Nov 2026 05:24:00 GMT"
-            },
-            {
-              "title": "Top 12 Bank Stocks To Buy In India November 2026 - Samco",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTJGTjNBTndCWnlCMVF4am9OclFTVEN0clJWVXBKc3BWX0E4bDhwTUxlVWFKd0xReUJWSVl6T0M3UnExVHowUHZHdkExQ016S1MtX1lJdjNKYUNoRzBpM19fbTZYeTNOVGpNY0NPMTQydUdvWDZWMGFveE12Umh4eVRkVC02b1FMYVJhZQ?oc=5",
-              "published": "Mon, 23 Nov 2026 06:51:00 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -2.67,
-          "predictedPrice": 274.84,
-          "predictedPct": -0.27,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 46.1,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 275.58,
-          "actualPct": -3.98,
-          "priceErrorPct": 0.27,
-          "gainCaptured": -3.71,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "IRB",
-          "name": "IRB INFRA DEV LTD.",
-          "price": 17.4,
-          "todayChangePct": -3.6,
-          "momentum5dPct": -3.97,
-          "volRatio": 0.89,
-          "news": [
-            {
-              "title": "LCC PROJECTS LIMITED Share Price - Upstox",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ua1JtRk9uOHVZMk1wWVRFU1hqdjJncUdzYjNJRXdCWGJ2OWZSaFlqejRQRzFHR2dLWXp3TG9zMUdaVTg1QlRFclBfbFpXaGd3UWpoc0FLa2xZLTA4Q2Q1UGJ2bUpvWC0xMGhv?oc=5",
-              "published": "Mon, 23 Nov 2026 04:58:16 GMT"
-            },
-            {
-              "title": "Ajwa Projects Limited Share Price - Upstox",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIeFBHQUYzTVQ0dXI1dkJnVlZZTFk5NFJuRzd0MDZnS1RHUzRLVlhxZGo2U1VaRVA3eEZmelRaLWpTNnpvdWcyYk5kTFlaVlFLeVVPQjdnVGVISk5TS0VVUHhyMVRkaUlOSkx3SA?oc=5",
-              "published": "Mon, 23 Nov 2026 04:25:24 GMT"
-            },
-            {
-              "title": "AB Infrabuild Share Price Today: Price Rise and Valuation - Univest",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IYnNYY3g3WWNjM0RWVkZtQmpGZ3VDekQyN2dGSTlXZmlGLTBzRElDSUkzUW1oU2tqNHR2NUdnMjM3UVBJanM1OW4xS0lkLTMwVVdjZmxNTjVxZFBxdzNoZXhHeDYxYkRsVkZxUFAtdVFWeHkzVzRwV2xfUGZpOHc?oc=5",
-              "published": "Mon, 23 Nov 2026 04:24:00 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -2.96,
-          "predictedPrice": 17.35,
-          "predictedPct": -0.3,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 54.8,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 17.4,
-          "actualPct": -3.6,
-          "priceErrorPct": 0.29,
-          "gainCaptured": -3.3,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "VEDL",
-          "name": "VEDANTA LIMITED",
-          "price": 235.53,
-          "todayChangePct": -1.05,
-          "momentum5dPct": -6.91,
-          "volRatio": 1.05,
-          "news": [
-            {
-              "title": "Weekly Recap: Shares fall, Citi cuts target and Agarwal opposes transfer - TradingView",
-              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWJmcDBoNDhtbkNfQTJ1RkRvVTItVzVScm9sRm5XcV85R0ljaGpqZGVLYURSV3VRSkJxdlFNeG93YkROemRQekxQcHFUaEJmdWJiTWVad0dyeFY0eDlyNDhWdTNtWWZpMWwwRjc4aUNkYVN3bHE1TDZxbl9EWVI0UXdVN1NuQnJUcGtsd1dDTm51UXBRNHZ0dlBacmQtcV9zQTlKeGRpc2dBUXZZdThSSHBrUUN3R2g1TjZZTmVNZmUwa2YtSVUyUXVkLU0?oc=5",
-              "published": "Mon, 23 Nov 2026 01:00:00 GMT"
-            },
-            {
-              "title": "VEDPOWER Share Price Today - Vedanta Power Ltd. Stock Price Live NSE/BSE - Univest",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wMThQR1piQlBjQ2VNWnZrSklEUm1ncjBFc1ZfbjM2Y0xfUlFXV0VyNTM1dVVpSnlDQVVESll5SjM5UVdWS1VRS2Fsbll1alBUZ2lkZFBpMGdfdjY2eEZXZ0wzUjROQ0Q4eXZ5YnI1RUIzNWNaLUtfQ2pR?oc=5",
-              "published": "Mon, 23 Nov 2026 00:47:13 GMT"
-            },
-            {
-              "title": "Vedanta Aluminium Shares Today at Nifty 50 and BSE Sensex \u2013 November 23, 2026 - Business News This Week",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPckNrYmwxcHY5RXlMZzNsczlBaXgzUHNGNVFuTmRyX3NMNU02QV9yS2p0Vm0zckRLRXM3a3NmMFB3N21GVE1iVTkyMWNSVHZJXzJZZDYyZkRnMGhxV004UFU4TmtIUEl6MktfNjJTcE0xeWdxT08xQjlveW5PZTR2c1N4bW1xWVhWaWhiTThxYmNXdFl2azdHTkdWSEJrMnpnMVd4SEpWMXN1dWVTLWtWYnMwa1VQQk1Z?oc=5",
-              "published": "Mon, 23 Nov 2026 05:46:07 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-cuts target"
-          ],
-          "score": -3.18,
-          "predictedPrice": 234.78,
-          "predictedPct": -0.32,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 57.4,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 235.53,
-          "actualPct": -1.05,
-          "priceErrorPct": 0.32,
-          "gainCaptured": -0.73,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "RPOWER",
-          "name": "RELIANCE POWER LTD.",
-          "price": 17.24,
-          "todayChangePct": -2.38,
-          "momentum5dPct": -4.59,
-          "volRatio": 0.87,
-          "news": [
-            {
-              "title": "Mukesh Ambani\u2019s next big bets for Reliance - Business Today",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeW1MNWJuczZkMnhUQURsRUpmbElZbG5kS1VqbTF2Um4ycm9wajlzWVpnNld5QUJ4blRpNFdQdnFYMVhfcmR2TXQ1RmNpd2x1ZUQ0TnhKTnhYckRHMmNxc3J0YTEyTFh2Z3B6SG9WakZXbnpCQllVYUhNQkR5SlhZTTJGaGtFUFh0d2g0eEVQSmlORVM0UGc4Ukg5VGp4M0NDS3VDSTc3VmVRZjhKSEtybG40MnNBUdIBuwFBVV95cUxPNU9xRW56TDNPeTFqTHN6ek0zaXdZQ0x1WGtBSXQ0eHozTXBqZk94X19qbzVRMGotZlBWMHFKeHEzN1JwQmFIcmJKQWVyYnAxczlydU91dEpoaUppMHpOSmpmc2dycTFVNG5VaXh5ZEVuMi0zNk1ZQ0FXeDc4bWpIYzR4LWtpUTZ0UlJfQUJZM1Z2UFZNcHkxcF9LM05ROGs1WGxmSV9nOGEyeW5pN0s1NlhWWjQ5Zk5ianZB?oc=5",
-              "published": "Mon, 23 Nov 2026 10:10:11 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -3.53,
-          "predictedPrice": 17.18,
-          "predictedPct": -0.35,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 58.3,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 17.24,
-          "actualPct": -2.38,
-          "priceErrorPct": 0.35,
-          "gainCaptured": -2.03,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "TATASTEEL",
-          "name": "TATA STEEL LIMITED",
-          "price": 163.0,
-          "todayChangePct": -8.43,
-          "momentum5dPct": -10.57,
-          "volRatio": 7.24,
-          "news": [
-            {
-              "title": "Tata Steel divests tubes biz: Will it unlock value? What analysts say - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT21RbGNFdnozWGhFVGg1c2ppb204RGRaRTBxLVRDUjhHYU9yNXR0d3pJbXhkVElWcWxmTFV0MWpRUURMeGI4ODVpMjRDRUpEY01EcUsyVUswNXZiRzlCX09hNmN3ekNCN1NxTHh1SEp3dy15cU01SVJEUElaTEVVQVV4RlJwVy1scGZ1SDcyTGpPNlVvS29GVFIyekt6N0wwdl9HdVlaNjZRNGtXWDFLT3M0RXVCcm1ZaGNlaTlEUUVmZG1pMmNRSmh3dHhJelZsbEJnT0s5cmlHT3F5Y1dZOS1tY2hmQjhSQVItRmtR0gHzAUFVX3lxTE9iM1hwNHNzSlNETHBycTM3V3hnYnYxWWhWZm9vdHg2dEZiV2wzU0NGUWVLakg0b0RIc1BTdnE5c01MdGtjaWFTblozZTVLQmx5c0YwTEd5YmhES1FSY0xCUEVYN3otNFdLck1MR0loWllPNC1MY2FBYkpwUFlPVEZ2SmVGcGxpd0ZsMUtmd0Myd3VROVBZVHhPeGhkb2dINXJmc0ViYlZSSWdPbGw4Q3dxdEdnbTdmUGthTHpicTVydklRa0VVVVNEdklsMTBIQVFvNzhSWE5jeXpYUGZBUWpzRDlUajFpT29WZ0JJYnY5eXdHWQ?oc=5",
-              "published": "Mon, 23 Nov 2026 04:57:31 GMT"
-            },
-            {
-              "title": "Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares - CNBC",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jeEdMSW5TM2dJdzk1MGFKRHVtTnVUNmtNQWJzbC1NeGhVRnJfQTlCNDVYcl8xQ3dCTkgzLWZYUzhJeklkd1BMWjFLYjBwcFZ3cUVnTzVvbC1jWHcwY2RfQ0xtdHUzTVBxU24tck52bEZIYTRVLUZ6YThLZ2w2SHfSAYQBQVVfeXFMTTJDUUREdXJ4bFhIUzU3dXhNUXdJVnBrVGpIek92RVMyQkpWVXZrRHBjbzlIaEF3a2RQYVNuNkdscmNYQ3pYbkVKX21TdFNqMHN1NGUyZzhrRHZoTkdtVmJXN29iN3FHdUlVUzJNQXZpcUxhUGxLMnNIR2N0ZFhpdkdLZzU0?oc=5",
-              "published": "Mon, 23 Nov 2026 04:17:00 GMT"
-            },
-            {
-              "title": "Why Tata Steel and APL Apollo Tyres are down today? - India Infoline",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFM0U3BPMElyVWNYNzVvX0RVWW1rck53T3NlekFGeGdMN2tuNWhtaExpcFZ6Y2cwOVRxRDRWRzlnQnNrYW1lVUg4bkNRVUNDTnhzWEV2M0djZGRGZDhPbWJvU1RlWWVqdU1WSEsxRkFZRkFLLUR3SEhueFV5aXhKWkpFWm03TEphQXlUOFNqbFBwdUlGVnZOcl92WQ?oc=5",
-              "published": "Mon, 23 Nov 2026 06:30:37 GMT"
-            }
-          ],
-          "sentimentScore": 0.0,
-          "sentimentTerms": [],
-          "score": -3.86,
-          "predictedPrice": 162.37,
-          "predictedPct": -0.39,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 45.2,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 163.0,
-          "actualPct": -8.43,
-          "priceErrorPct": 0.39,
-          "gainCaptured": -8.04,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "ASHOKLEY",
-          "name": "ASHOK LEYLAND LTD",
-          "price": 158.7,
-          "todayChangePct": -2.85,
-          "momentum5dPct": -4.67,
-          "volRatio": 0.65,
-          "news": [
-            {
-              "title": "Ashok Leyland Delivers 1,000th Vehicle to Thriveni Transport and Logistics - Motorindia",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3VJeEN0M0VCWkMtQmNRX1JvV0htMHBnN0tfYkpQTENyanVNRkFuSFNQd08tMUktNzdscU84dXktb0tsTmlkdEZXMlJmOW1ySmtKZkxISU4xc003dWJCT1BrRi11RjdQbDBWZVREQm1RcUdXT05BRXBBMXAzWG50OEM0T04zN0lxXzRHand1b3Rab2tXalhuODlRVUJ0MjRtQ1pBdjZlRWd1QQ?oc=5",
-              "published": "Mon, 23 Nov 2026 09:17:53 GMT"
-            },
-            {
-              "title": "Dalmia Bharat approves \u20b9700 crore share buyback via open market route - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3kxamlXUnBEUGFVM2tzc3BnU2ljMFJLQ1dYa0c1VE5XeF9YUmFkU3hsenlDcWV6QnpxcWhVaWRBWFJCNEJ5ZWZKdERXOE1jVUxSNE1PUy1RQTg2akFZbWpad0lIWnFvX0VSa0YxYnVsV3RUbnhwWFRSNlM5ZmQ5c1lPNUZWbGhoeGxMaUVSdHp0QldKSmdmbTlBSkwxQ0VpT3NzTDVMR0hEQzJyaVFrUFhtMEJ5TFBJT2pNUjItNkpJX2thLXp1MTZnV0R4TXdKZW9r0gHYAUFVX3lxTE9IUFNDYU9xVS1fOFhYM21vTDdwU245UmJtRGltQVJpSkxxZ0p4LXpSV0p6TzhzaVdDOVNQZ1pqaklaRTRXbmxMMmN1YXZHdEtxVHpHVGowdF95ekdZUXkxQnpjRk1OVUZtdEZZUU9Ob1h5YVc5NjZwakFlMjF0dEZwaHVTdmlOWXM5YnhucUhqbkthYzRITEdMSVdFSzdIYnpZQXR3VEpDdmdzMnpvX0oxTEZwSGtfY0dkMTlTT25NSnJ1Z3BDbF90U1k4dmtWUFRPYkFLWjdSWg?oc=5",
-              "published": "Mon, 23 Nov 2026 08:24:51 GMT"
-            },
-            {
-              "title": "Banks ramp up short-term borrowing as loan growth outpaces deposit growth - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZUl1cmI3bTJ3NVR2OWhza2NhWmtMQzI5WjdrYTJRVHdrMzNwbHViOEF6Y25lY1AtTjk5TGstWWtNc2NxSnlFcVpYaUxydG5JU2hpMGpESVFZcnQzSERrYmh5a29xZlNOV2hDNmFIeWFKVmpQYkhaby1ZeHczR2tTS0h2Snh5UUR5WWI0bzdxZUVTaF9vSzZFWnU5N3NCbmxyN3BER3A1cGdyamItR0VNcVdEeDhKR2JxOTUtQXptUEFWQi02cDkyQkFCUGQtTUdNTjdhcDNyc3Z3NXc10gHiAUFVX3lxTFB3dnhFbUdXLVFUYlAxTXd6ajBUQk9lQzJkdDZJWkpLRlFJYkJXeGRiZEJibWZaM1V5Vm4yak0xbmdTVmk0X2ptUjlpaTdiS3ZjSXhsSWRjTVpLVHBtdEFlcmVqek1LY0xtY0d5ZmIycnNuYm5keWU1d21WTDdRcmZSTEpTcHFwMnV3cUpITE1ILXFjNWRyeGpGdXJyanlLWmNXUkR0VUdlU2dsTkVlMlNtRWJBUm8xVlNmNlM4dTRHTVZDNkpYOG9oSUxZNjJwY09GcE8yUlgwRmRxakd5Qk5wcFE?oc=5",
-              "published": "Mon, 23 Nov 2026 08:24:22 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -4.12,
-          "predictedPrice": 158.05,
-          "predictedPct": -0.41,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 54.8,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 158.7,
-          "actualPct": -2.85,
-          "priceErrorPct": 0.41,
-          "gainCaptured": -2.44,
-          "directionCorrect": true
-        },
-        {
-          "symbol": "TATAPOWER",
-          "name": "TATA POWER CO LTD",
-          "price": 328.0,
-          "todayChangePct": -3.44,
-          "momentum5dPct": -5.07,
-          "volRatio": 0.78,
-          "news": [
-            {
-              "title": "STOCK OF THE DAY Buy Adani Energy Solutions: SL 1455 Tgt 1495, 1510, 1525 Co. entered into an agreement with West Bengal for 1750 MW renewable energy for 25 years #StockOfTheDay #AdaniGroup #AdaniStocks #RenewableEnergy #StockMarket - Facebook",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR19kN1ZrRW02NVhteUVqOUhQOFFVeEFiRlNCN01EaXR4WmhwNG5ob25IZFplOXlBSUhwdm9sTWNINWhYaFJ4a3pjNWdUVEpoUDJhT2czeF9RSVBsVFhGN2xmcW85bW5hSTVfQlAzSGUwQXhBXzlmbjRSWWNoTVVENXgxS1FUMnk5WGI2UGFzT181bWFvUmtlMEZYek53Uk9OM0VnQTRpWDhvaXlUbW80MHczdkdqQ1ZPdjZnQlc1ZlB3aWtxVmpzNFZwVmZRTFpmR1ZUYWkzYmNSeGVPSnpKanh3?oc=5",
-              "published": "Mon, 23 Nov 2026 03:55:22 GMT"
-            },
-            {
-              "title": "Milky Mist gains 5% on JM Financial's bullish call, up 140% from IPO price - Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3lLcUZwUUV0VnRiWU5xWEdZMy1RN1Zlb2wyOXlqVXFScENfa3hLWUdsMkVtSHVhVTdWRXJaZHMxS0cyenN5Y2RXVF9HUkFwV01QRDJDWDJuWDd2TWJWQ0ZZb3hIenRpOUhPTWpGV2VQSV9tckhHVW5YbE5RT1pOOGMtbWUwX1dCbDEwZnQ3VlNIUVpwc09aZkxZcDlJRkNKYTFXQzh0NzE3VDFpT0JuNG9HZUxZQ0NGNGpPS3ZoN3dSbFl3bWxEMlhfOWNCM2N5aDY2R9IB2gFBVV95cUxQYVBuc190YXI2cHVOeXNjbVBOYVRXbUxUMkdkRHJrcjdaRmQwSWhKY3JsY0VQb1JLRGVaTUxmX25GNmNWZ2lEZGhJX0VSMlFBUTZ2cmJ4UVNXQURIYXNWZGpyamFtUS1TOF80YnMwRVNONFE2NEgzNmVMZjZ2YWdGLXowZW11ZFBmNE1vaGRSaHNyQWtOdlR6OHdaN2RTWGxfSmp2T2xpX2FjYmVNOTJidVpUQ005X0VqbzZrU0h5YVJCdXNrc2RsTUFoQ1RNV1VIS3hDVmM0ZUhVdw?oc=5",
-              "published": "Mon, 23 Nov 2026 09:36:05 GMT"
-            },
-            {
-              "title": "Banks, NBFCs, autos and real estate after Q2 FY27: Where Motilal Oswal sees growth and which stocks to watch - The Economic Times",
-              "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOR2NuN2VuMm1YTEl5NWpZTExuSHB1a0NjUDdrMk5JQThDam9qdVlMQVVwU2hXYUxCQTJtdDkxLVBOSFdlS01TdmJlQW5tS1J6emo2eE5nQXVGLXlwRU0xeHhLdGlHajFNdFp5MExaZkZOSnNQZm9UdTdiZGZCcmI4TnRCRDZNbGFxVWFHNndLaU1NeE9pNEtrSVFXNzlwYmF4VmJmdnQtSWw5T2Uzb2F3TkQyREVvTHdmazBnYnZVSUlmUFhEN2hIc1NHek4ya3lTcGc5SU4tTjZWZy05VHhMd0NHOUx6cUdYNmg1QnlISTdzRXM3QktQODczYklYZkZ6cmk0bXBjdmE3WlJtaUw1ZDMxcVgyVmZDakhJVzI3UTdnaTB5dXc5c3A5OXA5Ny12TW9ZWU5qQTZBd3NPcktYLXJ4Mm1hM1Y1WjVCU1gzZExaZllLak5BWTJlN2NJaWpm?oc=5",
-              "published": "Mon, 23 Nov 2026 05:12:12 GMT"
-            }
-          ],
-          "sentimentScore": -1.0,
-          "sentimentTerms": [
-            "-ban"
-          ],
-          "score": -4.32,
-          "predictedPrice": 326.58,
-          "predictedPct": -0.43,
-          "trackRecord": {
-            "checks": 115,
-            "hitRatePct": 53.9,
-            "avgErrorPct": NaN
-          },
-          "actualPrice": 328.0,
-          "actualPct": -3.44,
-          "priceErrorPct": 0.43,
-          "gainCaptured": -3.01,
-          "directionCorrect": true
-        }
-      ],
-      "marketStatus": "post-close",
-      "actualsRecorded": true,
-      "summary": {
-        "date": "2026-11-23",
-        "correlation": 0.636,
-        "hitRate": 88.2,
-        "avgPriceErrorPct": 0.19,
-        "checkedCount": 34
-      }
-    },
-    {
       "date": "2026-11-24",
       "lastUpdated": "2026-11-24T23:35:30.730078+05:30",
       "predictions": [
@@ -39267,7 +37963,12 @@
             "checks": 145,
             "hitRatePct": 50.3,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 147.9,
+          "actualPct": -3.94,
+          "priceErrorPct": 4.76,
+          "gainCaptured": -4.57,
+          "directionCorrect": false
         },
         {
           "symbol": "IOC",
@@ -39304,7 +38005,12 @@
             "checks": 145,
             "hitRatePct": 51.0,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 145.89,
+          "actualPct": 1.31,
+          "priceErrorPct": 1.18,
+          "gainCaptured": 0.9,
+          "directionCorrect": true
         },
         {
           "symbol": "YESBANK",
@@ -39342,7 +38048,12 @@
             "checks": 145,
             "hitRatePct": 45.5,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 21.55,
+          "actualPct": 1.6,
+          "priceErrorPct": 1.21,
+          "gainCaptured": 1.24,
+          "directionCorrect": true
         },
         {
           "symbol": "JPPOWER",
@@ -39379,7 +38090,12 @@
             "checks": 145,
             "hitRatePct": 53.8,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 10.37,
+          "actualPct": -5.04,
+          "priceErrorPct": 5.5,
+          "gainCaptured": -5.2,
+          "directionCorrect": false
         },
         {
           "symbol": "VEDL",
@@ -39416,7 +38132,12 @@
             "checks": 145,
             "hitRatePct": 56.6,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 219.2,
+          "actualPct": -1.7,
+          "priceErrorPct": 1.89,
+          "gainCaptured": -1.85,
+          "directionCorrect": false
         },
         {
           "symbol": "SAIL",
@@ -39451,7 +38172,12 @@
             "checks": 145,
             "hitRatePct": 51.0,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 142.4,
+          "actualPct": -5.44,
+          "priceErrorPct": 5.91,
+          "gainCaptured": -5.58,
+          "directionCorrect": false
         },
         {
           "symbol": "IRCTC",
@@ -39488,7 +38214,12 @@
             "checks": 115,
             "hitRatePct": 54.8,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 429.8,
+          "actualPct": 0.74,
+          "priceErrorPct": 0.59,
+          "gainCaptured": 0.6,
+          "directionCorrect": true
         },
         {
           "symbol": "MOTHERSON",
@@ -39507,7 +38238,12 @@
             "checks": 145,
             "hitRatePct": 46.2,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 165.12,
+          "actualPct": -0.83,
+          "priceErrorPct": 0.98,
+          "gainCaptured": -0.97,
+          "directionCorrect": false
         },
         {
           "symbol": "ONGC",
@@ -39544,7 +38280,12 @@
             "checks": 145,
             "hitRatePct": 43.4,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 213.3,
+          "actualPct": -1.25,
+          "priceErrorPct": 1.34,
+          "gainCaptured": -1.32,
+          "directionCorrect": false
         },
         {
           "symbol": "NMDC",
@@ -39581,7 +38322,12 @@
             "checks": 145,
             "hitRatePct": 53.8,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 62.25,
+          "actualPct": -4.01,
+          "priceErrorPct": 4.24,
+          "gainCaptured": -4.08,
+          "directionCorrect": false
         },
         {
           "symbol": "BHEL",
@@ -39616,7 +38362,12 @@
             "checks": 145,
             "hitRatePct": 46.9,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 434.7,
+          "actualPct": -4.25,
+          "priceErrorPct": 4.5,
+          "gainCaptured": -4.31,
+          "directionCorrect": false
         },
         {
           "symbol": "POWERGRID",
@@ -39654,7 +38405,12 @@
             "checks": 145,
             "hitRatePct": 39.3,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 266.2,
+          "actualPct": -0.19,
+          "priceErrorPct": 0.24,
+          "gainCaptured": -0.25,
+          "directionCorrect": false
         },
         {
           "symbol": "RVNL",
@@ -39691,7 +38447,12 @@
             "checks": 145,
             "hitRatePct": 55.2,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 172.7,
+          "actualPct": -3.95,
+          "priceErrorPct": 4.14,
+          "gainCaptured": -3.98,
+          "directionCorrect": false
         },
         {
           "symbol": "TATAPOWER",
@@ -39726,7 +38487,12 @@
             "checks": 145,
             "hitRatePct": 57.2,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 319.0,
+          "actualPct": 0.9,
+          "priceErrorPct": 0.87,
+          "gainCaptured": 0.88,
+          "directionCorrect": true
         },
         {
           "symbol": "UNIONBANK",
@@ -39764,7 +38530,12 @@
             "checks": 145,
             "hitRatePct": 45.5,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 197.95,
+          "actualPct": 0.98,
+          "priceErrorPct": 0.95,
+          "gainCaptured": 0.96,
+          "directionCorrect": true
         },
         {
           "symbol": "IRB",
@@ -39801,7 +38572,12 @@
             "checks": 145,
             "hitRatePct": 55.2,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 14.43,
+          "actualPct": -6.12,
+          "priceErrorPct": 6.51,
+          "gainCaptured": -6.13,
+          "directionCorrect": false
         },
         {
           "symbol": "TATASTEEL",
@@ -39836,7 +38612,12 @@
             "checks": 145,
             "hitRatePct": 45.5,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 153.9,
+          "actualPct": -2.56,
+          "priceErrorPct": 2.62,
+          "gainCaptured": -2.55,
+          "directionCorrect": true
         },
         {
           "symbol": "COALINDIA",
@@ -39871,7 +38652,12 @@
             "checks": 145,
             "hitRatePct": 51.0,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 377.6,
+          "actualPct": -1.2,
+          "priceErrorPct": 1.2,
+          "gainCaptured": -1.18,
+          "directionCorrect": true
         },
         {
           "symbol": "ITC",
@@ -39906,7 +38692,12 @@
             "checks": 145,
             "hitRatePct": 44.8,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 294.8,
+          "actualPct": -1.09,
+          "priceErrorPct": 1.08,
+          "gainCaptured": -1.07,
+          "directionCorrect": true
         },
         {
           "symbol": "PNB",
@@ -39944,7 +38735,12 @@
             "checks": 145,
             "hitRatePct": 49.7,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 142.99,
+          "actualPct": 0.59,
+          "priceErrorPct": 0.63,
+          "gainCaptured": 0.63,
+          "directionCorrect": false
         },
         {
           "symbol": "WIPRO",
@@ -39979,7 +38775,12 @@
             "checks": 145,
             "hitRatePct": 46.2,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 182.92,
+          "actualPct": -0.14,
+          "priceErrorPct": 0.07,
+          "gainCaptured": -0.06,
+          "directionCorrect": true
         },
         {
           "symbol": "ADANIPOWER",
@@ -40014,7 +38815,12 @@
             "checks": 145,
             "hitRatePct": 49.0,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 184.19,
+          "actualPct": -1.45,
+          "priceErrorPct": 1.39,
+          "gainCaptured": -1.37,
+          "directionCorrect": true
         },
         {
           "symbol": "NHPC",
@@ -40039,7 +38845,12 @@
             "checks": 145,
             "hitRatePct": 49.7,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 76.29,
+          "actualPct": -0.33,
+          "priceErrorPct": 0.24,
+          "gainCaptured": -0.24,
+          "directionCorrect": true
         },
         {
           "symbol": "RPOWER",
@@ -40074,7 +38885,12 @@
             "checks": 145,
             "hitRatePct": 60.7,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 14.28,
+          "actualPct": -4.61,
+          "priceErrorPct": 4.69,
+          "gainCaptured": -4.49,
+          "directionCorrect": true
         },
         {
           "symbol": "ZEEL",
@@ -40109,7 +38925,12 @@
             "checks": 145,
             "hitRatePct": 51.7,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 53.9,
+          "actualPct": -6.57,
+          "priceErrorPct": 6.88,
+          "gainCaptured": -6.43,
+          "directionCorrect": true
         },
         {
           "symbol": "TRIDENT",
@@ -40144,7 +38965,12 @@
             "checks": 145,
             "hitRatePct": 49.0,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 23.75,
+          "actualPct": -2.38,
+          "priceErrorPct": 2.32,
+          "gainCaptured": -2.24,
+          "directionCorrect": true
         },
         {
           "symbol": "GAIL",
@@ -40179,7 +39005,12 @@
             "checks": 145,
             "hitRatePct": 53.8,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 180.77,
+          "actualPct": 0.99,
+          "priceErrorPct": 1.15,
+          "gainCaptured": 1.16,
+          "directionCorrect": false
         },
         {
           "symbol": "SUZLON",
@@ -40216,7 +39047,12 @@
             "checks": 145,
             "hitRatePct": 61.4,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 30.47,
+          "actualPct": -4.78,
+          "priceErrorPct": 4.79,
+          "gainCaptured": -4.58,
+          "directionCorrect": true
         },
         {
           "symbol": "IRFC",
@@ -40248,7 +39084,12 @@
             "checks": 145,
             "hitRatePct": 51.7,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 74.18,
+          "actualPct": -1.64,
+          "priceErrorPct": 1.46,
+          "gainCaptured": -1.43,
+          "directionCorrect": true
         },
         {
           "symbol": "BANKBARODA",
@@ -40285,7 +39126,12 @@
             "checks": 145,
             "hitRatePct": 49.0,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 288.1,
+          "actualPct": -0.83,
+          "priceErrorPct": 0.59,
+          "gainCaptured": -0.59,
+          "directionCorrect": true
         },
         {
           "symbol": "IDEA",
@@ -40322,7 +39168,12 @@
             "checks": 145,
             "hitRatePct": 54.5,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 10.05,
+          "actualPct": -4.65,
+          "priceErrorPct": 4.58,
+          "gainCaptured": -4.35,
+          "directionCorrect": true
         },
         {
           "symbol": "ASHOKLEY",
@@ -40357,7 +39208,12 @@
             "checks": 145,
             "hitRatePct": 61.4,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 132.3,
+          "actualPct": -1.45,
+          "priceErrorPct": 1.15,
+          "gainCaptured": -1.13,
+          "directionCorrect": true
         },
         {
           "symbol": "CANBK",
@@ -40394,7 +39250,12 @@
             "checks": 145,
             "hitRatePct": 51.7,
             "avgErrorPct": NaN
-          }
+          },
+          "actualPrice": 120.65,
+          "actualPct": -0.29,
+          "priceErrorPct": 0.03,
+          "gainCaptured": 0.03,
+          "directionCorrect": true
         },
         {
           "symbol": "NATIONALUM",
@@ -40431,11 +39292,1252 @@
             "checks": 145,
             "hitRatePct": 52.4,
             "avgErrorPct": NaN
+          },
+          "actualPrice": 276.25,
+          "actualPct": -4.18,
+          "priceErrorPct": 4.02,
+          "gainCaptured": -3.85,
+          "directionCorrect": true
+        }
+      ],
+      "marketStatus": "post-close",
+      "actualsRecorded": true,
+      "summary": {
+        "date": "2026-12-29",
+        "correlation": 0.12,
+        "hitRate": 61.8,
+        "avgPriceErrorPct": 2.46,
+        "checkedCount": 34
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "lastUpdated": "2026-12-30T15:37:06.412778+05:30",
+      "predictions": [
+        {
+          "symbol": "YESBANK",
+          "name": "YES BANK LIMITED",
+          "price": 21.55,
+          "todayChangePct": 1.6,
+          "momentum5dPct": 17.63,
+          "volRatio": 0.78,
+          "news": [
+            {
+              "title": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what\u2019s next for investors? Decoded - Livemint",
+              "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPM0pNSS1IRmliRUphYkZCOEtrbmJ1M3ZRRURqYXJkUC1jZ0psV194d0ZzdENDa2dKZEhBemlKSmgwNV94bkU0U01oVXNDMEJ4UkpxOWRqLWNKM25BMlZocHpwSjEycWtScDJrYUFBek5rVlFPQUJvSDE5SEYzdVAtOEdVR0VybkhabVpiZmRoVVpuOVU0bW9QeDJWbU11d2w4RG1VODNHZ2MtbGhNZkJyVDRWT0RoYkc5dW5yaWhyT0gzSEVVZUR1TDVPTlNkLXhqaHM3dFpBLVNsUk5Wdm9RREIzOFNPRGVkWmVES0lpbkg0N1AyeF9rLUdLVDY3b1lMUFQ1YTVwNVRKbHJ4bG1ocllyWlTSAZoCQVVfeXFMUHV4V2NrVU8xcnp6WjZtZjNiVEN4bVdxdUczSjJoWmJGUHEwN0hpQU1LdWtTd2VUVUtaRHVJdHJuV25FZDRfS2RtbjQyeTBOSUhBbXhzdjRWSzI4MXd0YzdacHJ4TndDaENrb1BYb2djX1NvOVRzc0taVmllOVJyLUFKbW5obXhsTF9CVE1yNHlIeG5rckEzXzlGUUhvdWpSUElyOGUtakNsbXNMeW5WdWtEV1A3eXFmSGJCNkl6akxiOVlzVEZEYWMyV2pXX3hSbGg2THJ2Sm5hRWFrZGl4THhCQ3JyRmpRVEs1VUU4QzF2OFExcllHaEozTEFNaXBjb0VJRmpfTGtZWGZnS1NoZW1Za0YxdU5KUk1n?oc=5",
+              "published": "Wed, 30 Dec 2026 09:26:06 GMT"
+            },
+            {
+              "title": "Yes Bank shares fall 2% ahead of likely fundraising announcement. Is a change in ownership on the cards? - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUptMy03VDlSWkNFcjZqSklFcWVKVXprbWkxZ0ZVTGhPUlBCbjgwcWNQUzhQYlpPMzczN1hPM2Q0cks1aHp1T0RfSDJYaXhyMkRtc3BiVTQyT3RXUTRsRmgyNW9GZFdaQS1MWUtoamhwUDFzSjAzaHlpbGpoM3F1YVFTakpOajJySGk1ejVMQlVweXU3bGEyeERodHFob2QtaHhWMzBCQ09wb0FuMHhROHdyd0tlS0JqZjVFQWlhTWZOeEJPbUlWemQtNVptVDR6SVppUjJDTXRRVENkaUF5X1lWYVE1Nno0U2dacVNPcmJYYk5LUm5KRTZJbXpHV1h6cGNwaXRzZDPSAY4CQVVfeXFMUGt0NUVaWmpja1pBRTgzVnItVUpXa09URmZwOWlHTGZ2ZndJdm5WVUdMRUVyYkJkOEFyTzBrUmotM09hYTZ1Qk9rNmRGNmU1ckpxa2RoMTJfd2lJUVZobUIySzZWZ3hlZkRMLTlES3BEYW9YbHBOdzRvLXRfcmRIS3JINXhOZnVpTkRLWG1ienpMUXh2Vzg3cnB1UGdHN3JRYVJGdUhuZW1EMmFKS2VwOFJTNzNwTkdrWDdldzBjdWtPMmZESUZxb3lhTlFnbUhwZS1lYUdpbWdBTF9XZXNFRWhQaDRSblowMG9fTHliSFRuVmMtWnRKSGxlRDMxREdTUENPeFFQRVpscnBSdll3?oc=5",
+              "published": "Wed, 30 Dec 2026 07:00:31 GMT"
+            },
+            {
+              "title": "YES Bank pact gives SMBC board majority above 50% stake - Multibagg AI",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0lMeE5xQl9OcFlSRkZaWENvQVpwUWxlN0E1YUs4RUgyczJMV2RmMHhGZVBPalBJLTBDUnBxWGlXQXBhVkRvX3FVNjJFcWFQLS12d2tWRGZ0bC02ak5hdTlXTWpkNUVxc1BjLWZSSXpxeUN3Vi1lQ3ltcUQ2UVVDMVJrTlRPbmF1enYxOXMwd2RsQUU4NXc?oc=5",
+              "published": "Wed, 30 Dec 2026 09:50:02 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [
+            "+fundraise",
+            "-ban"
+          ],
+          "score": 4.88,
+          "predictedPrice": 21.66,
+          "predictedPct": 0.49,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 45.9,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "GAIL",
+          "name": "GAIL (INDIA) LTD",
+          "price": 180.77,
+          "todayChangePct": 0.99,
+          "momentum5dPct": -1.01,
+          "volRatio": 2.18,
+          "news": [
+            {
+              "title": "Service Tax: Debit Note for Gas Shortfall - Cenvat Credit Allowed - CAclubindia",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUmhDRDJfdUxVbHFicmQ0dnRPMTFKblZSeGw3TmhaamVGMmgxNnZfR1JRNWhKaG5UQnU0QldwOGRjQ1ZNejhMbkVXV25haHNpQkpydzlWSEtOZzA2SUV0WFBCTDFNYWN2LWNFVEN6ZUJEeTRSb09wZzNPM3F4YUY1TE40ZTRtWnNVWFZ3MUNScVZKTVZreUtrV3lUaHVUNG9SNEtkdUM1LUhyUHJ0T3U5NG1yci1LMlloN3c2ZXFFMHQwc2huWHN6QVFacEpHbk5zOTBfUEl6UjBfOFVxY0p0RXlTSm5DSUo0amUwSzJyZUJmd3h0c2hZU0RCNzc1MmhGUGowYmFIOWF4bDUz?oc=5",
+              "published": "Tue, 29 Dec 2026 18:57:00 GMT"
+            },
+            {
+              "title": "Markets Rally, But Adani Total Gas Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMC04V2R3ak5hQjNOX2VKOHpVUnE2NnZlTGk1NFhUT2JMaTRDV2pZeGcxdFhIbVVSN1luMDZjWl9zaHdLeW5iVUxuMDlDREI2QkJmWWpsMWNOMEtqcGhPc1ZieElNc1RJYXdYbUtFeEFVcjFIYVpPaEpKcUUwd05UZTdUemJPdUVTcndUaVgwSUxDN2ZESjNhZ3VNc0FLWGJuQmN4WXRPNHcxRjhiRmt0OUllRzFtWnBYSUF6TWVmcXBDdXNVQnNGeTBUZnEzYnhD?oc=5",
+              "published": "Wed, 30 Dec 2026 07:18:40 GMT"
+            },
+            {
+              "title": "Conceptia Technologies Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 30 December 2026 - ET Now",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkZydnFFNFRUMWhLY3NBeUszLTVPS1BnVXczVUUxWkpqWGlqazVIVFZNSXlpWG5NTzI3V1FHVDAtcXhRNUNROTFOcTBlVzZ1WlE3QThlODNfbXlvRlZoUkJjMUo1NnFVWFJEb0xYc1JuTDdRdVcyY0EzaXN4cmFOd1hXVERXWGpDaEM0SlJB?oc=5",
+              "published": "Tue, 29 Dec 2026 17:01:02 GMT"
+            }
+          ],
+          "sentimentScore": 1.0,
+          "sentimentTerms": [
+            "+rally"
+          ],
+          "score": 3.01,
+          "predictedPrice": 181.31,
+          "predictedPct": 0.3,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 53.4,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "IRCTC",
+          "name": "INDIAN RAIL TOUR CORP LTD",
+          "price": 429.8,
+          "todayChangePct": 0.74,
+          "momentum5dPct": 0.17,
+          "volRatio": 1.25,
+          "news": [
+            {
+              "title": "Indian Railway Catering and Tourism Corporation Ltd declares interim dividend of Rs. 6 | EquityBulls - Howl.Link",
+              "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5zaEpqYWZKSEprQ0IwLVNwUnlVYTRiVTZUQ3oxRm83MTNqVjdRcWRHaWxCenBxdFA4U1ZN?oc=5",
+              "published": "Tue, 29 Dec 2026 13:33:18 GMT"
+            },
+            {
+              "title": "IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline - Livemint",
+              "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQlNkM01RRHUxeS03QkR4U3c2XzFOaU44SWs0b1NwVmtTQXk1LTdlUE9OYUktSjg0cTM0Q0RteGViNVhyeEJXNW9qMXRDNGVkTEdENVR1bFlHc1ZGbGtiNHZIMnJFcWMzVWttZl9xcGNoWGxSVWM2Wjh3ZDZXT1hwcmlUVnRvbURFcHcyVkUyeXFhWW9xcS1DdzNjZ1JuMEQ4MHZOYUZRY0lWSld4Y0tkakJxcDkzZnZnVnFjVDRPZFVLT2pQUVlrY1RkUGhoLUZ3VGxMUTltM1laMnN0TGVPOTN1S01CeklUdWJORHYxMElRazVGV2RQenFheVVyMUFSdzRHVldZbFRTRlJrc2xkZUgyRlI2QdIBmwJBVV95cUxONVc2YXZBWTNfMDR0aXZqeDJBcUl6OXFOLWNMWnhOcmQwYk1qY0gwR1FSc1BJd2pQUDlERm9IaW1FVDdhQV9jdnRsR3A4MUwzdzFpUEx3VnBzb3dyazFacVNkNnBNbXJpek83eTdndHU0S2ZUUXZFLVlkZWVJZTJ2VldMVF9oZ2EzYmlYOU81MFViZjJyQ2tMSGJQLXB1aWw2cTlYY0c5eGpaR2d4YUJVaEJsUVNnX3RNMmNmSXhDbXRXWW5IUkhpd3EzSGdWcC05UGp0YmtNN0c3ejdUM3UtSGRwZDljMkJGNThWSkdZR0RabjVfNVVrY183RFBPaDdZUUJPSzRDNnJ3d19QMk90T251eXcwWHh2VFd3?oc=5",
+              "published": "Wed, 30 Dec 2026 04:45:15 GMT"
+            },
+            {
+              "title": "IRCTC dividend: Record date on January 1; highest interim dividend since 2021 - TradingView",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONEFLYzhNbFVDY0hwckk1NlpaNjRpREdJSkFjRzdzT3lKZnFkVnJ2X3A4OGduQ3pudmd1aXkxalVneU9RLU9CNG1QaG93TjFxQ2tYX29qWERoZ2RjV0NzdXQ3aVF3cmJIRGJwSlhCbkRpZVZ1VTN2QmJTcE1IcTZkWlA2RlcwN3RpbnhEdTJ1NWhjWW5kNjN4OG1XNG1VSHlWNmU4NFYwekRRVjFjTjV3d1Y4SnR3N0d0UW5jYU1sUjZnczRiN05zcEZYU1R4allzT2MtcA?oc=5",
+              "published": "Tue, 29 Dec 2026 12:42:30 GMT"
+            }
+          ],
+          "sentimentScore": 1.0,
+          "sentimentTerms": [
+            "+mou",
+            "+dividend",
+            "+stock split"
+          ],
+          "score": 1.79,
+          "predictedPrice": 430.57,
+          "predictedPct": 0.18,
+          "trackRecord": {
+            "checks": 116,
+            "hitRatePct": 55.2,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "IOC",
+          "name": "INDIAN OIL CORP LTD",
+          "price": 145.89,
+          "todayChangePct": 1.31,
+          "momentum5dPct": 2.65,
+          "volRatio": 0.95,
+          "news": [
+            {
+              "title": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say - Reuters",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjY5WXdQaExjOEg3ZV8yOF9acFZmRm5mUUJHbkhmcGpHRGtRRTBBWVhOMzhEQ2pOanRaRkVnQlZBRU5JRVR3d212RkxwWmJYTGN6RTltdU9GR0dvM3BpaDh2SWVQTGdBblFidndtVUNDWXdZQUNjUXV3YkliM3RQdHRBbEhIZ0lTbU5ycEp0ZlMwVUYycDI2ZGhYNkRRd3BFNUpXME9BbUlJc214Y3BrV0U4aThHVDFXalV2alA3dTAtNEpnWFNjSGNn?oc=5",
+              "published": "Wed, 30 Dec 2026 08:21:12 GMT"
+            },
+            {
+              "title": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns - Livemint",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaFdxWmRUV2VxZ1VuQmVNYlJONU1aQmR1bWpHbzJlMkd2S0dfX3ZCOUFWTWVfSThaT2VzVDBmMi1vVTdpMzZYMWJpWjB2R2djMHNNd3RPOHhud1NqLUNNRUd4ZTBPWnQ1NFZ4RktIalF1T0hDSDJOcFBpOGc5ZXA4MTh0ZmRBTTBETExNVHpiODJBWENZcFg5TDRYS1Z1Q1JvQzVRWjQxRzA5bWJRaXgwZ1dhaUg2bTI1X1diOF9RTnEzd0kzQkN3TnZWcFp4Rjk1WHJNTzIzWXF2MFFZVFo1OC0zQ0RaWVNyaWxpZ01hZGFfMXNTc2J0S2c5dDZJdFJ0dFQzSlRWYVN6LVBT0gGSAkFVX3lxTE96QmxQWjVVdVJrV1I3SFpZci04UDh4RWg2SjFDMzFiUVlFdWFqQTlKSjJsZHNLNUNNbnNTNUtDRUUzNF9pRkN2blo0R2FUc3poSTR4ajVUd1MwMkZ4WGxLaTNzOVltMGtGZ2tPYjdQTGhSaHZnMnFlZnBadXphZ1dKQzd4UUV1YVNQTUZEZmpzejNtcVVZd0lqQVVGWm0wT3lRQnRJWjJ1aUtsWTNla3lpbG13TENSRWVEUWhwN1lEdEJNNnpUVkUwLW5CVklVQUliN1FYYmxxdUt3ZkYyWDc3ZXNNcnZqdW9zTXF2dlJoNGVwYUNEcnEzZ2JtZmxUcE92NFhpVFBaM2FGX1V3SmZsZUE?oc=5",
+              "published": "Wed, 30 Dec 2026 05:08:45 GMT"
+            },
+            {
+              "title": "Top India State Refiners Shift All Dollar Buying to Open Market - Bloomberg.com",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck5SZUhXdzEzZjRSd1RLZmNpWUR3Z0dCYWJqVDFMbTVBRzhaNVJmRi1Ycm40WWRTdWpHM2VzWW5HU3pMcktmUlBHaHJ2aFBBTjJmZnhQaXprb3dvQlB5bGY1ZnpmY2JhS0lhelR5NEFidnkxZUh2Y2x0NWNDRVpyREdhU0ViTE4wZjNyLXBJdl9nVFRBaU5lZWNFUm1rdVIzeTJhaTBURmVKVVZRV0ZkQi1EcnI?oc=5",
+              "published": "Wed, 30 Dec 2026 06:37:52 GMT"
+            }
+          ],
+          "sentimentScore": 0.33,
+          "sentimentTerms": [
+            "+mou",
+            "+dividend",
+            "-fine"
+          ],
+          "score": 1.57,
+          "predictedPrice": 146.12,
+          "predictedPct": 0.16,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 51.4,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "UNIONBANK",
+          "name": "UNION BANK OF INDIA",
+          "price": 197.95,
+          "todayChangePct": 0.98,
+          "momentum5dPct": 2.19,
+          "volRatio": 1.59,
+          "news": [
+            {
+              "title": "SBI continues to command one-fourth of active debit cards in Nov; HDFC leads credit cards - bfsi.economictimes.indiatimes.com",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMFY3TThzclIwcFZTay1ZRGZhQ0RXel9JRm9fTkx2RW1PQnQ3RjhFRVdYT09Rd1ZGeThnaWE4dUF0V0dHQW43Nmw3Z043OXR4VDJKTWdzeC1TS2dxM3QySEhLR1JyY2Vid2R0dmdsa1NsOW1JV0pDdXNLUUNHRW5OOGs2X2xJRnduaWdkRE1LRUt1QWNDVGQzSllXaVlJdmlIRC1KdWdRejZCNy15bTNuVmtId0dySVNMUWhJTGR4UlhOZDJsMVp2MktZeTlZbEJYMkZhUGEyNTYzcTZqNW92VzJMb9IB6AFBVV95cUxOX1cyVERDUlFvQ0xGX3BxRTNMa05idGc1V19PX242SHVINWp2djA4QlNiOTl1ZC1USjdVVUFmbDNsd0xXSlU2Y1VRQndYa1lJZ1lQVXlMSGFDcHZXNzdtTFJjdW0xMmdlLWtOVGhfOHFScFZZRzV2Y0lZT0FzUjRMb25tYU42Y2Z4SzdYSmkzM3pETS14bnlxX21iT2dYaUNtWUpTdlhtNlVQYmxMSzVXUlp5cTRTYTRLX29GTVdWUTkyZm1HT21KWmNlcTdlSFl5a21hcDF0WW1uVVU3RFFwR09ucV92c1h2?oc=5",
+              "published": "Wed, 30 Dec 2026 08:18:45 GMT"
+            },
+            {
+              "title": "Union Bank of India Plans to Raise INR100 Billion Through Infra Bonds Sale - www.marketscreener.com",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMGRkd2loMjctaThwcmpWQ0NqTjEzZjM1Y3Q5UlBPdVJCeFhvUUUtdXRITGNqUjlWU1NaaUdyeG92NVpVXzdiM0tBMlhucEdpXzA4U3RKazJJNkZEWUJZR0tVNF9Jc2QybGtkZWp6R3RLcmktN0pnRXhfdHNrZjBJWDdOS0FyMmQ0WXcxRlY4RjJyR0Q1UE9jTUM2S1B0cVFTRkdDMEhHWnBpakF5MjA0YTdXV3Q5YjFPVU9ZWUFfakNaOTV4Mnc?oc=5",
+              "published": "Wed, 30 Dec 2026 00:19:09 GMT"
+            },
+            {
+              "title": "Union Bank of India plans \u20b910,000-crore infrastructure bond issue in January - TradingView",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEpuQ29PR0s1cHNxT05kZ3EtUWpVallWZ3BjaTNoenpIQmNvbW1QMnJUR2VPejE4TjZVNDFBTDN6dkYxeWszOTlvVFA1ckxZTGlBaDJXbmgxUWtYREM0Y0RPel92cnIybFBtTm5iY0duU3VPY1d2TThRaU5HWXpDbG5oZXBIWDdOMmZURkZQYnZ4cWMtRlduQTVtUThwakR5bzRCN0h4T3JIcTJ3ZjNtc1poN0dTS0pCdEFLcTJGdFNfZm5McVM0UlFjeGI?oc=5",
+              "published": "Tue, 29 Dec 2026 19:06:50 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-ban"
+          ],
+          "score": 0.92,
+          "predictedPrice": 198.13,
+          "predictedPct": 0.09,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 45.9,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "TATAPOWER",
+          "name": "TATA POWER CO LTD",
+          "price": 319.0,
+          "todayChangePct": 0.9,
+          "momentum5dPct": -1.12,
+          "volRatio": 1.03,
+          "news": [
+            {
+              "title": "FUJIYAMA POWER SYSTEMS L Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzV3hLcGplaUhIbnFUcXU1VUhiU1U0TFFxbjVRUEFra0VyN2JadFd0bGpiWk5nd2JVdG5OYjNBYVJFMjdCZ0UxTEdaY25sY3lvNHRuYkE1LVo0VFN6T2cta2dLS01wT05EZVhYcXFTbmM?oc=5",
+              "published": "Wed, 30 Dec 2026 05:48:54 GMT"
+            },
+            {
+              "title": "Tata Power (NSE:TATAPOWER): What Is Behind Its 3.8 GW+ Data Centre Pipeline for 2027? - Kalkine India",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWlNpWDZUdjVkX01YNko0ejM4QjFGM19Wd3hvSjhrMndqOWNnTlNxVzNnZU5jaVZzazVPOXNHSHhZd2xBTjlrY3hGOGNTQkQ2QjNybjl3VHRVMC05QXRFcDEtYkZERjRFWDltR25lM3duY2poNEE1OEtuR2Njc1RwbFppWlFwZGdhd19vUnZtRWI0RFFEUVJPcVkxd2FBUV9CaGVfXzBjUl8xRFFxTHJvMUpxbndCa2dMMFZ0RU9HRGI0eDda?oc=5",
+              "published": "Wed, 30 Dec 2026 04:30:00 GMT"
+            },
+            {
+              "title": "Tata Power seeks shareholder approval for Sanjay Banga as CEO and MD - scanx.trade",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHpVUlYxWGxRZHE0MjFaVGpILUtNWlVyVWEzMlRkNHJlMHRFMHdOMzlQOTNzQWNkU1lSaWpkZlpxYTFnaFU3VWZuWEZYNXE0d0VVeHlmN1Z4QTJwcmdLcXJNdXdxRGRDX1JmcjJMSGp3Y0pjV0pQNDctOTEyUU50TlJoTjdyeGM1ZlM1VlF5RjFvTUtjZFg0Z29XenRNUkxCMXRDRzlBUXRxS0NhZDFjeEpjR3Q?oc=5",
+              "published": "Tue, 29 Dec 2026 18:06:12 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [
+            "+approval",
+            "-ban"
+          ],
+          "score": 0.22,
+          "predictedPrice": 319.07,
+          "predictedPct": 0.02,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 57.5,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "NATIONALUM",
+          "name": "NATIONAL ALUMINIUM CO LTD",
+          "price": 276.25,
+          "todayChangePct": -4.18,
+          "momentum5dPct": -6.96,
+          "volRatio": 8.69,
+          "news": [
+            {
+              "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPWFNxdzVvY2VYTWhzNTZvTVpBazdzUlRjdzBHTFVLRVVfRzN0RndSVGczRTBuRXE1VGpYS0Eyd0pLN282Q2N4TmlxbW11THYwWWFGYlJsYWJlazBmVXhwS1RJMm1KZ2NyR2dmdV8tdEZqZFBHYnhUTzk4TlJOTmMyVFpEZFFQYTBsbi14enZvTC1ucXFqYjQ2dVhvb2tTUE8wVXBJemwyeGNMVnEyOTBfN2x4enRhR0E0aE5JX1loNjRva0k1Q1B1SzgydndzT0xZcENfaXBWM2hEb2tFcDY2bVRZaVdCY0V3dG9PVWs0M2JsSUdHYkQ2dmVrWHR5WVVKN3VfXzk1ZEtPNFh1X28yT212MXQ2ZDEwWUNUUlRTQlNzcFVVcGpGMnQ3Qkw2bzJIeU1TQTlmX01kWDV2YTRIS3ZzUTZVYmlVcFE?oc=5",
+              "published": "Wed, 30 Dec 2026 05:27:59 GMT"
+            },
+            {
+              "title": "NALCO to Hindustan Copper: Nifty Metal tanks 2.5%; what's driving it lower? - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnV4bjFrUUw2MWd0Z2FyR3NSU2VXWHhGTTh4bzBUbUZPN0tZZTV4bmJrWXlvZTFUQUZySFlGRXJaMzRRdGdIbFJ3YW9sck5tWVFuay1Xb1pJaGlsYzdNUmRjbFFEQWpjZTJGcm1WWTlLdzZINzFBS2loRlNRRXpwSjJ3ZmRnekg2endrSkhhdUxEcWxpVmFIX21UenB5TC0yZDRDVWtiYmNGMGhGcnNVeldQSXhZSU5fbUhJaVlfQlJVRGdGNWVHX1RwX3JmenUyUFHSAdcBQVVfeXFMT2NnR1lkaUEzYXJqeDFseWpfMUJlVFV0Qm1pSk9SNG5lOTBMS1lZbUVKVHY2VGhfbS1PbnUzZUhfWFozc1dQamJGY2pMcVpEUmt2eENkZ25FMl9INUtwMmNDLWtRVUgySFhiMWFCZ0llWVJ0a2o5Mm5RemFiZnpaTmlPVS1YSjlJMXdpZXRtNldRR2YwdTlDUmI1d0pVb0tSRHpqdC15NndUR09CLW9ZaTZoelR2WDVzTFJVNVQ3cHBLMTBLYU43N3o5VWVtTlEyNGVDT3dWUlk?oc=5",
+              "published": "Wed, 30 Dec 2026 09:37:00 GMT"
+            },
+            {
+              "title": "CAS-4 Valuation Under Rule 8 Valid for Captive Stock Transfers: CESTAT Kolkata - TaxGuru",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFh0dXpWLWJ2cHdUN2g0Rnc5WFNIQ0hxNjBjVGh5TGYtMDJrNlkzNHR4N0Z0WV9qNzRQb1BQS0N1dGxhWGtPTzRuNHYya2tqMkppQnNIR25lY1R2MWtMVHh1ekxPZVF0azA1UEJwMk1OSW5IQzVCanFiVWN0ZjcyTVJNS21aS1FiVXZKai13RWhJNnV3SWN2Z3JqemhmQTRvdzR1MGR3?oc=5",
+              "published": "Wed, 30 Dec 2026 04:10:37 GMT"
+            }
+          ],
+          "sentimentScore": 1.0,
+          "sentimentTerms": [
+            "+rally"
+          ],
+          "score": 0.17,
+          "predictedPrice": 276.3,
+          "predictedPct": 0.02,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 52.7,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "PNB",
+          "name": "PUNJAB NATIONAL BANK",
+          "price": 142.99,
+          "todayChangePct": 0.59,
+          "momentum5dPct": 0.89,
+          "volRatio": 1.43,
+          "news": [
+            {
+              "title": "SBI continues to command one-fourth of active debit cards in Nov; HDFC leads credit cards - bfsi.economictimes.indiatimes.com",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMFY3TThzclIwcFZTay1ZRGZhQ0RXel9JRm9fTkx2RW1PQnQ3RjhFRVdYT09Rd1ZGeThnaWE4dUF0V0dHQW43Nmw3Z043OXR4VDJKTWdzeC1TS2dxM3QySEhLR1JyY2Vid2R0dmdsa1NsOW1JV0pDdXNLUUNHRW5OOGs2X2xJRnduaWdkRE1LRUt1QWNDVGQzSllXaVlJdmlIRC1KdWdRejZCNy15bTNuVmtId0dySVNMUWhJTGR4UlhOZDJsMVp2MktZeTlZbEJYMkZhUGEyNTYzcTZqNW92VzJMb9IB6AFBVV95cUxOX1cyVERDUlFvQ0xGX3BxRTNMa05idGc1V19PX242SHVINWp2djA4QlNiOTl1ZC1USjdVVUFmbDNsd0xXSlU2Y1VRQndYa1lJZ1lQVXlMSGFDcHZXNzdtTFJjdW0xMmdlLWtOVGhfOHFScFZZRzV2Y0lZT0FzUjRMb25tYU42Y2Z4SzdYSmkzM3pETS14bnlxX21iT2dYaUNtWUpTdlhtNlVQYmxMSzVXUlp5cTRTYTRLX29GTVdWUTkyZm1HT21KWmNlcTdlSFl5a21hcDF0WW1uVVU3RFFwR09ucV92c1h2?oc=5",
+              "published": "Wed, 30 Dec 2026 08:18:45 GMT"
+            },
+            {
+              "title": "Will FD rates rise above 9% in 2027 as banks struggle to get enough deposits to meet rising credit demand? - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOHlodHVqX1h2S0psbDc0MWFBR04zakRoYldnZHhlVFU4Y1E2TmQwU21OdUMtdnpMb21JeTM4SmdLRlRhaHJ3bzFTdkJ6a2dYMnVuc1NDNzRwc0UwbnB5RFM0UWdhMkJkZVhRRTREMmd0NVRlZHp5cjM5VnBwY0w4S1prdEN6LVpFQy1NQkpsOHBIbjZPYXZDRDRzSVdqSFRBWEVvU19XemVxamZhQlJrQi1KaGRkWW1Lc1A1SDBBRkN6N0RmdG53ajVfSEtUcVFJY25oSlBnTURpcXpMSXdQODdVcHJqTTRqbUdudlpLQWdGREllMEFmQkczX0hCQ1QtWERUSkcwX0l3azNUd3fSAZMCQVVfeXFMUDZzeU02Ym0xNDlXSTlHWDR4bUtsT0hSaXRqT3k3VEZoY2VhbFRkNkkwV1pGeWE4NTEyVEVsRWloekdOZUhDSTNxMTd1WXRkajNVWmhwQzZoYUppcXg1em90OHhqSEl4VjNVdnhMZmdTY2t0OGdaVkJDWFFQaThYY1d1bVhmc3JtT0g3S1NoNENwSVZXQVh6dUl5NERMaWxRcHNDcl9lb2d4cXl5c0t5NW1wME9yOUdGWFZCQjlTWTVnRWVqX2VwRkZrandGWVJhSURsR3k4OThVT0JIZTBVMWNRQXlpUWZBM3ItV25XR0FMNmN3U3RUYnVkR2NteDFrbDFCY3N2U0Z3SEFUOTU3UE5MSWc?oc=5",
+              "published": "Wed, 30 Dec 2026 06:47:40 GMT"
+            },
+            {
+              "title": "Chandan Taparia is bullish on Indian Hotels & 2 other stocks; here's why - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcTkwV0g2U0dvUVpaSENPck5QcTRCOGdUcnpMOWozVC1lRU02ejBtNlJ2NFBZMGdESmN2RUxrVkotSElfYU9ReHE3Z0ptZk13X290WnBmNHFWUW9xbHBTVGxuS0JtcTdORE1BX0loNmlWdlVVb05rdGFGWGV5Ym9vNFdIQVprcnlfeTBMRnA2c2F6WmpsZzg3M3QzRTRDTWRsTHZMSXJGLUY2ZHpzS1BjN25HdzQzMEZXLWZORV9vSHQ5RW12N0tPUGZ4bWFxUk9VV0HSAdcBQVVfeXFMUE5WcmtPVExjdzRiNEFwSlJZcEtsY3J3amRZY0UzX1BENk9sbUdwdDVRSGJlUzBzYVgzeTZfOE5sQTA0OW1XMnJkR1pPYTJBekZZV3lFT1NMaHI4Rm5VMUp2QXdrTnVRdHpQREpMZThvRnhKX0lDVktBZUdDR0F5QmMyNUVMNnZCVnRDYk5DQ0MxZmxZYnh2eFdvdlRBM3ZxYTV6TUVDcGdXUXpYM2pQREVLeDVjbGl5RW5TRzlFUzM5czZHTS1XcXQ3bFhjaFUtMkd5aFBSTlE?oc=5",
+              "published": "Wed, 30 Dec 2026 01:55:23 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-ban"
+          ],
+          "score": 0.16,
+          "predictedPrice": 143.01,
+          "predictedPct": 0.02,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 49.3,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "NMDC",
+          "name": "NMDC LTD.",
+          "price": 62.25,
+          "todayChangePct": -4.01,
+          "momentum5dPct": -4.23,
+          "volRatio": 4.78,
+          "news": [
+            {
+              "title": "GIFT City treasury business sees 131% surge; Bosch, AdaniConneX, NMDC join - BusinessLine",
+              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2FWSFRZbDd5T3N6QWNpWEhFRkVhRVRGV0d0YnFaaVA2TTZMdGtBa0FIQVk3UUtTOGdjOXdPN05uRWEtZXlVQXFPcG5uVTRBdzloaklLRTdmRUI2TFowY1dxNUFpME53bG9wM2dTSzNmSjlUMWczWDlUTG5NTjV5OTIyc2JtTW9LX3UwWWJPN0d5cjVLZGpsMFhmUGxET0R1X3QtaXVPSkFIal9UTkNHNURBRlZlMnltc2tFUU9LTEViTFFsRDM5a05KeVM2MDIxamNBLU9VYW8wT3htdFYwbjRMY3Fvckg0c0tpYXpoMNIB9gFBVV95cUxQc1d5OGVPNUFURUR1Q0R1ekxwWks3dVdFMVBNZ3VGQkdSbnA2ZXFER0xKWkxKN0tMZ3dTLTBYbkZ1TVN2NXM4WDk0Tk5PM3I2alJCX0dzcDBRR2NRN2RIQnFOYnREQjlrS1NZVlI0dHZhNDRubTlxdTZPT0Q2RWZlTXlOMmhtYkN1TzA3a0RmRDVydE52MllvODFnM0xfNFk1WkVyNlVyM0E2ZmJNUUppdzktVWdRWFh2M2gyblN6OXF2WWxlY0NwOGxoTUtadWh5cjhCN196YVlfME85Qld2emNoOFBLRnhHakJCN21GOXVyaF9hNFE?oc=5",
+              "published": "Wed, 30 Dec 2026 06:58:33 GMT"
+            },
+            {
+              "title": "FUJIYAMA POWER SYSTEMS L Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzV3hLcGplaUhIbnFUcXU1VUhiU1U0TFFxbjVRUEFra0VyN2JadFd0bGpiWk5nd2JVdG5OYjNBYVJFMjdCZ0UxTEdaY25sY3lvNHRuYkE1LVo0VFN6T2cta2dLS01wT05EZVhYcXFTbmM?oc=5",
+              "published": "Wed, 30 Dec 2026 05:48:54 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -0.06,
+          "predictedPrice": 62.25,
+          "predictedPct": -0.01,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 53.4,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "VEDL",
+          "name": "VEDANTA LIMITED",
+          "price": 219.2,
+          "todayChangePct": -1.7,
+          "momentum5dPct": -1.77,
+          "volRatio": 1.64,
+          "news": [
+            {
+              "title": "Vedanta Power Shares Slip 1% As Profit Booking Weighs on Stock - Equitypandit",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXNXRDZXTHR4RHhYblNlWlVUdkR2QjJJeVlCeXdQMGl1ZlNQSl9fZ0Q4SjdmalhyaFJDMHJfZnhKaXV2d3NYM1NBOGRhcF91dW5hV2pxN25PUkFBb1hlaGg1bXg2bXpGdVVLT0pvRDNEa1plbU9NMlJBNl9fU1cxTXQwTVJieUtBR0c0WFBha0s5b0NkTmc?oc=5",
+              "published": "Wed, 30 Dec 2026 06:21:10 GMT"
+            },
+            {
+              "title": "Vedanta looks to make its mark in the AI age: Reports a 50% profit rise - AL Circle",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnotMHg5R1NQS1hRMFJxWTF4N1ZCd1d6RTc0Z1VxZXlJODJFSjY5UDRCdUNwWWpkc0JEZ3JJWWpydUN5M0NMbGwyQWh4OWxzY3huMFY1Ql8zcFdqX1FManhFNlRQR09EbkVkaDZMMFJwaDl2R1BnX0FxR2NYX1Z3dTdLUFV4THZlbTVIZlBrMVIyQWF3QkFRLUNyWEpJZXlualEwczAtbVpMQQ?oc=5",
+              "published": "Wed, 30 Dec 2026 06:45:00 GMT"
+            },
+            {
+              "title": "Vedanta Aluminium and Oil & Gas CFOs Arpit Mundra and Anup Agarwal Resign - Rediff.com",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2MxYVBiY1A5ZmNOSTAwazlKT3FWSEg4dDdnYlB3V002REtWREJUeEFLVzk1UWxUaWdQc3htZ3k0bFJtMDhUYUtOWkV6em92bXZ5T01JNFpHLWFlUFpBSHY3TExMS1FYMjhIVkZkTlBqN3NZb1NuRE0xTkxaaWdXbWJNTDJ6MG41VUlMZVlFdWljRUdzWHBlV0VaekxlMGVtR1A1akdWV3ZpRFJBQmxBMFl1UEtlOWl1TjZV?oc=5",
+              "published": "Wed, 30 Dec 2026 06:12:34 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -0.33,
+          "predictedPrice": 219.13,
+          "predictedPct": -0.03,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 56.2,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "NHPC",
+          "name": "NHPC LTD",
+          "price": 76.29,
+          "todayChangePct": -0.33,
+          "momentum5dPct": -1.05,
+          "volRatio": 1.03,
+          "news": [
+            {
+              "title": "Balrampur Chini Nine Monthly Results, Nine Monthly Earnings for Balrampur Chini - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOank4em9hRzdDN0NhUDRQT1NEeHA1Nk5tVGUwUHBYOGt4VHB3V3NzRHNta0gtR1dXSnRzXzlwcEVBeEE1dGxVUHpjQnp0SEgtNjZSQUw1UkEyREVSdGUyOHY3NmJ0a1pDbF9wNnRBeWZoUFMwZTZ4QS1WeDNwQkp0N1MydG9OVno1Vjc5VU5CTmw2UDRLMWhPNFVQeWk?oc=5",
+              "published": "Wed, 30 Dec 2026 08:34:31 GMT"
+            },
+            {
+              "title": "HEG Nine Monthly Results, Nine Monthly Earnings for HEG - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXpGXzl1aUNCQXhxaUROaWRPVW52ZVJqRm5kaVA2bWQ4MnY2TlBBQjVuOUJLUHZocUozc2VpNXUtRjFwakxzaTdRbXdJSmR3M1pmSzRVanRYZFFwWXNOZjFkYndab0o4UWxXZzItd1JrdEFLZU1nQktIVXlNLWl0WkdvMFp1b09QMmlEc2hzcHVWSG0tbHdrYy15UWVlZw?oc=5",
+              "published": "Wed, 30 Dec 2026 07:57:33 GMT"
+            },
+            {
+              "title": "NHPC - Negative Breakout: These 7 stocks closed below their 200-DMAs - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTV6NV9EVlc5VVh5bWx1Tm5YYXI1MmxrVXJuSFRFbFo0TkE2R0FROVpFVmVaN1o4VWFZUlFlLXkyQkQ4QVVaMlZBdG52T2hmZVFOXy14R3lIam9ialdQcjJCbFRjNFg3QVJkNDVSTHBSd1lzVE50NU9CSWVnOEFWYU5NZ2JsSjhHdXA1TWpuZW1QYi1tbTlULTVKeUk0bEtUOG1Da1ZPUzdRYVFWeHY4Y1VqRGJkLWxObEFTWlQ2SVBnb3pHTDlDb2JFVGF0T0h2c1pj?oc=5",
+              "published": "Wed, 30 Dec 2026 03:21:22 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -0.38,
+          "predictedPrice": 76.26,
+          "predictedPct": -0.04,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 50.0,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "BHEL",
+          "name": "BHEL",
+          "price": 434.7,
+          "todayChangePct": -4.25,
+          "momentum5dPct": -2.87,
+          "volRatio": 2.48,
+          "news": [
+            {
+              "title": "KFin Tech, BHEL: Vinay Rajani of HDFC Securities shares two trading ideas - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZHpDSWd6Vi13LVBpRURGcnhUbFltakpESjN1YkdwZzY5M3FJOEoxNlp6MlN0SDF3YS1SVzA0YjVhLW5lemZ4ZEpwbXdzdUZkdFhaTlpkc3lPYlJDNnpuVmZrWXp5RmtkZ3ZObHFRVkVGalFhRW4zdm4wYTVBU0Y5SjF0aC1iTDJ3bDJEeVNweFRueGdFdjROc20tV0prN0hXay1YTDZpT1ZBUU1LQm5DV3FpS1RoOVZLVTA1N2tvN3FpRTlWNThqOUFFdTRFT2dGOGx6U9IB2gFBVV95cUxNVldpd0NuSWw4aFNnTWlCU0RCUzJsY1dxMnY4ZHZkWjdWQWRqTWJ4dHdlb21YaW9XRVF2SC1OYWoxTnJkT2dJaWl4RnlEN3hJYkctcVgwbkZlcmlyd2NuUUpZYVhYSHg5Y2YyNHNpdUNuVlVhM0EyT1pkZlFXYS13anJkZS10d0taWTByelh0Tm5HTExfNmltQnB2aHQ3c1ZxV1Q0cENiaHVJc01yUjAwUTl2WFpZbk90ODRiLTBKd29wVEpDM1FkSHBJMlo5c1NyRXNuUVBlZWhJUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 02:16:18 GMT"
+            },
+            {
+              "title": "FUJIYAMA POWER SYSTEMS L Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzV3hLcGplaUhIbnFUcXU1VUhiU1U0TFFxbjVRUEFra0VyN2JadFd0bGpiWk5nd2JVdG5OYjNBYVJFMjdCZ0UxTEdaY25sY3lvNHRuYkE1LVo0VFN6T2cta2dLS01wT05EZVhYcXFTbmM?oc=5",
+              "published": "Wed, 30 Dec 2026 05:48:54 GMT"
+            },
+            {
+              "title": "KFin Tech, BHEL: Vinay Rajani of HDFC Securities shares two trading ideas - IndiaIPO",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTlN6WnlBRUxOSGgwYXg0N01LSDBEWG03VTRxeEd5SW1tN1BqZUxMQ0NlRGtwYnlVX3c2bnJQLV9iSklQSXZibU9WUGpZOVcyb1lvb2VtOUwtajFDVzNzZkdfWGpBU1Y3RTFWTVdrWHZpODdjTzRHcUlnODNueWo0cHU2LXFvdTA4LTBocUVhVW9mX19zSEE0RC0tdkpUMFdGZDNyY3FJSzhXQTA?oc=5",
+              "published": "Wed, 30 Dec 2026 02:34:55 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -0.62,
+          "predictedPrice": 434.43,
+          "predictedPct": -0.06,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 46.6,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "POWERGRID",
+          "name": "POWER GRID CORP. LTD.",
+          "price": 266.2,
+          "todayChangePct": -0.19,
+          "momentum5dPct": -0.84,
+          "volRatio": 1.37,
+          "news": [
+            {
+              "title": "Maharaja Polyfab Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5WmxQOTE2R1VRanZTYWNkZTdDYWVxeWhVdk1rZ28wbG55RG5MZk5PNTNvdTZZZlN1UUV5UjVLLTZURkEwQlA5Y1l2MERLeXpPMXhOeVdYVzZ5YXd3MnBvZk5zV2JJVk5CSkFJNA?oc=5",
+              "published": "Wed, 30 Dec 2026 03:40:41 GMT"
+            },
+            {
+              "title": "Power Grid commissions 2,500 MW solar transmission scheme in Karnataka - scanx.trade",
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGdJUU5ITGZ2OFExNUJKakhRYkhwTGJuTnVwSXdqU3FZdWswMWFtX2hPNVo4M3Z0RzlVZkx4OXBiV2hSQ1hkZjI1c0JvR1REV2VXelhqTWYzZVBXdVFhdDNLTHN6WkplYlZaVVhuckx5bFJiT09zTGJyb0czWnIxQ3dYY1JjVXBHTXp2MkJlWXN2bXBQbER3QldsTWZMcHFqU1FwT1lnV1hTbE15d3Z4cEdQMUkyVWxSTWppd0doS3FFQQ?oc=5",
+              "published": "Tue, 29 Dec 2026 16:32:41 GMT"
+            },
+            {
+              "title": "NIFTY falls 0.3%, SENSEX declines 142 points; Cupid, Honasa, Supreet Chemicals, Juniper Green among buzzing stocks - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUzA4LXhpTWFWeV9mZDAxOHB2UDVlMFMwd3lvM0FnQl9EcW5UVkdYU1gzeURqZmVCX21HWVRxNEREanh3eUQwR0gtbXNaS3UxNGlSS3otX0d6WS0tT3FtSUU4TXhnU3VoLXpFb1NJU2R1c1pLSEdlemhyQVdXdHdEYnpEYUVvVlRFQW0xbXFyYjdpVkNsUUVPQk1KMGh6R1Z3THRtNEdrVW4zREd2eG5uUzd4VEZNSW5RYVBxUmtVWkxRU3hCMXI0c3JTcVV4Nm5VRlhoV3F3em54YVdVaXE0WTZDdE84RU1ocURTVThKTW1KS001QTNkWF9LTQ?oc=5",
+              "published": "Wed, 30 Dec 2026 06:56:15 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-decline"
+          ],
+          "score": -0.75,
+          "predictedPrice": 266.0,
+          "predictedPct": -0.08,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 39.0,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "MOTHERSON",
+          "name": "SAMVRDHNA MTHRSN INTL LTD",
+          "price": 165.12,
+          "todayChangePct": -0.83,
+          "momentum5dPct": 0.55,
+          "volRatio": 0.66,
+          "news": [],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -0.79,
+          "predictedPrice": 164.99,
+          "predictedPct": -0.08,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 45.9,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "name": "ADANI POWER LTD",
+          "price": 184.19,
+          "todayChangePct": -1.45,
+          "momentum5dPct": -1.39,
+          "volRatio": 1.15,
+          "news": [
+            {
+              "title": "Supreet Chemicals Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNXRxYnA0WlRHLS1meGkxZVpkR3BzTzhrUkhRVXpTNDltYktzTTI0ZV9JX2h4VE5odjE1UTVDWlRxOV9tcm02TjNSeDdiMGFISlhJelJTd092UjJLTEVNQUdweEE0NlNSSnBPWTJpcw?oc=5",
+              "published": "Wed, 30 Dec 2026 05:31:12 GMT"
+            },
+            {
+              "title": "HEG Nine Monthly Results, Nine Monthly Earnings for HEG - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXpGXzl1aUNCQXhxaUROaWRPVW52ZVJqRm5kaVA2bWQ4MnY2TlBBQjVuOUJLUHZocUozc2VpNXUtRjFwakxzaTdRbXdJSmR3M1pmSzRVanRYZFFwWXNOZjFkYndab0o4UWxXZzItd1JrdEFLZU1nQktIVXlNLWl0WkdvMFp1b09QMmlEc2hzcHVWSG0tbHdrYy15UWVlZw?oc=5",
+              "published": "Wed, 30 Dec 2026 07:57:33 GMT"
+            },
+            {
+              "title": "Adani Power NSE:ADANIPOWER EGM Voting Results December 2026 - Kalkine India",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUldoTTVld2xEbTFKYzhXMGxCR2k4LTI2RU1Ua2g0b3VGV19IcktWN0kyM2FtcjU0UTRUbWt6SDNsSGM3SVFqNlhYVnJwM25sNnpmQ0lPZjJxVnJMajVWUXVGUmxxeEpuME4xbVB5YjRqMkx5Vk1ZakdoQ214em1lRHNhOENlemE1MEladUJuS1lNUFhRMnVUYk93LWJaT3IxVms5RWJxR1FmNDBLdTFLUHAyTmZ6Y1ZJ?oc=5",
+              "published": "Wed, 30 Dec 2026 01:44:00 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -0.85,
+          "predictedPrice": 184.03,
+          "predictedPct": -0.08,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 49.3,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "WIPRO",
+          "name": "WIPRO LTD",
+          "price": 182.92,
+          "todayChangePct": -0.14,
+          "momentum5dPct": -3.4,
+          "volRatio": 0.87,
+          "news": [
+            {
+              "title": "Wipro Expands Designit as Flagship Global Marketing & Experience Business - scanx.trade",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObmNIUm9LUGZEdDNfZ2FPWXE2U21zUEV3M1FGdDhoRVBGUno1M0RhVmpITVZ1ZDJZNzZXeVBMNTVoTXdhXzE5eHNvbVdRM003ZERLZ1ppc1hGX28zdXpadVBkMGNkaXNQNU43djJGQmZFWHVDdWU3Y2x1ZlZNci1TZzFpb3BiMURsTmhDZFFIWEszbVljamkzeEgtcGJrYjgya1UyQ3lHekJMbzNNZks5Sl9rS1NjVUhpZzhWSg?oc=5",
+              "published": "Wed, 30 Dec 2026 00:04:52 GMT"
+            },
+            {
+              "title": "Turtlemint Fintech Solutions Ltd (TURTLEMINT) Share Price - Business Today",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGpIeXcwdU9mZTlIdXNPcEJ4ZnRzTndJcDVDdFZFS1NEVGpnRkx1VjJlUEo4eHoxZHlEQWhMYUxVc0h5Q3R1UHpfTnVMSU8wV2QybE9zTDZkeUY3aG50SjJUa1ZBb1RFTHZXa3YwRndvVE5ISXlkajE5OVZBaDVHR1oxZGhnQ0JQXzJxZVQzMTU?oc=5",
+              "published": "Tue, 29 Dec 2026 12:46:36 GMT"
+            },
+            {
+              "title": "BSE LargeCap Top losers in 1 Month - Trade Brains Portal",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hUkpBbHFTaGJxS1Vjc3hDdGE0OVAycGxWNllVaU50YkdMdVhBZU05LWI5cFRNU21KUEJSZll4dGNmNEI0b0Q5N1U5MU5CdHRGeUhmR3dDU3RBMEdQZGpV?oc=5",
+              "published": "Tue, 29 Dec 2026 15:17:15 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -1.12,
+          "predictedPrice": 182.72,
+          "predictedPct": -0.11,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 46.6,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "COALINDIA",
+          "name": "COAL INDIA LTD",
+          "price": 377.6,
+          "todayChangePct": -1.2,
+          "momentum5dPct": -2.77,
+          "volRatio": 1.42,
+          "news": [
+            {
+              "title": "MAHANADI COALFIELDS LTD Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbzVtVHlHdDFtTVVTWWJzMHA2dmZTbEVQZkdYdzNWV2d0RWdPaVpzbWdNWm53MFRYTkJvZFcwaUJ3ZU5NZ0JBOVBmS3Zack5RTUlaUEI2cFI5dkhROWtuWHg3N0FEZmVRNl9tbWdNTQ?oc=5",
+              "published": "Wed, 30 Dec 2026 00:36:38 GMT"
+            },
+            {
+              "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks hit 52-wk lows - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:34:04 GMT"
+            },
+            {
+              "title": "HEG Nine Monthly Results, Nine Monthly Earnings for HEG - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXpGXzl1aUNCQXhxaUROaWRPVW52ZVJqRm5kaVA2bWQ4MnY2TlBBQjVuOUJLUHZocUozc2VpNXUtRjFwakxzaTdRbXdJSmR3M1pmSzRVanRYZFFwWXNOZjFkYndab0o4UWxXZzItd1JrdEFLZU1nQktIVXlNLWl0WkdvMFp1b09QMmlEc2hzcHVWSG0tbHdrYy15UWVlZw?oc=5",
+              "published": "Wed, 30 Dec 2026 07:57:33 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-crash"
+          ],
+          "score": -1.66,
+          "predictedPrice": 376.97,
+          "predictedPct": -0.17,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 51.4,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "TATASTEEL",
+          "name": "TATA STEEL LIMITED",
+          "price": 153.9,
+          "todayChangePct": -2.56,
+          "momentum5dPct": -3.57,
+          "volRatio": 2.0,
+          "news": [
+            {
+              "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks hit 52-wk lows - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:34:04 GMT"
+            },
+            {
+              "title": "Supreet Chemicals Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNXRxYnA0WlRHLS1meGkxZVpkR3BzTzhrUkhRVXpTNDltYktzTTI0ZV9JX2h4VE5odjE1UTVDWlRxOV9tcm02TjNSeDdiMGFISlhJelJTd092UjJLTEVNQUdweEE0NlNSSnBPWTJpcw?oc=5",
+              "published": "Wed, 30 Dec 2026 05:31:12 GMT"
+            },
+            {
+              "title": "Tata Steel to Jindal Steel: 3 reasons why Nomura is bullish on India\u2019s steel sector - The Financial Express",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaG0ySHhYTlZwLUNZdjlkclVFajR6RjhjNm5odHBxb3RENVo3UzBKMUpkcWJyeWxUNFByM0ViVk9udXpRQUdKT0FPbGNRNmZJSGRDZHZVeEZKOFlrMDV3MC1xaVN2U25XenRjNzFvTTJOQl83WWR4SHJ0WUQ4SWg4QUVkaU9IcEdZM2tLQ0pWdGF0LUl0YzdDWEtQRU9IblZaTFp0RjdZdnFrSW5KN2lKZGlmOVNEYUl6eHFITFRZMGM1VExsRnVfVC1OeVotSWlZZHNKVjdyNGLSAd8BQVVfeXFMTjF4blpKbmZqTzNKLVIzcC1KckZJa25lM0xRRVUxOWJndGd1TUJHUk0zaHcwTmRGTlhzeXlQdG1GeG4yUWxYbjJzaktDQmFET3h1SzdjaURZNUw0bTk3RHdJWHFncExzT2lsR0kzQ3JGVDlvejN6S3pXYWVTNExINmNMN3duZExvWjV1NnU0QkdScGZ0RTRHNGpvbW02ckJOWWdFY3I4N3pYQk5kQ0hVQkUyR0wtMDNFRDFNc25fN212Ty1Lcm1MMDM0ZmxxRktCcFZTSjg0bDJCVTdUZHJKUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:47:16 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-crash"
+          ],
+          "score": -1.67,
+          "predictedPrice": 153.64,
+          "predictedPct": -0.17,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 45.9,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "RVNL",
+          "name": "RAIL VIKAS NIGAM LIMITED",
+          "price": 172.7,
+          "todayChangePct": -3.95,
+          "momentum5dPct": -4.9,
+          "volRatio": 1.32,
+          "news": [
+            {
+              "title": "RVNL Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oTno4WHlIMjNCMXlhcElJc0U0dkVSNk1mVm5zWEk4Ym42eGtLd21IR05WdGNuWjFiMFNYTm9VLXBsZjRnbGRBYm1xNzJUeDRSaDB1MFM4dEdqSnhXTTRSWHpmRjl3NkNpaWp1MVlBamg?oc=5",
+              "published": "Wed, 30 Dec 2026 03:26:37 GMT"
+            },
+            {
+              "title": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns - Livemint",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaFdxWmRUV2VxZ1VuQmVNYlJONU1aQmR1bWpHbzJlMkd2S0dfX3ZCOUFWTWVfSThaT2VzVDBmMi1vVTdpMzZYMWJpWjB2R2djMHNNd3RPOHhud1NqLUNNRUd4ZTBPWnQ1NFZ4RktIalF1T0hDSDJOcFBpOGc5ZXA4MTh0ZmRBTTBETExNVHpiODJBWENZcFg5TDRYS1Z1Q1JvQzVRWjQxRzA5bWJRaXgwZ1dhaUg2bTI1X1diOF9RTnEzd0kzQkN3TnZWcFp4Rjk1WHJNTzIzWXF2MFFZVFo1OC0zQ0RaWVNyaWxpZ01hZGFfMXNTc2J0S2c5dDZJdFJ0dFQzSlRWYVN6LVBT0gGSAkFVX3lxTE96QmxQWjVVdVJrV1I3SFpZci04UDh4RWg2SjFDMzFiUVlFdWFqQTlKSjJsZHNLNUNNbnNTNUtDRUUzNF9pRkN2blo0R2FUc3poSTR4ajVUd1MwMkZ4WGxLaTNzOVltMGtGZ2tPYjdQTGhSaHZnMnFlZnBadXphZ1dKQzd4UUV1YVNQTUZEZmpzejNtcVVZd0lqQVVGWm0wT3lRQnRJWjJ1aUtsWTNla3lpbG13TENSRWVEUWhwN1lEdEJNNnpUVkUwLW5CVklVQUliN1FYYmxxdUt3ZkYyWDc3ZXNNcnZqdW9zTXF2dlJoNGVwYUNEcnEzZ2JtZmxUcE92NFhpVFBaM2FGX1V3SmZsZUE?oc=5",
+              "published": "Wed, 30 Dec 2026 05:08:45 GMT"
+            },
+            {
+              "title": "Markets Rally, But Rail Vikas Nigam Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVlYNTFZQ1F2dDVacHphYURlWVNZMUJtQ2Flak05MmswUnd2b0xmSm80eEEyTU94bVZ1LTU0VlBwOGtQVElNeTF4SXVRWGFTNjBqNS1WTmFMTVpzRjNiMDE3bFMyZTJCeUpiaHA3MllsSlFLS2dFYnBHbHhtYUJPRDY2UVNpeWdEb3ZlckwzcllMNm1yNjdJSVFMLVVSNUwzczZjVUJZY1puSDM0S0VSR0k5RERoNXR6Mm92NjNNelo1aVYtRDBJ?oc=5",
+              "published": "Wed, 30 Dec 2026 06:10:46 GMT"
+            }
+          ],
+          "sentimentScore": 1.0,
+          "sentimentTerms": [
+            "+mou",
+            "+dividend",
+            "+rally"
+          ],
+          "score": -1.72,
+          "predictedPrice": 172.4,
+          "predictedPct": -0.17,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 54.8,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "ITC",
+          "name": "ITC LTD",
+          "price": 294.8,
+          "todayChangePct": -1.09,
+          "momentum5dPct": -2.35,
+          "volRatio": 0.56,
+          "news": [
+            {
+              "title": "Khaitan & Co. advises on sale of 11% promoter stake in Happiest Minds Technologies to ITC Infotech - SCC Online",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1RyOEZDbWdLTmp0TjhSQ1lnQ05jQVA3WUJGSWJ5MEFvXy01UmlVeV9JelRvSVpaLXJOY09nTjFWb0pIUUFocTRrVDdzS0RWUlFBM28tVkV5QWNYT2tIcEZoWkM0Q3RRTExvZ0VCd0JKTmowOS0ySUJhSGdQYWIzelNsVTNmdHRCMkVFempqaXlnSEpubDhoci0xQldSMElJZmQ5VHdkZkYzUzR3?oc=5",
+              "published": "Wed, 30 Dec 2026 05:30:25 GMT"
+            },
+            {
+              "title": "TRAVELSTACK TECH LIMITED Share Price - Live NSE: TRAVELPLUS Stock Price & Chart - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uMlVHYkZabGVmcEVZc2pZZ2VwaDdydExOQUl2OVdFZktKZENSTDJvdHczeV9zZ3ZITzhVRW4tZjh3ancxaDZXTnhrWlFpVEMxczJvZV9rbjZrVkFRaXl6TW9DYW1qajFhajNDdEJNYk0?oc=5",
+              "published": "Wed, 30 Dec 2026 00:04:08 GMT"
+            },
+            {
+              "title": "HEG Nine Monthly Results, Nine Monthly Earnings for HEG - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXpGXzl1aUNCQXhxaUROaWRPVW52ZVJqRm5kaVA2bWQ4MnY2TlBBQjVuOUJLUHZocUozc2VpNXUtRjFwakxzaTdRbXdJSmR3M1pmSzRVanRYZFFwWXNOZjFkYndab0o4UWxXZzItd1JrdEFLZU1nQktIVXlNLWl0WkdvMFp1b09QMmlEc2hzcHVWSG0tbHdrYy15UWVlZw?oc=5",
+              "published": "Wed, 30 Dec 2026 07:57:33 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -1.79,
+          "predictedPrice": 294.27,
+          "predictedPct": -0.18,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 45.2,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "TRIDENT",
+          "name": "TRIDENT LIMITED",
+          "price": 23.75,
+          "todayChangePct": -2.38,
+          "momentum5dPct": -2.86,
+          "volRatio": 1.07,
+          "news": [
+            {
+              "title": "Trident Share Price Falling? Up 7% in a Month, 17% Off High - Univest",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1lfNW5fSUIzZEJtSjdQYXBNaTNhRzZyTFhWOWpEQzFCY3drN3Y1VVplbDBqUXNCVXJhRHZ2RHlmS2pDRXZETFl0QUo1STRCZTBkUE8ydWg5Z0oyYVkySVEzQUc2V05lbEN1Y29SdjRCYlpxa1ZjVU9HUWh6SWIxRGlwVkpDXzZNNlFKMmRERV9IY2Ft?oc=5",
+              "published": "Tue, 29 Dec 2026 10:37:54 GMT"
+            },
+            {
+              "title": "R&B Denims Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52ZHZ0QWVuX0tqTWdWVVFCUE5lNUMycksxc29YS0RhcnJ2cE9ZUWtQLWRVcWdHeVY2dFMtbFE1VUk2bU00ZkZhNEc4YTUxb3I5bnA3VVF6RnVIb09UWkhaZmZQajRXcm9wNVp5eGJURW9fVE9qRTFpQWpR?oc=5",
+              "published": "Tue, 29 Dec 2026 14:48:52 GMT"
+            },
+            {
+              "title": "Trident Adds 9.944 MWp Solar Capacity in Budhni, Raising Total Capacity to 67.324 MWp - Sahi",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXd3OVppS2g1aUZKWHZmMjBhRGlzZWtORUJWWXpPcE05WU10M1M3dkJ1dzZQN21HNW0wQy1obXVSdXhXNXlBQzRkZGdVZml3bnpMZWNQM2VlaXEyUFlOWnpTcFpTQjZaWDVRbW1QWXF1OVhwcVBjUEVxV2ZGYS1YaElud2ktNENFdkNLcmlqNzNxdjJEUzNtQUtkRHFhMUd6alBtc0RhSk5uRmt3Z1hz?oc=5",
+              "published": "Tue, 29 Dec 2026 14:05:52 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -1.8,
+          "predictedPrice": 23.71,
+          "predictedPct": -0.18,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 49.3,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "ASHOKLEY",
+          "name": "ASHOK LEYLAND LTD",
+          "price": 132.3,
+          "todayChangePct": -1.45,
+          "momentum5dPct": -6.83,
+          "volRatio": 1.38,
+          "news": [
+            {
+              "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks hit 52-wk lows - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:34:04 GMT"
+            },
+            {
+              "title": "Ashok Leyland Completes Hinduja Leyland Finance Merger With NDL Ventures; Shares Fall 1.34% - HDFC Sky",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmk1RnBGOWhsR216N3dTaHo1Y0pXMXJWZkdhSVR2aEtJWklxQ0VUd1U4bVk3X0w5TmxLMzRhNEhtYm1uOVhJMk5JeGYxeWYzUkV2UjJGV0JQMEt0VVFURXFtNTZnTE4zVjN0RV9MVi1ab1dBMFNWSG9XM3Y4ODM3VXE3eEcxeU9IVFA4bC05eWdObWFsOXZSRkVta3FPUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 08:19:02 GMT"
+            },
+            {
+              "title": "Ashok Leyland Limited confirms HLFL merger effective into NDL - Multibagg AI",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHZrY1NXd1k1V1psT3pTTEJMY2NNMDMwSGhpakFKbTZiNnNWWUNhR2Y0YmU4OVZqS3dyelU3alhhRjM4akF2WHRrczNja0lWUzJ3anlXMzZIT0JXMUR6NjlfQkJ3cHVuNzhyYTQweThwUWhkVzRyRDEzNUtEZjUxLTEyVEtmeVNmU29UcVNSQS1RQTVfVTQ1Vg?oc=5",
+              "published": "Wed, 30 Dec 2026 03:16:36 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [
+            "+merger",
+            "-crash"
+          ],
+          "score": -1.86,
+          "predictedPrice": 132.05,
+          "predictedPct": -0.19,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 61.6,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "IRFC",
+          "name": "INDIAN RAILWAY FIN CORP L",
+          "price": 74.18,
+          "todayChangePct": -1.64,
+          "momentum5dPct": -2.87,
+          "volRatio": 1.38,
+          "news": [
+            {
+              "title": "IRFC Shares Rise 3% as GST Demand Cut to \u20b950,000 - Equitypandit",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHVUdl9FRnN1bjIzRnMyRVdpd3djSm51SmhiNXJVclgweWtlSEZwVXJWQndES18ya0NEQUxWbG1ZVkh3dDJST1otemMxc1NkTTlJZWU0aXpSblVrejA5SXRFR3Bxd2JpLU9SbXNwdFhXcmEzOGlpUWJvQS16blN3S2UzWHhCNVlTVjJtcQ?oc=5",
+              "published": "Wed, 30 Dec 2026 05:41:46 GMT"
+            },
+            {
+              "title": "Govt likely to announce Railways InvIT in Budget; IRFC to be co-sponsor - Moneycontrol.com",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSTN0QTMxQzREU3RkLVY3aHF1RExma3k4OEdmNGxPMUhvNmNZMm9ldFBGbTRRajVybldudlBaX1k2SEY3WmstMzRBNWhuR0oyR3RZVWJTMzhwMUxXV2V0Zk5pMk5vUGZKYW5GN01vUkFGYWsxVXpvc25VZXJISnZWU0NOUW5DX3RiUlJ5QzR4N3Mya2hrRmNxRzNEUlpTQWhPZjVMQ3J4NGVsNVQ4MElvZ1RUU05KYS1rWjhZSTN3cUhUVktZYm5FQ205d0hPM2hf0gHWAUFVX3lxTE9EaEdHLVlqTDMwTWtNalhsVGRZcDRyM1NXNV9DbmRlSDRna1VXd2FWV01RWGdKSTBGYXVFRlJIVVRRR05lcFI5ek5XcUI3VnREOWNRd1lfWmNTUU50cEVaTWdadHFiemJGNGplZlhQNTRvbEsxcF9WSkhObmVQalNHZFF6cEF1aTJDWW1ENE41N2R5d0cwdzIyekMzMHVzckxwZzNiQUYyQ0tsUWc0QnItVm50bmdPOEFMUUlfYVpqcU5pYUJybDE0TDBteGczNHZMWG5Genc?oc=5",
+              "published": "Wed, 30 Dec 2026 08:35:49 GMT"
+            },
+            {
+              "title": "Stocks in news: Waaree Energies, RBL Bank, IndiGo, IRFC, GE Shipping and Juniper Green Energy - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVDFjMG5TTUZvRDFxRFFxM1ZEV05wNFRLdWNveFY2UDhOSlFIUF9LajQ0MDNNTEFoaVlBaHVSaXljcUpSWVluX0R2SWI1NDdpN1JwRkozd3BWQ3JwZmxuU2k2eThablRlNU1OVlBMSHJFLXFHWF9UWl91aEEzdzNOSWY4cXNWTHFGdU1oX0VKODNUODM5ZE9OZjZmM3lpcS1Nb1FmbVA0clNwTUp5c3hwc2dmMU92aVVLWDlLQlVVb3k1NmFmcGd0QlhVd3hKbGVUVzFWUU1Gd0FwN3VweUJzQ1E2c3NzREY0ekFaQTgxUVhyU3FJ0gH6AUFVX3lxTE4xWGZEZkJXZ0JHOHhJNUZEVzJJY1BCNkkxd0V0S2E2cFVQdnNKWkFoTEYxWGpZQnBqTkdUN09vNzlqTmRWUWxjSldlTWE1UDZUQlZmOWpjZGdXczNRdzVxSmd4YlVwWjZYRy0tV2ZtU1hQeTVHTlhPR2hod0F4OFdnTW5TYUFnWXR3S1J3LVBLR3ZHRWJhUDFzcVJDcUtFMTNUbjV4ZjlhcGxhYW13V3J6Wmo2OUxtbldseDBxMDhhZTRRTVl1SXVEd0FvcGlvU0VSTmVXVnM5TVB4dUJxUE9iYVdTTTJBSk4zQ0JvWng4cWpUcFBHazR2THc?oc=5",
+              "published": "Wed, 30 Dec 2026 00:30:00 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-ban"
+          ],
+          "score": -1.97,
+          "predictedPrice": 74.03,
+          "predictedPct": -0.2,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 52.1,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "BANKBARODA",
+          "name": "BANK OF BARODA",
+          "price": 288.1,
+          "todayChangePct": -0.83,
+          "momentum5dPct": -0.76,
+          "volRatio": 0.65,
+          "news": [
+            {
+              "title": "SBI continues to command one-fourth of active debit cards in Nov; HDFC leads credit cards - bfsi.economictimes.indiatimes.com",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMFY3TThzclIwcFZTay1ZRGZhQ0RXel9JRm9fTkx2RW1PQnQ3RjhFRVdYT09Rd1ZGeThnaWE4dUF0V0dHQW43Nmw3Z043OXR4VDJKTWdzeC1TS2dxM3QySEhLR1JyY2Vid2R0dmdsa1NsOW1JV0pDdXNLUUNHRW5OOGs2X2xJRnduaWdkRE1LRUt1QWNDVGQzSllXaVlJdmlIRC1KdWdRejZCNy15bTNuVmtId0dySVNMUWhJTGR4UlhOZDJsMVp2MktZeTlZbEJYMkZhUGEyNTYzcTZqNW92VzJMb9IB6AFBVV95cUxOX1cyVERDUlFvQ0xGX3BxRTNMa05idGc1V19PX242SHVINWp2djA4QlNiOTl1ZC1USjdVVUFmbDNsd0xXSlU2Y1VRQndYa1lJZ1lQVXlMSGFDcHZXNzdtTFJjdW0xMmdlLWtOVGhfOHFScFZZRzV2Y0lZT0FzUjRMb25tYU42Y2Z4SzdYSmkzM3pETS14bnlxX21iT2dYaUNtWUpTdlhtNlVQYmxMSzVXUlp5cTRTYTRLX29GTVdWUTkyZm1HT21KWmNlcTdlSFl5a21hcDF0WW1uVVU3RFFwR09ucV92c1h2?oc=5",
+              "published": "Wed, 30 Dec 2026 08:18:45 GMT"
+            },
+            {
+              "title": "NCDRC orders SBI, BoB Rs 3.9 lakh compensation to man over ATM glitch - The New Indian Express",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkMxbGxNdDZIeC1NY29IWWVSckxMUlVEV3NBQngwOUVrMVptQVdha0FWaDIzWndvUFAxRGtYV2JkS082aE5faHJUOHpIWFV4aTZmeVVJZHhGZmt2c3YwMk1XQVgzNDhDWi04ZE1TYUJ1VlNfdkwtaTkzMy03V0ZkOTlvR2ZXRjdqUHpBZUU4ZzR2emdiNTBhZlRRUWdBR095dEk1OHdKTWhvd081X25JckdyYXlZX0NhQVHSAccBQVVfeXFMUFMwaVFsc1NMTFhxVFpYa2ZPV1ZXbEJiUmdobUlNVXdmRG83MEtVRXQ0Y0hFQ09kRU9BaVFmZU8xOGZqRVFGRDljek45TU1qS1VyRVE5aGQwTWVLVDRTcHVpeFhSU3FaMUV3QU1WSW9ORTc2Vl9MMlhReGVYVVhQLVNpT1BpY3h2RVdIR0RldUhFQTJhVE4yRmhCN3hIbnNaQnhRSllxMmxldlpabHFrcWNyOUdycFdIeHVUNXdJSU5vVkI2R1gwcw?oc=5",
+              "published": "Wed, 30 Dec 2026 07:17:26 GMT"
+            },
+            {
+              "title": "Yes Bank shares fall 2% ahead of likely fundraising announcement. Is a change in ownership on the cards? - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUptMy03VDlSWkNFcjZqSklFcWVKVXprbWkxZ0ZVTGhPUlBCbjgwcWNQUzhQYlpPMzczN1hPM2Q0cks1aHp1T0RfSDJYaXhyMkRtc3BiVTQyT3RXUTRsRmgyNW9GZFdaQS1MWUtoamhwUDFzSjAzaHlpbGpoM3F1YVFTakpOajJySGk1ejVMQlVweXU3bGEyeERodHFob2QtaHhWMzBCQ09wb0FuMHhROHdyd0tlS0JqZjVFQWlhTWZOeEJPbUlWemQtNVptVDR6SVppUjJDTXRRVENkaUF5X1lWYVE1Nno0U2dacVNPcmJYYk5LUm5KRTZJbXpHV1h6cGNwaXRzZDPSAY4CQVVfeXFMUGt0NUVaWmpja1pBRTgzVnItVUpXa09URmZwOWlHTGZ2ZndJdm5WVUdMRUVyYkJkOEFyTzBrUmotM09hYTZ1Qk9rNmRGNmU1ckpxa2RoMTJfd2lJUVZobUIySzZWZ3hlZkRMLTlES3BEYW9YbHBOdzRvLXRfcmRIS3JINXhOZnVpTkRLWG1ienpMUXh2Vzg3cnB1UGdHN3JRYVJGdUhuZW1EMmFKS2VwOFJTNzNwTkdrWDdldzBjdWtPMmZESUZxb3lhTlFnbUhwZS1lYUdpbWdBTF9XZXNFRWhQaDRSblowMG9fTHliSFRuVmMtWnRKSGxlRDMxREdTUENPeFFQRVpscnBSdll3?oc=5",
+              "published": "Wed, 30 Dec 2026 07:00:31 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-ban"
+          ],
+          "score": -2.13,
+          "predictedPrice": 287.49,
+          "predictedPct": -0.21,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 49.3,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "CANBK",
+          "name": "CANARA BANK",
+          "price": 120.65,
+          "todayChangePct": -0.29,
+          "momentum5dPct": -2.58,
+          "volRatio": 0.67,
+          "news": [
+            {
+              "title": "SBI continues to command one-fourth of active debit cards in Nov; HDFC leads credit cards - bfsi.economictimes.indiatimes.com",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMFY3TThzclIwcFZTay1ZRGZhQ0RXel9JRm9fTkx2RW1PQnQ3RjhFRVdYT09Rd1ZGeThnaWE4dUF0V0dHQW43Nmw3Z043OXR4VDJKTWdzeC1TS2dxM3QySEhLR1JyY2Vid2R0dmdsa1NsOW1JV0pDdXNLUUNHRW5OOGs2X2xJRnduaWdkRE1LRUt1QWNDVGQzSllXaVlJdmlIRC1KdWdRejZCNy15bTNuVmtId0dySVNMUWhJTGR4UlhOZDJsMVp2MktZeTlZbEJYMkZhUGEyNTYzcTZqNW92VzJMb9IB6AFBVV95cUxOX1cyVERDUlFvQ0xGX3BxRTNMa05idGc1V19PX242SHVINWp2djA4QlNiOTl1ZC1USjdVVUFmbDNsd0xXSlU2Y1VRQndYa1lJZ1lQVXlMSGFDcHZXNzdtTFJjdW0xMmdlLWtOVGhfOHFScFZZRzV2Y0lZT0FzUjRMb25tYU42Y2Z4SzdYSmkzM3pETS14bnlxX21iT2dYaUNtWUpTdlhtNlVQYmxMSzVXUlp5cTRTYTRLX29GTVdWUTkyZm1HT21KWmNlcTdlSFl5a21hcDF0WW1uVVU3RFFwR09ucV92c1h2?oc=5",
+              "published": "Wed, 30 Dec 2026 08:18:45 GMT"
+            },
+            {
+              "title": "6 money changes from January 2027: Banking rules, fraud compensation, credit card charges and more - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQSjg4V2VtTnFieFU5QmVJLTFudWowWFY5dGJOdUZ5RFRCb3A1bjF1d05ENlJOM29DUXNDZ2RnQ3pobFVEUkdYZS14THB1bHViZTlnbFN3OXRrWmdORkliT0NxTDNiX0dzOElVZkdYS2xJeFkxcTdKZ1cwOXhJNXEwQk1mTjlsTDh0NUJKMlBYM0FMWThQVXIzMWNPT0lSUk51VjYtbkxPaTh3YWJKY2hSV2JxWEplanNDbjc2SUVtbXNCamFuTnZUa1FDQkhDdXFuVHUtS0xGNmpaRDZxTTl5V3plcGVmdGRmS3ZIck9mLXJ6WFRQbkVZR2x3NFBxZEV1M2ROSzJIVHJiSzZ2UjBhdVBOT19iSzR5TEJ0WnQ3cXJ5ZUNjc2lTSlZNVTNxbkNpQko1bldEbmlCLWhSQWFaQjRwLWZmbVJzcko0ck9lRlg?oc=5",
+              "published": "Wed, 30 Dec 2026 07:19:21 GMT"
+            },
+            {
+              "title": "SBI Share Price - Live NSE: SBIN Stock Price & Chart - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPa0lHTFVCTVBxWVRmVXR6cE5FMDhDc25ublZmbVllcFgyMU0wZF9NZmdZQWVjQmJrd0tPSFN2OUdVRnpfVVBWdDFCMmRPSkZFc1R4cFIyOGdMSmdtNThoam1zNGN6WnFKbGc?oc=5",
+              "published": "Tue, 29 Dec 2026 13:18:18 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-fraud",
+            "-ban"
+          ],
+          "score": -2.28,
+          "predictedPrice": 120.37,
+          "predictedPct": -0.23,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 52.1,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "IDEA",
+          "name": "VODAFONE IDEA LIMITED",
+          "price": 10.05,
+          "todayChangePct": -4.65,
+          "momentum5dPct": -7.2,
+          "volRatio": 2.89,
+          "news": [
+            {
+              "title": "Vodafone Idea share price falls 7%, slips below \u20b910 for the first time after April - CNBC TV18",
+              "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLVNSVjJvb1pZZ0hSN2NwMU95X2Q3VTYzcXdkd0NCYTNpLWhnRXlTWXg4dE1qVUMxLXhuWFBOVWJ3MnVJVUVxZlk1ZFR5UVpYWFVZYmtZYnBJQ0dLclVNZ0VDRFUwU3ZJNE1XZlhxNndKXzE0bzBvTE92RzhvVnViWUhyYVFFbnBjVzlkc1RXVDhNZWc2VWFYWTNDdFJlZXhlWjBKdDVERVRDTWJsU044YjlGanVUblBobURkdXlSLXJXWS1LaERZZ29udkpVdy1reEF4dVlZZTAzUldQU1FoZmtWcFRvVWfSAewBQVVfeXFMTlJ6UTMzckwxNzA0NERWZWlqVVh6ZUFLUTdKTHVmc05yYUFjekE4YXhIT2VJbXFQUzhDUmxBVFhPZnFySWtmbGEwNGdBMTg2dlJ4RWctYjJXU2VfbVEwZE9BLU9vZjF5UjZYM3dkOEZqUUt1bHBZWEpFV3VrVUtHakRNeTN1OFhsTGZNb3VJYmJGaEFSYk5nYVFGX09ZUjFOS1AweVNLcC1zQmVsenNuUXNDNEFzaElScU5MTVBDaEJTR0dKOVI2NHkwdFdtZTRGQUdHOEpvYVBhVjA3d1Fvb0VzMEF2d0ZfeDVCZVM?oc=5",
+              "published": "Wed, 30 Dec 2026 09:26:08 GMT"
+            },
+            {
+              "title": "News by CNBC TV18 on TradingView, 2026-12-30 \u2014 cnbctv:395baec7a094b:0 - TradingView",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wemlwNXhyT0xnUWF4SVFlMjVrSm1TUDlsMzRPSk85VFlrNXZ2MUkyX0dsTlo5UXNtUlQzMUJKUTN5LVQ2QVB6NE0tWGNoRGkxRE55bDlvbDVxcEotN3FSdHNLM0R2LUE?oc=5",
+              "published": "Wed, 30 Dec 2026 09:26:08 GMT"
+            },
+            {
+              "title": "Trending Stocks Today, December 30, 2026: Vodafone Idea, PC Jeweller, Oyo Parent Oravel Stays, Yes Bank - HDFC Sky",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnFRR2ktRzZQZHdvOExtRlFzNmlwaUNDMV9EYnZsbnhIaEpvclEwLXFrcWd4UVdDZUpmVFdYZ2V4T1NrOXE0MkhPU21mRFcxNjFpOXZ3OVJuVUZrZUpXYWhWTTJ1dEVkNUl2VEdVRlZjZXBINlpicldIMnRyQ0RudUlKc0tfQk1qRTlpOVgtT2J6cjZ0M3BHZFVNZWZ5eW5qOE81cFBPS0lRYVVNb3BTcF9LSXRDQUxSbVU5V2p1RQ?oc=5",
+              "published": "Wed, 30 Dec 2026 07:16:22 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-ban"
+          ],
+          "score": -2.29,
+          "predictedPrice": 10.03,
+          "predictedPct": -0.23,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 54.8,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "HUDCO",
+          "name": "HSG & URBAN DEV CORPN LTD",
+          "price": 147.9,
+          "todayChangePct": -3.94,
+          "momentum5dPct": -0.59,
+          "volRatio": 0.82,
+          "news": [
+            {
+              "title": "Dispute in Kanjurmarg hsg soc over dog-feeding escalates - Mumbai Mirror",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ242QndKSHk2cEpJWVJPZ2JXclg0SzJlTEdpRWhPUHlrZWU0TEFoWEJNeVNNY1RLSkpZaXF2dzVJbS1FZktpS1VJM21ZZi1uY1Y1UHNlazFQVUN3dkczWEllM2VPV1FnQWpkMWNELTVUMzI1aFdmYUtoZHNvOFl6NWMzZWgwUkJidk5VaWw1Q0laTDBDOEhqNW1MRHBzczdxemc?oc=5",
+              "published": "Sun, 27 Dec 2026 22:52:37 GMT"
+            },
+            {
+              "title": "Compare with GANESH HSG CORP - Equitymaster",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnF6N2pxcUNQa0lNUmJHN3d4QjJjcGtCRFViZG5pSUlIbjQyRXpmTlBoenlDZ2h2TTdvSjkwZmVQVDRzY1o5VEU1NlJkME5kSmtjclVmRkd3NVJqZWpmWGlrWmZOb3V3dTJYemRHX1VMX3pWV2cxc1ZEVWUtYnpBMk5COWNLSmt5em82UERyWUZZX0NXNVZSTEhXelNmckc2?oc=5",
+              "published": "Sun, 27 Dec 2026 21:53:12 GMT"
+            },
+            {
+              "title": "HSG Bets on MirroS: $100M+ Cumulative Financed Startup Rewrites the Physical World with Code | Intelligence Emergence Exclusive Premiere - 36Kr",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54V3VYSDFqd3l3c3Axb3FYMEZyMk9HZllPLUhHWkloLXg2dE5JbDZlbEFiZjdrcFlkN294REVLVk9RaF9BbHdvcEtBU3QtQk1UaENN?oc=5",
+              "published": "Mon, 28 Dec 2026 03:11:55 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -2.39,
+          "predictedPrice": 147.55,
+          "predictedPct": -0.24,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 50.0,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "ONGC",
+          "name": "OIL AND NATURAL GAS CORP.",
+          "price": 213.3,
+          "todayChangePct": -1.25,
+          "momentum5dPct": -1.72,
+          "volRatio": 0.71,
+          "news": [
+            {
+              "title": "ONGC subsidiary approves up to $50,000 equity subscription in US arm, raises capital commitment - ET EnergyWorld",
+              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbWdWU25lcUVzQVRKSnFuOGpVYU9DNEpacVEzVjd6TG9uV0NYMjFhMUkzbkhZeU91d2U5YUFaZTdxZExKeVdybVJjemJKNWg4WGtpZGR1YkJOWS1RQ0VNUHNpam9EQlh2dkdFWmJnOFRVQ3hWSVdfNEQwWTdsV0laeXZzYzd3aTVuY3JOZ2taYmZHbmNMWWNlcHYxUUdCamdDdEs5ZWdmZVBhRVdpT0tSNTI2aFVkbkNuc084X3ZUZDBZcURZb1R2dm9yZUoyUTZYMGFGSnYwRjQwaVl4RlNwN2ltUGxLS3Zsdi1hemQ2MDEzcWc1eEHSAfsBQVVfeXFMTVNKZU9makozeW44djV6c3VsaENuYzJKNVR1WGZsY3FTUjlpbEdmdlVwc0xKU3NzdjM0MDJTVndpSE82dldyelFBQm9KcWtvd2cwY24yRTBqZ2l5Um8ycGFUSnFJbV9JeXc5cmpscFloYlFRcHVFdXJIQ2hvajVUZWVHMXFzdVIza21QblBMNUp5WFVCdHVVNVRob2x2eVRuUVJqb2U5NEw3Q0NseUw4cjJIaWw4UkhWRFBESzN4TlMxV3Bya3U4TmZJM3VJVE42RG5qRGVGRC13UjhrdFU1bjBhREVOOXJUZ0ZsQ0phUVd5ZHhjT3FKSjV5TWc?oc=5",
+              "published": "Wed, 30 Dec 2026 07:47:55 GMT"
+            },
+            {
+              "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks hit 52-wk lows - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:34:04 GMT"
+            },
+            {
+              "title": "ONGC Subsidiary Approves USD 50,000 Equity Investment in US-Based OVL USA - Indian Masterminds",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkVTQkJUdzJSX3lCSjBHOC1MTk16amVKUDFjNWttM3NQQXFJNTZlcm9jMkZQT2xsSHpka0hlZEt6aTVRMUJVRGNVWjBteUxISl9FLVA1N1d4cS1SQUY2QUJ5WmZ4UDlRSllsdk8xY3ZIczlYeURGUDZ2R21MMjM4UXphcWgwZk1kOXJhVTB5RmZwc3ZDbzJHQk1Ybkc?oc=5",
+              "published": "Wed, 30 Dec 2026 08:09:05 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-crash"
+          ],
+          "score": -2.49,
+          "predictedPrice": 212.77,
+          "predictedPct": -0.25,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 43.2,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "IRB",
+          "name": "IRB INFRA DEV LTD.",
+          "price": 14.43,
+          "todayChangePct": -6.12,
+          "momentum5dPct": -9.81,
+          "volRatio": 5.05,
+          "news": [
+            {
+              "title": "KRISHNA BUILDSPACE LTD Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnQThTYVZCZVE5RnZTQlNYcUlrZG9MTUk0cFk3ZmdpYm04V0h6dFZWMEpjVGRueWs1cGhwSEpPOHVPT0ZXMXM2clQ1TmJJYXlRN25kTXlpQUlCX3VyQXJzT1plZHJkajJVSjdobjRn?oc=5",
+              "published": "Wed, 30 Dec 2026 05:01:40 GMT"
+            },
+            {
+              "title": "LCC PROJECTS LIMITED Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ua1JtRk9uOHVZMk1wWVRFU1hqdjJncUdzYjNJRXdCWGJ2OWZSaFlqejRQRzFHR2dLWXp3TG9zMUdaVTg1QlRFclBfbFpXaGd3UWpoc0FLa2xZLTA4Q2Q1UGJ2bUpvWC0xMGhv?oc=5",
+              "published": "Wed, 30 Dec 2026 05:27:05 GMT"
+            },
+            {
+              "title": "RVNL Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oTno4WHlIMjNCMXlhcElJc0U0dkVSNk1mVm5zWEk4Ym42eGtLd21IR05WdGNuWjFiMFNYTm9VLXBsZjRnbGRBYm1xNzJUeDRSaDB1MFM4dEdqSnhXTTRSWHpmRjl3NkNpaWp1MVlBamg?oc=5",
+              "published": "Wed, 30 Dec 2026 03:26:37 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -2.51,
+          "predictedPrice": 14.39,
+          "predictedPct": -0.25,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 54.8,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "SAIL",
+          "name": "STEEL AUTHORITY OF INDIA",
+          "price": 142.4,
+          "todayChangePct": -5.44,
+          "momentum5dPct": -7.17,
+          "volRatio": 2.5,
+          "news": [
+            {
+              "title": "Stocks Under F&O Ban: Steel Authority of India - Equitypandit",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmxNN21pZnRNSHFQYzJUbWN0NUVKa3h1QTl6VXpiNk5PMlRmb0hPX3ZvZEJmWGZkbEpKMW9nZGdsZFRSWFVXZEU5SGVTYjdtSlpZVHV5TU9UcFhrNzc5MzFYZ2Z2amd4ZFNiTHI0V29UZlZhZnpEZ0R2U21OSUtIS3c2cw?oc=5",
+              "published": "Wed, 30 Dec 2026 03:26:00 GMT"
+            },
+            {
+              "title": "SAIL NSE:SAIL Trading Window Closed Q3 FY27 - Kalkine India",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnBOMHhhZW9YYVItVzR4TTllc29UYmJwSHJKblVJd29MMHJ5aTJLaWtKM3NzS3cxNXhvT3E4SFFzMGJ2bDRYY3V3MmtFb2pVNjFHZkRXTVhsQkp6WFFIdnVRVTB3aURMbk51MHJVN0Y1cS02LVBXbkt5WG5JTjhBZ2xmSlp0dGd2YjVyb0k5S0VYVURQQlhhdzNJNDZEeVNBUWRrSVNQMzlaOTd4MGZZTHVWVkxWdFpyR3dScg?oc=5",
+              "published": "Wed, 30 Dec 2026 07:21:00 GMT"
+            },
+            {
+              "title": "F&O ban list 30 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 936.79% - scanx.trade",
+              "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzJsU3JfRldYQ3JyaEUtSmlBYWtadE44amFnLUtCVk1FLU1aV0U3RGYyVnEzNkVmLTBuNGthblJiRGsyLWNWLWZyTUROUUdpNUhoanZDc21Jck1faVA5UGU1SWlscHNUb0RMWURBZ0pHMmMwUTFMTXRoNDI5WnFWU1BPYUtDMndrMWx6Ym9pQjJhdi01LXVWODRHbzh5a1V5UkZoMHAxUFJ5NmRLOXdBN19neHBhWGI1S3UyengydE5NNjd2ZkFjU2dNOA?oc=5",
+              "published": "Wed, 30 Dec 2026 02:33:21 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-ban"
+          ],
+          "score": -3.26,
+          "predictedPrice": 141.94,
+          "predictedPct": -0.33,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 50.7,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "RPOWER",
+          "name": "RELIANCE POWER LTD.",
+          "price": 14.28,
+          "todayChangePct": -4.61,
+          "momentum5dPct": -8.29,
+          "volRatio": 1.65,
+          "news": [
+            {
+              "title": "Balrampur Chini Nine Monthly Results, Nine Monthly Earnings for Balrampur Chini - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOank4em9hRzdDN0NhUDRQT1NEeHA1Nk5tVGUwUHBYOGt4VHB3V3NzRHNta0gtR1dXSnRzXzlwcEVBeEE1dGxVUHpjQnp0SEgtNjZSQUw1UkEyREVSdGUyOHY3NmJ0a1pDbF9wNnRBeWZoUFMwZTZ4QS1WeDNwQkp0N1MydG9OVno1Vjc5VU5CTmw2UDRLMWhPNFVQeWk?oc=5",
+              "published": "Wed, 30 Dec 2026 08:34:31 GMT"
+            },
+            {
+              "title": "LASER POWER & INFRA LTD Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01RFlram9lSzRWMDFzaVB6QThlRDVRWUFDWHp2c1Y0WWVMWEVkeFAwZjg4REQ2M1R4NU9WS080U2M2TVZpMjJ5MmNxTVRIN3lfWnAxdXgwZFpkU1A1YXhhZWVOb1hqdDcxY0RoYg?oc=5",
+              "published": "Tue, 29 Dec 2026 16:24:21 GMT"
+            },
+            {
+              "title": "HEG Nine Monthly Results, Nine Monthly Earnings for HEG - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXpGXzl1aUNCQXhxaUROaWRPVW52ZVJqRm5kaVA2bWQ4MnY2TlBBQjVuOUJLUHZocUozc2VpNXUtRjFwakxzaTdRbXdJSmR3M1pmSzRVanRYZFFwWXNOZjFkYndab0o4UWxXZzItd1JrdEFLZU1nQktIVXlNLWl0WkdvMFp1b09QMmlEc2hzcHVWSG0tbHdrYy15UWVlZw?oc=5",
+              "published": "Wed, 30 Dec 2026 07:57:33 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -3.4,
+          "predictedPrice": 14.23,
+          "predictedPct": -0.34,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 61.0,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "SUZLON",
+          "name": "SUZLON ENERGY LIMITED",
+          "price": 30.47,
+          "todayChangePct": -4.78,
+          "momentum5dPct": -1.77,
+          "volRatio": 0.71,
+          "news": [
+            {
+              "title": "FUJIYAMA POWER SYSTEMS L Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzV3hLcGplaUhIbnFUcXU1VUhiU1U0TFFxbjVRUEFra0VyN2JadFd0bGpiWk5nd2JVdG5OYjNBYVJFMjdCZ0UxTEdaY25sY3lvNHRuYkE1LVo0VFN6T2cta2dLS01wT05EZVhYcXFTbmM?oc=5",
+              "published": "Wed, 30 Dec 2026 05:48:54 GMT"
+            },
+            {
+              "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks hit 52-wk lows - Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:34:04 GMT"
+            },
+            {
+              "title": "Suzlon Energy Ltd Falls to 52-Week Low of Rs 30.4 as Sell-Off Deepens - MarketsMojo",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNnFBUEZtMWY2TVoybUpRdm1SZ1h6UjNmeFhoVUo4aFE3bmNRekNOVjhfczlFaHdjdUY5RFF6YkxqMG43ajJBMWJ0ZUV3YS1QZDExNVYxVnM0V05SQW5FaXpSeXVNQTZ6UGNkYXhEd1llUmE0c2dpWHRDMkdLSklWRVhNTVNwOGZsWlNpaHRmUGRRamRZbWVfRG5paWQ4bEtaTDlscWVZNWFhaFZmNDJwUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 08:07:34 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-crash"
+          ],
+          "score": -4.27,
+          "predictedPrice": 30.34,
+          "predictedPct": -0.43,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 61.6,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "JPPOWER",
+          "name": "JAIPRAKASH POWER VEN. LTD",
+          "price": 10.37,
+          "todayChangePct": -5.04,
+          "momentum5dPct": -5.64,
+          "volRatio": 1.06,
+          "news": [
+            {
+              "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns - Samco",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
+              "published": "Wed, 30 Dec 2026 06:51:23 GMT"
+            },
+            {
+              "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any? - The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOXgtRU4wWVlic09jdHhEdVZfNTNXbWgtWFVPNlNHLVFsY0hvaDk1d1NIaVQwQ1N3WDRyWDdmeHJSRDlaVXJJdTk5Z203QXJpM2J4VFJfa0xYVk5JempVZGxYdjFiNkVySnQ5dWUwTGxpUU9vc1FmWUN0RmNTb3ZxMS1KSU5sdUl2S1puTU1VOXNxa0JzRG5OTnZkb2pkMDY2d0JnQllBUTdIdXpZOFM2S1dGdTEtM1ZqTnN5YWxBRW5IVzBqaUQzTXhVQVN0M3VpZUhUcGpoNlJZZVotTng2NS1vclJWZ05fSW5tWE5SVTdPdw?oc=5",
+              "published": "Wed, 30 Dec 2026 04:01:24 GMT"
+            },
+            {
+              "title": "Indian billionaire Gautam Adani's group strikes $4.9 billion of takeovers in 2026 - Billionaires.Africa",
+              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVUVNTGl5TWdhZ3p2aG84R1RQRFFJX2hjZ2Q5ekl5RldsWDFubmx0WTByT2xiLXRPbTBQa2E1YnNSRkZXS3Z6cjBLb0lVQ19nc0ozenZBeEpPSGRYRC1iSVRabGpJWksxNFhmcDdFdUkwQjdOa2ZtUWZrRXRMTUlnSHZ2SHhJNms4OVFPaGpBb2FWXzB6S2V1dmZPUzRVZ1VoZnN1eWU4MlRJYktQMlBaWTBpSWVCRWtkVm9TSlRWMDI?oc=5",
+              "published": "Wed, 30 Dec 2026 00:08:16 GMT"
+            }
+          ],
+          "sentimentScore": -1.0,
+          "sentimentTerms": [
+            "-strike"
+          ],
+          "score": -4.84,
+          "predictedPrice": 10.32,
+          "predictedPct": -0.48,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 53.4,
+            "avgErrorPct": NaN
+          }
+        },
+        {
+          "symbol": "ZEEL",
+          "name": "ZEE ENTERTAINMENT ENT LTD",
+          "price": 53.9,
+          "todayChangePct": -6.57,
+          "momentum5dPct": -10.03,
+          "volRatio": 1.35,
+          "news": [
+            {
+              "title": "ZEEL Share Price Near Yearly Low With Sector Comparison - Univest",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUxjb3VSWV9MeTh0NU04ODJ0SEhRVnhsRWUydHJXQ3RwZFp6QUJOeWw1YmotRkZkbGNCNmRVUWlFOVo0dHZLU3dpMERKRlUxZXFlR1VoQXYwdVFDYUhmcHd2UUdfSVhtaThsbE5VcVJKck1pNXNveHEzZ1huMHR0dC1VVFZwTGVyVFhPRVRHdmhaWnZjWlVmZUFCWFlNQlo5SFNKcg?oc=5",
+              "published": "Tue, 29 Dec 2026 19:43:58 GMT"
+            },
+            {
+              "title": "CARLSBERG INDIA LIMITED Share Price - Upstox",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMkpuTkhKelRlM0FLMkhISzBMS1VyQ0NUNjNaREtnalFmYVFIX3RyRVBYNlBRa29sWENWS3I1YWw4bng4TE1PemJON0lvVDljZnJrS1dLU0RXdzl3ck9mVkxteTc2eERfbzgtb2hSUQ?oc=5",
+              "published": "Wed, 30 Dec 2026 09:58:16 GMT"
+            },
+            {
+              "title": "Universal Music, Reliance, Adani and Zee lead media dealmaking in 2026 - BMI",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEtLTk0tWW50WGxzVlZ2bnlLV3BhTnJVU0Nvbm9Pck9HRVRqTlhOSkYtZG5nMWl1dTdEYmNqdV9YcldPbkxnTWx0YlNZMjZtNk12SjhKRFU2LXBuZXdyLTdNdExrUTRaYjhEMTB5WTVJVEJuNENsZzJZZ2tqaFRlRm9JSmZPT0lwS1Z0YW9YNW8wSEVvUU5tNlJRNlMtX0xja0k0am4yYUU1YVlYVmtURlFB0gGyAUFVX3lxTE9MS0tOTS1ZbnRYbHNWVnZueUtXcGFOclVTQ29ub09yT0dFVGpOWE5KRi1kbmcxaXV1N0RiY2p1X1hyV09uTGdNbHRiU1kyNm02TXZKOEpEVTYtcG5ld3ItN010TGtRNFpiOEQxMHlZNUlUQm40Q2xnMllna2poVGVGb0lKZk9PSXBLVnRhb1g1bzBIRW9RTm02UlE2Uy1fTGNrSTRqbjJhRTVhWVhWa1RGUUE?oc=5",
+              "published": "Wed, 30 Dec 2026 05:35:34 GMT"
+            }
+          ],
+          "sentimentScore": 0.0,
+          "sentimentTerms": [],
+          "score": -5.27,
+          "predictedPrice": 53.62,
+          "predictedPct": -0.53,
+          "trackRecord": {
+            "checks": 146,
+            "hitRatePct": 52.1,
+            "avgErrorPct": NaN
           }
         }
       ],
       "marketStatus": "post-close"
     }
   ],
-  "generatedAt": "2026-12-29T23:23:41.445192+05:30"
+  "generatedAt": "2026-12-30T15:37:06.412778+05:30"
 }
